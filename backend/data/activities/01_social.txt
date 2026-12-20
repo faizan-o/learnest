@@ -1,0 +1,619 @@
+# LearnNest activity source file: Social & Communication (16 activities)
+# Format: "## ID" starts an activity. "key: value" lines. Lists use "- " lines.
+# title and goal use "English | Urdu". materials use "item | cheap substitute".
+# Run "python build.py" after editing. Original wording by the LearnNest team.
+
+## SOC-01
+title: Hello and Goodbye Puppets | سلام اور خدا حافظ کی کٹھ پتلیاں
+subject: social
+band: 3-5
+minutes: 15
+screen: no
+why: Greeting people is the first step to making friends. Puppets make practice fun and less scary for shy children.
+goal: Greet a person with a smile, eye contact and a clear "Assalamu alaikum" or "Hello", and say goodbye politely. | مسکرا کر، آنکھوں میں دیکھ کر صاف آواز میں سلام کرنا اور شائستگی سے خدا حافظ کہنا۔
+materials:
+- 2 old socks | paper bags or paper plates on sticks
+- A marker pen | crayons or small stickers for eyes
+- Wool or paper scraps for hair (optional) | leave the puppets plain
+prepare:
+- Draw eyes and a mouth on two socks to make simple puppets.
+- Choose the greetings your family uses, such as "Assalamu alaikum" and "Hello".
+- Pick one family member the child can greet for real at the end.
+steps:
+- Show the child both puppets and give them silly names together.
+- Make your puppet wave, smile and say "Assalamu alaikum!" to the child's puppet.
+- Help the child's puppet answer: "Wa alaikum assalam!" or "Hello!"
+- Show "friendly eyes": your puppet looks at the other puppet while talking.
+- Act a funny wrong greeting where your puppet looks at the floor and mumbles. Ask, "Was that friendly?"
+- Practise goodbye: wave and say "Khuda hafiz" or "Goodbye, see you soon!"
+- Swap roles so the child's puppet starts the greeting.
+- Take the puppets off and let the child greet a real family member with a smile.
+- Praise one exact thing, such as "You looked at Nani's eyes!"
+script:
+- "How does a friendly puppet say hello?"
+- "Can your puppet look at my puppet's eyes?"
+- "What can we say when someone is leaving?"
+- "Let's try it with your big, clear voice."
+easier: Practise only one greeting and a wave, and say the words together with your child.
+harder: Add a question after the greeting, such as "How are you?", and wait for the answer.
+safety: Greeting family and known neighbours is good. Remind the child never to go anywhere with a stranger. Keep small decorations away from children who put things in their mouth.
+success: Your child greets a real person with a smile and clear words without being asked many times.
+talk:
+- How did Nani feel when you greeted her?
+- Which greeting do you like best?
+- Who can we greet tomorrow?
+
+## SOC-02
+title: Playdate Turn-Taking Game | کھیل کی ملاقات: باری لینا
+subject: social
+band: 3-5
+minutes: 30
+screen: no
+why: Taking turns is hard for young children, but it is the key to happy play with others. A playdate with a cousin or friend gives real practice.
+goal: Wait for a turn, say "your turn" and "my turn", and share a toy during a short game with another child. | دوسرے بچے کے ساتھ کھیلتے ہوئے اپنی باری کا انتظار کرنا، "تمہاری باری" کہنا اور کھلونا بانٹنا۔
+materials:
+- A ball | a rolled-up pair of socks
+- A small timer or phone timer | count slowly to 20 out loud
+- One shared toy, such as blocks | plastic cups to stack
+prepare:
+- Invite one friend, cousin or neighbour child for 30 minutes.
+- Choose a simple game: rolling a ball back and forth or stacking cups.
+- Put away special toys your child will not want to share.
+steps:
+- Welcome the guest at the door together and say salam.
+- Sit the children facing each other on the floor.
+- Roll the ball to your child and say, "My turn is done. Your turn!"
+- Ask your child to roll it to the friend and say, "Your turn!"
+- Play for 5 minutes, cheering each time someone says "your turn".
+- Bring out the cup tower. Each child adds one cup, then waits.
+- When someone grabs, calmly say, "Let's wait. Whose turn is it?"
+- Use the timer for one shared toy: each child gets it until the timer rings.
+- End with a snack and let your child offer it to the guest first.
+- Help your child say, "Thank you for coming. Khuda hafiz!"
+script:
+- "Whose turn is it now?"
+- "You waited so nicely. That was kind."
+- "How can we tell Ahmed it is his turn?"
+- "When the timer rings, we pass it."
+easier: Play the turn-taking game with a parent first, then invite the other child for only 15 minutes.
+harder: Play a board game with dice, where each child must remember whose turn comes next.
+safety: Stay in the room the whole time. Check the guest has no food allergies before giving a snack.
+success: Your child waits for a turn at least three times without grabbing and says "your turn" on their own.
+talk:
+- What was the most fun part of the playdate?
+- How did you feel when you had to wait?
+- Who should we invite next time?
+
+## SOC-03
+title: Show-and-Tell Treasure | دکھاؤ اور بتاؤ: میرا خزانہ
+subject: social
+band: 3-5
+minutes: 15
+screen: no
+why: Speaking to a small group builds confidence. Talking about a favourite object is an easy and happy way to start.
+goal: Stand in front of family and say three things about a chosen object in a clear voice. | گھر والوں کے سامنے کھڑے ہو کر اپنی پسندیدہ چیز کے بارے میں صاف آواز میں تین باتیں بتانا۔
+materials:
+- One favourite object from home | a leaf, stone or toy from outside
+- A small mat or cushion as a "stage" | a line made with tape or chalk
+prepare:
+- Ask your child to choose one treasure the day before.
+- Gather 2-3 family members as the audience after a meal.
+- Think of three simple questions: What is it? Where did you get it? Why do you like it?
+steps:
+- Help your child pick the treasure and hold it in their hands.
+- Practise the three questions together in a quiet corner first.
+- Call the family to sit down and become a kind audience.
+- Your child stands on the mat and says, "This is my..."
+- Gently prompt with the three questions if they get stuck.
+- Ask the audience to clap after the child finishes.
+- Let each family member ask one friendly question.
+- Help your child answer and say "thank you" at the end.
+script:
+- "What would you like to tell us about it?"
+- "Where did it come from?"
+- "Can everyone hear you? Try your big voice."
+- "That was brave. You told us three things!"
+easier: Let your child whisper the answers to you and you say them aloud, then they repeat one sentence.
+harder: Ask your child to show the object to a cousin on a video call or at a family visit.
+safety: No special risks. Do not allow small objects like marbles for children who still put things in their mouth.
+success: Your child stands up, speaks loudly enough for everyone, and shares at least three ideas.
+talk:
+- How did it feel to stand in front of everyone?
+- What will you bring next time?
+- Whose show-and-tell would you like to hear?
+
+## SOC-04
+title: Feelings Faces Mirror | آئینے میں جذبات کے چہرے
+subject: social
+band: 3-5
+minutes: 15
+screen: no
+why: Children who can name feelings can solve problems with words instead of crying or hitting. Seeing feelings on faces also helps them notice how others feel.
+goal: Name four feelings (happy, sad, angry, scared) and show and spot them on faces. | چار جذبات (خوشی، اداسی، غصہ، ڈر) کے نام لینا اور انہیں چہرے پر دکھانا اور پہچاننا۔
+materials:
+- A mirror | a dark window or the back of a steel spoon
+- 4 paper circles with simple faces drawn on them | draw faces on a notebook page
+prepare:
+- Draw four simple faces: happy, sad, angry and scared.
+- Sit near a mirror where you and the child can both see your faces.
+steps:
+- Show the happy face card and say, "This face is happy."
+- Make a happy face in the mirror together and name it.
+- Do the same with sad, angry and scared faces.
+- Make a face yourself and ask the child to guess the feeling.
+- Let the child make a face for you to guess.
+- Tell a tiny story: "Ali dropped his ice cream." Ask, "How does Ali feel?"
+- Ask, "What could we do to help Ali feel better?"
+- Finish by asking, "How do you feel right now?"
+script:
+- "What is my face saying?"
+- "When do you feel scared?"
+- "What helps you when you are angry?"
+- "It is okay to feel sad. We can talk about it."
+easier: Use only happy and sad faces for the first few days.
+harder: Add new feelings such as surprised, proud and shy, and act them with the body too.
+safety: If using a glass mirror, keep it flat or fixed so it cannot fall and break.
+success: Your child names a feeling on a face correctly and uses a feeling word later in the day.
+talk:
+- What makes you feel happy?
+- What can you say when you feel angry?
+- How can we tell if a friend is sad?
+
+## SOC-05
+title: Shopkeeper Conversation | دکاندار سے بات چیت
+subject: social
+band: 6-8
+minutes: 30
+screen: no
+why: Real conversations with adults outside the family build independence and confidence. A shop is a safe, everyday place to practise.
+goal: Greet a shopkeeper, ask for an item and its price, pay, and say thank you clearly. | دکاندار کو سلام کرنا، چیز اور اس کی قیمت پوچھنا، پیسے دینا اور صاف آواز میں شکریہ ادا کرنا۔
+materials:
+- A few coins and a small note | play money made from paper
+- A short shopping list with 1-2 items | draw the item on a card
+- Toy items for practice at home | real fruit or packets from the kitchen
+prepare:
+- Choose a nearby shop where the shopkeeper is friendly and not too busy.
+- Write or draw a list with one or two cheap items.
+- Practise at home first with you as the shopkeeper.
+steps:
+- At home, set up a pretend shop on a table with a few items.
+- You are the shopkeeper. Your child walks up and says salam.
+- Your child asks, "Do you have bread?" and "How much is it?"
+- Your child pays and waits for change, then says "Shukriya" or "Thank you".
+- Swap roles so your child becomes the shopkeeper for one round.
+- Go to the real shop together. Stand just behind your child.
+- Let your child do all the talking. Only help if they are stuck.
+- After leaving, praise one exact thing your child did well.
+script:
+- "What will you say first when we reach the counter?"
+- "How can you ask for the price politely?"
+- "You spoke so clearly. The shopkeeper understood you!"
+- "What could you say if you can't find the item?"
+easier: Your child only says salam and "thank you" while you do the rest.
+harder: Your child asks a question about two items and chooses the cheaper one.
+safety: Always stay right next to your child at the shop. Watch out for traffic on the way.
+success: Your child completes the purchase speaking for themselves and remembers to say thank you.
+talk:
+- How did you feel when you spoke to the shopkeeper?
+- What was easy and what was hard?
+- What should we buy next time?
+
+## SOC-06
+title: Park Meetup Friend Mission | پارک میں دوست بنانے کا مشن
+subject: social
+band: 6-8
+minutes: 45
+screen: no
+why: Homeschooled children need many chances to meet other children. Learning a few "joining in" sentences makes it much easier to make new friends.
+goal: Introduce themselves to another child, ask their name, and invite them to play a game. | کسی دوسرے بچے سے اپنا تعارف کرانا، اس کا نام پوچھنا اور اسے کھیل میں شامل ہونے کی دعوت دینا۔
+materials:
+- A ball or skipping rope to share | a few chalk sticks for hopscotch
+- Water bottle and a small snack | water from home in any bottle
+prepare:
+- Arrange to meet another homeschool family at a park, or choose a busy family park.
+- Practise three sentences at home: "Hi, I'm Sara." "What's your name?" "Do you want to play?"
+- Agree on a signal your child can use if they feel shy, like holding your hand.
+steps:
+- At home, role-play meeting a new child, with you as the new child.
+- Practise the three sentences until your child can say them easily.
+- At the park, watch other children for a few minutes together.
+- Help your child choose a child who is playing alone or looks friendly.
+- Your child walks over with the ball and says the three sentences.
+- Stay close enough to watch but let the children play on their own.
+- If the other child says no, help your child say "Okay, maybe later!" and try another child.
+- Before leaving, your child says goodbye and tells the friend their name again.
+- On the way home, talk about what happened.
+script:
+- "Which child looks like they might want to play?"
+- "What will you say first?"
+- "If they say no, that's okay. What can you do next?"
+- "You were so brave to walk over!"
+easier: Do the mission with a child your family already knows a little.
+harder: Your child invites two children and explains the rules of a game to them.
+safety: Keep your child in sight at all times. Teach them never to leave the park area with anyone.
+success: Your child starts a conversation and plays with a new child for at least a few minutes.
+talk:
+- What was your new friend's name?
+- What did you play together?
+- How can we meet them again?
+
+## SOC-07
+title: Family Reporter Interview | خاندانی رپورٹر کا انٹرویو
+subject: social
+band: 6-8
+minutes: 30
+screen: no
+why: Interviewing teaches listening, asking questions and showing interest in others. It also connects children with grandparents and family history.
+goal: Ask an elder five prepared questions, listen to the answers and retell two facts to the family. | کسی بزرگ سے پانچ تیار سوال پوچھنا، جواب غور سے سننا اور گھر والوں کو دو باتیں دوبارہ سنانا۔
+materials:
+- A notebook and pencil | the back of an old calendar page
+- A pretend microphone | a hairbrush or a rolled newspaper
+prepare:
+- Ask a grandparent, aunt or uncle if they can be interviewed for 15 minutes.
+- Help your child write or draw five simple questions.
+- Example questions: Where did you grow up? What games did you play? What was your first job?
+steps:
+- Explain that a reporter asks questions and listens carefully.
+- Practise asking the questions to you first, using the microphone.
+- Visit or call the elder and let your child say salam and explain the interview.
+- Your child asks each question and waits patiently for the full answer.
+- Help your child draw or write one word to remember each answer.
+- Encourage one extra question, such as "What happened next?"
+- Your child thanks the elder for their time.
+- At dinner, your child reports two interesting facts to the family.
+script:
+- "What would you like to know about Dada's childhood?"
+- "Remember to wait until Dada finishes talking."
+- "Can you ask him to tell you more about that?"
+- "What was the most surprising answer?"
+easier: Ask only three questions and let the parent write the answers.
+harder: Your child writes a short "news report" from the interview with a drawing.
+safety: Video calls should be with known family only, on a parent's device.
+success: Your child asks all questions, listens without interrupting, and retells two facts correctly.
+talk:
+- What surprised you about the answers?
+- How was life different back then?
+- Who should we interview next?
+
+## SOC-08
+title: Polite Phone Call to a Relative | رشتہ دار کو شائستہ فون کال
+subject: social
+band: 6-8
+minutes: 20
+screen: no
+why: Phone calls need clear speaking and good listening because you cannot see faces. Children who can make a polite call feel grown-up and confident.
+goal: Make a short phone call: greet, say who is calling, ask how the person is, share one piece of news and end politely. | مختصر فون کال کرنا: سلام کرنا، اپنا نام بتانا، حال پوچھنا، ایک خبر بتانا اور شائستگی سے بات ختم کرنا۔
+materials:
+- A phone | a toy phone or two paper cups for practice
+- A small card with the call steps drawn on it | say the steps out loud
+prepare:
+- Tell a grandparent or relative that your child will call at a set time.
+- Draw a simple card: 1 salam, 2 "This is ...", 3 "How are you?", 4 my news, 5 Khuda hafiz.
+steps:
+- Show your child the call card and read the five steps together.
+- Practise with a toy phone. You play the relative.
+- Help your child choose one piece of news to share, like a new drawing.
+- Dial the number for your child on your phone and hand it over.
+- Your child follows the card. Point to each step if needed.
+- Remind your child to wait for the other person to finish speaking.
+- Your child ends the call politely and presses the red button with you.
+- Ask your child how it went and praise one good moment.
+script:
+- "Who will you say you are when they answer?"
+- "What news would you like to tell Phupho?"
+- "Wait for her answer before you speak again."
+- "You ended the call so politely!"
+easier: Your child only says salam, their name and goodbye, and you hold the phone together.
+harder: Your child takes a phone message for you and writes down the name and number.
+safety: Children should only call people the parent chooses, on a parent's phone, with the parent nearby.
+success: Your child completes the call following the steps and speaks clearly enough to be understood.
+talk:
+- What did your relative say back to you?
+- Was it harder than talking face to face? Why?
+- Who would you like to call next week?
+
+## SOC-09
+title: Teach a Sibling Something New | بہن بھائی کو کچھ نیا سکھائیں
+subject: social
+band: 9-12
+minutes: 30
+screen: no
+why: Teaching someone else is one of the best ways to learn. It also builds patience, kindness and leadership inside the family.
+goal: Plan and teach a short skill to a younger child, explaining in steps and checking that they understood. | چھوٹے بچے کو کوئی مختصر ہنر قدم بہ قدم سکھانا اور یہ دیکھنا کہ اسے سمجھ آیا یا نہیں۔
+materials:
+- Paper and pencil for a lesson plan | the back of a used envelope
+- Things needed for the chosen skill | whatever is already at home
+prepare:
+- Help your child choose a skill they know well, like folding a paper boat or counting in English.
+- Find a younger sibling, cousin or neighbour child who wants to learn.
+- Set aside a quiet corner for 20 minutes.
+steps:
+- Ask your child to write three to five steps for teaching the skill.
+- Talk about how little children learn: short sentences, showing, and lots of praise.
+- Your child shows the skill once slowly while the learner watches.
+- The learner tries while your child gives one tip at a time.
+- Remind your child to say "Good try!" before correcting anything.
+- Your child asks the learner to do it alone to check understanding.
+- Swap and let the learner "teach it back" to the teacher.
+- Finish with your child giving the learner a small "certificate" drawing.
+script:
+- "What is the first thing your sister needs to know?"
+- "How can you explain that in fewer words?"
+- "What will you do if she gets it wrong?"
+- "Look how proud she is. You taught her that!"
+easier: Teach a very simple skill, such as a clapping pattern, in just three steps.
+harder: Teach the skill to two children at the same time and help both succeed.
+safety: Choose a safe skill. No knives, stoves or climbing for the teaching session.
+success: The younger child can do the skill alone, and your child stayed patient and kind.
+talk:
+- What was hard about being a teacher?
+- What did you do when your learner got stuck?
+- What would you teach next time?
+
+## SOC-10
+title: Mini Charity Drive | چھوٹی خیراتی مہم
+subject: social
+band: 9-12
+minutes: 60
+screen: no
+why: Running a small charity drive teaches planning, speaking to neighbours and caring for others. Children see that their effort makes a real difference.
+goal: Plan a small collection of clothes, books or food, ask others politely for help, and deliver the items to people in need. | کپڑوں، کتابوں یا کھانے کی چھوٹی مہم کی منصوبہ بندی کرنا، دوسروں سے شائستگی سے مدد مانگنا اور ضرورت مندوں تک پہنچانا۔
+materials:
+- 2-3 cardboard boxes or bags | large shopping bags
+- Paper and markers for a poster | pencil drawing on notebook paper
+- A list to track donations | a page in a notebook
+prepare:
+- Choose a trusted place to donate: a local masjid, welfare centre, school or a family you know.
+- Agree on one type of item, for example warm clothes or children's books.
+- Decide which neighbours and relatives your child may ask, with you present.
+steps:
+- Talk about why some people need help and how small gifts matter.
+- Your child makes a simple poster: what you collect, when, and why.
+- Your child sorts their own items first and puts some in the box.
+- Practise a short polite request: "We are collecting warm clothes for a welfare centre. Would you like to give something?"
+- Visit or call 3-5 neighbours or relatives together. Your child does the talking.
+- Your child writes each donation in the list and says thank you.
+- Sort and fold items neatly. Remove anything broken or dirty.
+- Deliver the boxes together and let your child hand them over.
+- Your child makes a thank-you note or message for everyone who helped.
+script:
+- "Who could we ask to help?"
+- "How can we ask in a way that is polite and not pushy?"
+- "What do you think the families will feel when they get these?"
+- "Look at your list. Your idea collected so much!"
+easier: Collect only from your own home and one relative, and deliver together.
+harder: Your child sets a target number, makes a chart of progress and shares a final report.
+safety: Your child must never go door to door alone. Only visit known neighbours with an adult.
+success: Your child speaks to at least three people, keeps a list, and the items are delivered.
+talk:
+- How did people react when you asked?
+- How did it feel to give the boxes away?
+- What other charity drive could we do?
+
+## SOC-11
+title: Two-Minute Family Talk | دو منٹ کی تقریر
+subject: social
+band: 9-12
+minutes: 40
+screen: no
+why: Public speaking is a skill that grows with practice. A short, kind family audience is the perfect place to begin.
+goal: Plan and give a two-minute talk with a beginning, middle and end, using a clear voice and eye contact. | آغاز، درمیان اور اختتام کے ساتھ دو منٹ کی تقریر تیار کرنا اور صاف آواز اور نظریں ملا کر پیش کرنا۔
+materials:
+- 3 small cards for notes | pieces of paper cut from a notebook
+- A timer | a clock or a phone timer
+prepare:
+- Help your child pick a topic they love, like cricket, birds or a favourite food.
+- Plan a time when the family can listen for 10 minutes, such as after dinner.
+- Explain the "three parts" idea: start, middle, end.
+steps:
+- Your child writes one key word on each card: start, middle and end.
+- Start card: say hello and the topic. Middle: three facts. End: one sentence to finish.
+- Practise once alone, then once in front of you.
+- Give two tips only: speak slowly and look at the audience.
+- Set the timer for two minutes and gather the family.
+- Your child gives the talk standing up.
+- The family claps and asks two questions.
+- Ask your child to say one thing they did well and one thing to improve.
+script:
+- "What is the one thing you want people to remember?"
+- "Slow down a little. We want to hear every word."
+- "Try looking at Ammi, then Abbu, then Dadi."
+- "What would make your ending stronger?"
+easier: Give a one-minute talk with notes in hand and a parent standing nearby.
+harder: Speak without notes, or give the talk at a homeschool meetup or family wedding event.
+safety: No special risks. Keep feedback kind so your child feels safe to try again.
+success: Your child speaks for close to two minutes with a clear start, middle and end.
+talk:
+- How did you feel before and after the talk?
+- What part of your talk did people enjoy most?
+- What topic will you choose next time?
+
+## SOC-12
+title: Lead a Game at a Meetup | ملاقات میں کھیل کی قیادت کریں
+subject: social
+band: 9-12
+minutes: 45
+screen: no
+why: Leading a group teaches clear instructions, fairness and handling disagreements calmly. These are leadership skills for life.
+goal: Explain the rules of a group game clearly, keep it fair, and solve a small disagreement with words. | گروپ کھیل کے اصول صاف بتانا، کھیل کو منصفانہ رکھنا اور چھوٹے جھگڑے کو باتوں سے حل کرنا۔
+materials:
+- Equipment for a simple game, like a ball | a rolled-up cloth or a plastic bottle
+- Chalk or stones to mark lines | slippers or shoes as markers
+prepare:
+- Join a homeschool meetup, family gathering or cousin visit with 4 or more children.
+- Help your child choose a simple game, like "Stuck in the Mud" or a relay race.
+- Ask your child to practise explaining the rules to you in under one minute.
+steps:
+- Your child writes the rules as three short points.
+- Practise explaining the rules to you, then shorten any long parts.
+- At the meetup, your child gathers the children into a circle.
+- Your child explains the rules and shows one example.
+- Your child asks, "Any questions?" before starting.
+- During the game, your child keeps the game fair and makes sure everyone gets a turn.
+- If there is an argument, your child listens to both sides and decides calmly.
+- At the end, your child thanks everyone and asks what they enjoyed.
+script:
+- "How can you explain the rules in fewer words?"
+- "What will you do if two children disagree?"
+- "How can you include the youngest child?"
+- "You handled that argument really fairly."
+easier: Lead the game with a parent helping as co-leader.
+harder: Your child invents a new game and teaches it to the group.
+safety: Choose a safe open space. Keep the game away from roads, stairs and glass.
+success: The group understands the rules quickly, the game runs smoothly, and disagreements are settled with words.
+talk:
+- What was the hardest part of being the leader?
+- How did you make the game fair?
+- What would you change next time?
+
+## SOC-13
+title: Friendly Debate Night | دوستانہ مباحثے کی رات
+subject: social
+band: 13-15
+minutes: 45
+screen: no
+why: Debating teaches teenagers to give reasons, listen to the other side and disagree respectfully. These skills matter in study, work and family life.
+goal: Argue one side of a simple question with three reasons, answer the other side politely, and accept the result. | کسی سوال کے ایک رخ پر تین دلیلوں کے ساتھ بات کرنا، مخالف رائے کا شائستگی سے جواب دینا اور نتیجہ قبول کرنا۔
+materials:
+- Paper and pens for notes | any notebook
+- A timer | a clock
+prepare:
+- Choose a light topic, such as "Homework should be done in the morning" or "Every family should have a pet".
+- Invite family members or friends to be the other team and the audience.
+- Explain the rules: two minutes each, no interrupting, attack ideas, not people.
+steps:
+- Split into two teams: For and Against.
+- Each team spends 10 minutes writing three reasons and one example for each.
+- The For team speaks for two minutes while everyone listens.
+- The Against team speaks for two minutes.
+- Each team gets one minute to answer the other side's points.
+- The audience votes by raising hands.
+- Swap sides and debate again briefly to practise seeing both views.
+- Discuss what made an argument strong.
+script:
+- "What is your strongest reason? Start with that."
+- "Can you give an example from real life?"
+- "How would the other team answer that point?"
+- "You disagreed without being rude. Well done."
+easier: Give each team a list of reasons to choose from and only one minute to speak.
+harder: Use a more serious topic and ask teens to find one fact from a book or newspaper to support each reason.
+safety: Set a rule that no one mocks or insults. Stop and calm things down if feelings get hurt.
+success: Your teen gives three clear reasons, listens without interrupting, and responds to the other side politely.
+talk:
+- Which argument from the other team was the strongest?
+- Did your opinion change at all?
+- Why is it useful to understand the other side?
+
+## SOC-14
+title: Community Helper Interview | معاشرے کے مددگار کا انٹرویو
+subject: social
+band: 13-15
+minutes: 60
+screen: no
+why: Talking to working adults teaches teens about careers and the people who keep a community running. It builds confidence with adults outside the family.
+goal: Arrange and carry out an interview with a local worker, take notes, and write a short profile. | کسی مقامی کام کرنے والے سے انٹرویو طے کرنا اور کرنا، نوٹس لینا اور مختصر تعارفی مضمون لکھنا۔
+materials:
+- Notebook and pen | loose paper on a clipboard or book
+- A list of 8-10 questions | questions written on a phone note
+prepare:
+- Help your teen choose a person: a tailor, pharmacist, baker, imam, nurse, mechanic or librarian.
+- Ask the person politely, with your teen, for 15 minutes at a quiet time.
+- Your teen writes open questions that cannot be answered with yes or no.
+steps:
+- Your teen prepares questions such as "What does a normal day look like?" and "What skills do you need?"
+- Practise the interview with you, including a polite introduction.
+- At the meeting, your teen introduces themselves and thanks the person for their time.
+- Your teen asks the questions and writes short notes.
+- Encourage follow-up questions such as "Can you give an example?"
+- Your teen thanks the person and asks if they may share the profile with family.
+- At home, your teen writes a 150-200 word profile from the notes.
+- Your teen reads the profile to the family or sends a thank-you note to the person.
+script:
+- "What do you really want to know about this job?"
+- "That answer was interesting. What could you ask next?"
+- "How will you start your profile to make it interesting?"
+- "What did you learn about working life?"
+easier: Interview a relative about their job, at home, with 5 questions.
+harder: Interview two people in different jobs and compare them in a short report.
+safety: A parent should arrange and attend the meeting. Do not share the person's personal details online.
+success: Your teen leads the conversation politely, takes useful notes and writes a clear profile.
+talk:
+- Would you like to do this job one day? Why or why not?
+- What skills did the person say are important?
+- What surprised you most?
+
+## SOC-15
+title: Organise a Homeschool Meetup | ہوم اسکول ملاقات کا انتظام کریں
+subject: social
+band: 13-15
+minutes: 90
+screen: no
+why: Planning an event gives teens real responsibility. They practise communication, teamwork and problem solving, and help other homeschool children make friends.
+goal: Plan a small meetup with a date, place, activities and roles, invite families politely, and run it on the day. | تاریخ، جگہ، سرگرمیوں اور ذمہ داریوں کے ساتھ چھوٹی ملاقات کی منصوبہ بندی کرنا، خاندانوں کو دعوت دینا اور اسے چلانا۔
+materials:
+- Paper for a planning sheet | a notebook page
+- A simple invitation (written or a message sent by a parent) | a handwritten note
+- Supplies for 2-3 games | a ball, chalk and cards
+prepare:
+- Agree with your teen on a budget, a safe place (park or home) and a time.
+- Decide how invitations will be sent. A parent sends any messages to other families.
+- Make a planning sheet with columns: task, who, when, done.
+steps:
+- Your teen chooses the date, time and place and checks them with you.
+- Your teen writes a short, friendly invitation with all the key details.
+- Your teen plans a schedule: welcome, game 1, snack, game 2, goodbye.
+- Your teen gives small jobs to siblings or friends, like snacks or games.
+- Your teen makes a checklist of things to bring and packs them the night before.
+- On the day, your teen welcomes families and introduces children to each other.
+- Your teen leads or hands over each activity on time.
+- Afterwards, your teen thanks everyone and writes what went well and what to improve.
+script:
+- "What could go wrong, and what is your plan B?"
+- "How will you make sure shy children feel welcome?"
+- "Who can help you with this job?"
+- "The meetup worked because you planned it. Well done."
+easier: Plan a small meetup with one other family at home.
+harder: Plan a monthly meetup schedule with themes, such as science day or sports day.
+safety: Parents stay present at all times, handle all messages with other families, and check the location is safe.
+success: The meetup happens as planned, families feel welcome, and your teen can reflect on what worked.
+talk:
+- Which part of the planning was hardest?
+- How did you handle surprises on the day?
+- What will you do differently next time?
+
+## SOC-16
+title: Kind but Firm: Solving a Problem with an Adult | نرمی مگر مضبوطی سے بات کرنا
+subject: social
+band: 13-15
+minutes: 30
+screen: no
+why: Teens need to speak up for themselves calmly, for example when an order is wrong or they need help. Being polite and clear at the same time is called being assertive.
+goal: Explain a problem to an adult calmly and clearly, ask for a fair solution, and stay polite even if the answer is no. | کسی بڑے کو مسئلہ سکون اور وضاحت سے بتانا، منصفانہ حل مانگنا اور جواب نہ ملے تب بھی شائستہ رہنا۔
+materials:
+- Paper for writing three scenarios | say them out loud
+- A real situation, such as returning a faulty item | a pretend situation at home
+prepare:
+- Write three practice situations, for example: wrong change at a shop, a faulty charger, or asking a clinic receptionist for help.
+- Explain the three styles: passive (too quiet), aggressive (rude), assertive (calm and clear).
+steps:
+- Act out one situation in a passive way. Ask your teen what went wrong.
+- Act it out in an aggressive way. Ask how the other person might feel.
+- Teach the simple formula: greet, explain the problem, ask for a solution, thank.
+- Your teen practises each scenario with you as the adult.
+- Make one practice harder: the "adult" says no at first.
+- Your teen practises staying calm and asking, "Is there anything else you can do?"
+- When a real chance comes, your teen handles it while you stand nearby.
+- Afterwards, talk about what worked.
+script:
+- "How can you explain the problem in one or two sentences?"
+- "What solution would be fair?"
+- "Your voice was calm and clear. That's assertive."
+- "What will you do if they still say no?"
+easier: Practise only at home with simple scenarios and a written script.
+harder: Your teen handles a real phone call to a shop or service to solve a problem.
+safety: Teens should only handle real situations in safe public places with a parent nearby. Leave if anyone becomes angry or threatening.
+success: Your teen explains a problem clearly, asks for a fair solution and stays polite.
+talk:
+- What is the difference between being assertive and being rude?
+- When might you need this skill in the future?
+- How did you feel after speaking up?

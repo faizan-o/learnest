@@ -1,0 +1,411 @@
+# LearnNest activity source file: English (11 activities)
+
+## ENG-01
+title: Letter Sound Hunt | انگریزی حروف کی آوازوں کی تلاش
+subject: english
+band: 3-5
+minutes: 15
+screen: no
+why: Knowing letter sounds is the first step to reading English. Hunting for objects makes sounds real and exciting.
+goal: Say the sound of three English letters and find objects that start with each sound. | انگریزی کے تین حروف کی آواز نکالنا اور ان آوازوں سے شروع ہونے والی چیزیں ڈھونڈنا۔
+materials:
+- 3 letter cards: b, c, m | letters written on paper
+- A basket | a bag or tray
+prepare:
+- Write the letters b, c and m in large lower-case letters.
+- Check the room has objects like a ball, book, cup, cap, mug and mat.
+steps:
+- Show the letter b and say its sound "b" (not "bee").
+- Your child repeats the sound and traces the letter.
+- Say, "Let's find things that start with b!"
+- Your child finds a ball or book and says the word slowly.
+- Put found objects in the basket next to the letter card.
+- Repeat with c and m.
+- Mix the objects and sort them back under the right letters.
+- Say all the words together, stretching the first sound.
+script:
+- "B-b-ball. What sound do you hear first?"
+- "Can you find something that starts with m?"
+- "Is cup a 'c' word or an 'm' word?"
+- "What a great letter hunter you are!"
+easier: Use one letter only and find three objects.
+harder: Add letters s, t and p, or find objects that end with a sound.
+safety: Choose safe, unbreakable objects. Watch small items with young children.
+success: Your child says each letter sound correctly and sorts most objects to the right letter.
+talk:
+- Which sound does your name start with?
+- What other 'b' words do you know?
+- Which letter should we hunt tomorrow?
+
+## ENG-02
+title: Story Time with Questions | سوالوں کے ساتھ کہانی کا وقت
+subject: english
+band: 3-5
+minutes: 15
+screen: no
+why: Asking questions during a story helps children understand, think and speak more. It turns listening into a conversation.
+goal: Listen to a short English story, answer simple questions and predict what happens next. | انگریزی کی مختصر کہانی سننا، آسان سوالوں کے جواب دینا اور آگے کیا ہوگا اس کا اندازہ لگانا۔
+materials:
+- A picture book in English | a story you make up with simple drawings
+- A cosy place to sit | a mat or cushion
+prepare:
+- Choose a short book with clear pictures.
+- Read it once yourself and choose 3-4 places to stop and ask questions.
+steps:
+- Look at the cover and ask, "What do you think this story is about?"
+- Read the first pages slowly with expression.
+- Stop and ask, "Who is in the story?"
+- Point to pictures and name things together.
+- Stop before the end and ask, "What will happen next?"
+- Finish the story and check the guess.
+- Ask, "Which part did you like best? Why?"
+- Let your child "read" the pictures back to you in their own words.
+script:
+- "What do you see in this picture?"
+- "How does the bunny feel now?"
+- "What would you do if you were the bunny?"
+- "Can you tell me the story now?"
+easier: Ask only one question at the end and point at pictures as you read.
+harder: Ask your child to retell the story in order using "first, next, then, last".
+safety: No special risks. Choose age-appropriate books.
+success: Your child answers simple questions and makes a guess about what happens next.
+talk:
+- Who was your favourite character?
+- What would you change in the story?
+- What book shall we read tomorrow?
+
+## ENG-03
+title: Action Words Game | عمل کے الفاظ کا کھیل
+subject: english
+band: 3-5
+minutes: 10
+screen: no
+why: Moving while learning words helps young children remember them. Action words (verbs) are some of the most useful English words.
+goal: Understand and do ten English action words, such as jump, clap, run and sit. | دس انگریزی عمل کے الفاظ سمجھنا اور کر کے دکھانا جیسے جمپ، کلیپ، رن اور سٹ۔
+materials:
+- Open space | a cleared area in a room
+- Picture cards for actions (optional) | no materials needed
+prepare:
+- Choose ten actions: jump, clap, run (on the spot), sit, stand, hop, turn, wave, stamp, stretch.
+- Clear the space of sharp corners.
+steps:
+- Say an action word and do it together.
+- Repeat each action word three times while doing it.
+- Play "Teacher Says": do the action only when you say "Teacher says".
+- Say an action without doing it and see if your child understands.
+- Let your child give you an action command in English.
+- Combine two actions: "Clap and jump!"
+- Slow down with calm actions at the end: stretch, sit, breathe.
+- Ask your child to name the actions they remember.
+script:
+- "Teacher says... jump!"
+- "Can you hop like a frog?"
+- "Now you be the teacher!"
+- "Which action word was the most fun?"
+easier: Use five actions and always show them while saying them.
+harder: Add describing words: "Jump slowly", "Clap loudly".
+safety: Make sure the floor is not slippery and there is space to move.
+success: Your child does at least eight actions correctly when they hear the words.
+talk:
+- Which action makes you tired?
+- What actions do animals do?
+- Can you teach these words to someone else?
+
+## ENG-04
+title: Sight Word Swat | پہچان کے الفاظ پر ٹھپا
+subject: english
+band: 6-8
+minutes: 15
+screen: no
+why: Sight words like "the", "said" and "was" appear everywhere and are hard to sound out. Quick, fun practice helps children read them instantly.
+goal: Read 15 common English sight words quickly and correctly. | پندرہ عام انگریزی الفاظ جلدی اور درست پڑھنا۔
+materials:
+- 15 word cards (the, and, said, was, you, they, here, have, come, some, what, where, there, my, to) | words written on paper squares
+- A fly swatter or spatula | a rolled-up newspaper
+prepare:
+- Write the words in clear, large letters.
+- Spread the cards on the floor or tape them to a wall.
+steps:
+- Read each word together and use it in a short sentence.
+- Say a word. Your child finds and "swats" it.
+- Your child reads the word aloud after swatting.
+- Speed up as your child gets better.
+- Swap: your child calls the word and you swat.
+- Remove the words your child knows well and practise the hard ones.
+- Find the sight words in a real book.
+- Count how many words your child read in one minute.
+script:
+- "Swat the word 'said'!"
+- "Can you use 'where' in a sentence?"
+- "Which word tricks you the most?"
+- "Let's find 'the' in this book."
+easier: Start with five words only.
+harder: Add 10 new sight words or ask your child to make sentences with three words.
+safety: Swat gently on the floor and not near anyone's face.
+success: Your child reads at least 12 of the 15 words instantly.
+talk:
+- Which word was the hardest?
+- Where do you see these words around the house?
+- Can you write one of the words from memory?
+
+## ENG-05
+title: Make a Mini Book | چھوٹی سی کتاب بنائیں
+subject: english
+band: 6-8
+minutes: 40
+screen: no
+why: Making their own book gives children a real reason to write. They feel proud to be an author and want to read it again and again.
+goal: Write and illustrate a four-page book with one or two sentences on each page. | چار صفحوں کی کتاب لکھنا اور تصویریں بنانا، ہر صفحے پر ایک یا دو جملے۔
+materials:
+- 2 sheets of paper | used paper with one clean side
+- Pencils and colours | pen only
+- Stapler or thread | a hole and a piece of wool
+prepare:
+- Fold two sheets in half to make an 8-page booklet.
+- Help your child choose a topic: my family, my cat, a day at the park.
+steps:
+- Plan the story: what happens at the start, middle and end.
+- Your child draws a picture on each page first.
+- Your child writes one sentence under each picture.
+- Help with spelling by sounding out words together.
+- Write a title on the cover and "by" with your child's name.
+- Staple or tie the book together.
+- Your child reads the book to a family member.
+- Keep the book on a special "family library" shelf.
+script:
+- "What happens first in your story?"
+- "Can you sound out the word 'park'?"
+- "What will you call your book?"
+- "You are a real author now!"
+easier: Your child draws and tells the story, and you write the words they say.
+harder: Write a longer story with speech marks and a "the end" page.
+safety: An adult uses the stapler for younger children.
+success: Your child writes a complete sentence on each page and reads the book aloud.
+talk:
+- What was the hardest part of making the book?
+- Who would you like to read it to?
+- What will your next book be about?
+
+## ENG-06
+title: Describe and Guess | بیان کرو اور پہچانو
+subject: english
+band: 6-8
+minutes: 15
+screen: no
+why: Describing words (adjectives) make speech and writing clear and interesting. A guessing game gives lots of practice.
+goal: Describe a hidden object using at least three adjectives about colour, shape, size or feel. | چھپی ہوئی چیز کو رنگ، شکل، سائز یا لمس کے کم از کم تین صفاتی الفاظ سے بیان کرنا۔
+materials:
+- A cloth bag | a pillowcase
+- 6-8 objects of different shapes and textures | fruits, spoons, toys
+prepare:
+- Put the objects in the bag without your child seeing.
+- Write a short list of helpful words: soft, hard, round, smooth, rough, big, small.
+steps:
+- You feel an object in the bag and describe it: "It is round, smooth and cold."
+- Your child guesses what it is.
+- Swap: your child feels an object without looking.
+- Your child describes it using three describing words.
+- You guess from the description.
+- Write the words used on a list.
+- Try describing something in the room without naming it.
+- Count how many describing words you used together.
+script:
+- "Is it soft or hard?"
+- "What shape does it feel like?"
+- "Can you give me one more describing word?"
+- "Wow, that was a clear description!"
+easier: Use only colour and size words, and look at the objects.
+harder: Describe a person or place with five adjectives, or write a description.
+safety: Do not put sharp, hot or breakable objects in the bag.
+success: Your child uses at least three different adjectives for each object.
+talk:
+- Which describing word is your favourite?
+- How would you describe your best friend?
+- Why are describing words useful in stories?
+
+## ENG-07
+title: Persuasive Letter | قائل کرنے والا خط
+subject: english
+band: 9-12
+minutes: 45
+screen: no
+why: Persuasive writing teaches children to give reasons and organise ideas. It is a real-life skill for asking, convincing and explaining.
+goal: Write a persuasive letter with a clear opinion, three reasons with examples, and a polite closing. | واضح رائے، مثالوں کے ساتھ تین وجوہات اور شائستہ اختتام کے ساتھ قائل کرنے والا خط لکھنا۔
+materials:
+- Lined paper | a notebook
+- Pencil and eraser | pen
+prepare:
+- Choose a fun topic, for example "We should have a family picnic every month" or "We should plant a tree in our street."
+- Decide who will receive the letter: parents, grandparents or a neighbour.
+steps:
+- Your child writes their opinion in one sentence.
+- Brainstorm reasons together and choose the best three.
+- Add an example or fact for each reason.
+- Teach linking words: firstly, also, finally, because.
+- Your child writes the letter: greeting, opinion, three reasons, closing.
+- Read it aloud and check it makes sense.
+- Fix spelling and punctuation together.
+- Your child gives the letter to the reader and waits for a reply.
+script:
+- "What do you want the reader to agree with?"
+- "Why should they agree? Give me a reason."
+- "Can you add an example to make it stronger?"
+- "How will you end your letter politely?"
+easier: Write two reasons with sentence starters provided.
+harder: Include an answer to someone who might disagree.
+safety: No special risks. If writing to someone outside the family, a parent delivers it.
+success: Your child writes a clear opinion with three reasons, linking words and a polite closing.
+talk:
+- Did your letter convince the reader?
+- What was your strongest reason?
+- Where do we see persuasive writing in real life?
+
+## ENG-08
+title: Book Club for Two | دو افراد کا کتاب کلب
+subject: english
+band: 9-12
+minutes: 40
+screen: no
+why: Talking about books helps children think deeply about characters and ideas. Reading the same book as a parent shows that reading matters.
+goal: Read a chapter, discuss characters and events, and give an opinion with evidence from the text. | ایک باب پڑھنا، کرداروں اور واقعات پر بات کرنا اور متن سے ثبوت کے ساتھ رائے دینا۔
+materials:
+- An English chapter book suitable for your child | a library book or borrowed book
+- Notebook for a "reading journal" | loose paper
+- Tea and a snack (optional) | water and fruit
+prepare:
+- Choose a book together and both read the same chapter during the week.
+- Prepare 4-5 questions about the chapter.
+steps:
+- Each person reads the chapter separately.
+- Your child writes two questions and one favourite sentence in the journal.
+- Meet for "book club" with a snack.
+- Take turns asking questions.
+- Talk about a character: what they did and why.
+- Your child gives an opinion and points to a sentence as evidence.
+- Predict what will happen in the next chapter.
+- Set the next chapter and meeting time.
+script:
+- "Why do you think the character did that?"
+- "Which sentence shows that?"
+- "Would you have done the same thing?"
+- "What do you predict will happen next?"
+easier: Read the chapter aloud together and discuss two questions.
+harder: Your child writes a one-page book review when the book is finished.
+safety: Check books are suitable for your child's age and family values.
+success: Your child discusses the chapter thoughtfully and supports opinions with evidence.
+talk:
+- Which character would you like to meet?
+- What did you learn from this chapter?
+- What makes a book hard to put down?
+
+## ENG-09
+title: Write a Formal Email | باضابطہ ای میل لکھنا
+subject: english
+band: 13-15
+minutes: 40
+screen: no
+why: Formal emails are needed for study, jobs and services. Learning the right tone and structure early gives teens confidence.
+goal: Write a clear formal email with a subject line, polite greeting, purpose, details and formal closing. | موضوع کی سطر، شائستہ آغاز، مقصد، تفصیل اور باضابطہ اختتام کے ساتھ واضح باقاعدہ ای میل لکھنا۔
+materials:
+- Paper for a first draft | notebook
+- A parent's email account (only if sending is agreed) | write on paper only
+prepare:
+- Choose a realistic purpose, for example asking a library about membership or asking a sports club about training times.
+- Show an example of a formal and an informal email.
+steps:
+- Compare formal and informal emails and list the differences.
+- Your teen writes a clear subject line, such as "Question about library membership".
+- Write a polite greeting: "Dear Sir or Madam," or the person's name.
+- State the purpose in the first sentence.
+- Add the details and questions in short paragraphs.
+- Close politely: "Thank you for your time. Kind regards," and name.
+- Read it aloud and check tone, spelling and clarity.
+- If you both agree, send it from a parent's account and wait for a reply.
+script:
+- "Would you write this to a friend? What should change?"
+- "Can the reader understand your purpose in the first line?"
+- "Is anything rude or too casual?"
+- "What information does the reader need to help you?"
+easier: Fill in a ready template with blanks.
+harder: Write a polite complaint email about a problem and suggest a solution.
+safety: Never share personal details (address, phone, school) without parent approval. Only send from a parent-approved account.
+success: Your teen writes an email with all parts, a formal tone and few mistakes.
+talk:
+- When will you need to write formal emails?
+- How does tone change how people respond?
+- What is the most important part of an email?
+
+## ENG-10
+title: Summarise the News | خبر کا خلاصہ
+subject: english
+band: 13-15
+minutes: 40
+screen: no
+why: Summarising shows true understanding and is used in exams, work and daily life. Reading news also helps teens tell facts from opinions.
+goal: Read an English news article, summarise it in five sentences and identify one fact and one opinion. | انگریزی خبر پڑھ کر پانچ جملوں میں خلاصہ لکھنا اور ایک حقیقت اور ایک رائے کی نشاندہی کرنا۔
+materials:
+- An English newspaper or a printed article | a news page chosen by a parent
+- Highlighter or pencil | a pen for underlining
+- Notebook | paper
+prepare:
+- Choose an article suitable for teens, about science, sport or the environment.
+- Read it yourself to check difficult words.
+steps:
+- Your teen reads the headline and predicts the story.
+- Read the article once fully.
+- Underline the answers to who, what, when, where, why and how.
+- Circle one sentence that is a fact and one that is an opinion.
+- Your teen writes a five-sentence summary in their own words.
+- Compare the summary with the article to check nothing important is missing.
+- Your teen reads the summary aloud.
+- Discuss whether the article was fair and balanced.
+script:
+- "What is the main point in one sentence?"
+- "How do you know this is a fact and not an opinion?"
+- "Which details are not important for a summary?"
+- "Is anyone's view missing from this article?"
+easier: Use a short article and write a three-sentence summary.
+harder: Compare how two newspapers report the same story.
+safety: A parent chooses the article to avoid upsetting content.
+success: Your teen writes an accurate five-sentence summary and correctly identifies a fact and an opinion.
+talk:
+- Why is it important to read news carefully?
+- How can headlines be misleading?
+- What topic would you like to follow in the news?
+
+## ENG-11
+title: Short Story Workshop | مختصر کہانی کی ورکشاپ
+subject: english
+band: 13-15
+minutes: 60
+screen: no
+why: Creative writing builds imagination, vocabulary and structure. Planning a story teaches teens how good stories are built.
+goal: Plan and write a short story of about 300 words with a clear character, problem, climax and resolution. | تقریباً تین سو الفاظ کی مختصر کہانی کی منصوبہ بندی کرنا اور لکھنا جس میں کردار، مسئلہ، عروج اور حل واضح ہوں۔
+materials:
+- Notebook and pen | loose paper
+- A story plan sheet: character, setting, problem, climax, ending | a list in the notebook
+prepare:
+- Prepare three story prompts, such as "The power goes out during a storm" or "A lost letter arrives 20 years late."
+- Explain the story mountain: beginning, problem, climax, resolution.
+steps:
+- Your teen chooses a prompt or invents one.
+- Fill the plan sheet in 10 minutes.
+- Write a strong first sentence that makes readers curious.
+- Write the full draft without stopping to fix mistakes.
+- Read the draft aloud and mark parts that are unclear.
+- Improve three sentences by adding senses or stronger verbs.
+- Check spelling, punctuation and speech marks.
+- Your teen reads the final story to the family.
+script:
+- "What does your main character want?"
+- "What stands in their way?"
+- "Can you show the feeling instead of telling it?"
+- "What will make the ending satisfying?"
+easier: Write a 150-word story with a plan sheet filled in together.
+harder: Write from two characters' points of view or add a twist ending.
+safety: No special risks. Respect the writing; give kind and specific feedback.
+success: Your teen's story has a clear structure and an interesting opening, and is about 300 words.
+talk:
+- Which part of your story are you most proud of?
+- What makes a story exciting?
+- Which author would you like to write like?

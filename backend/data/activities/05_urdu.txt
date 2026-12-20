@@ -1,0 +1,412 @@
+# LearnNest activity source file: Urdu (11 activities)
+
+## URD-01
+title: Alif Bay Pay Sound Game | الف بے پے کی آوازوں کا کھیل
+subject: urdu
+band: 3-5
+minutes: 15
+screen: no
+why: Hearing the first sound of a word is the start of reading. Linking Urdu letters to real objects makes the letters meaningful.
+goal: Say the sound of five Urdu letters and match each to an object that starts with that sound. | اردو کے پانچ حروف کی آواز نکالنا اور ہر ایک کو اسی آواز سے شروع ہونے والی چیز سے ملانا۔
+materials:
+- 5 letter cards: ا ب پ ت ٹ | letters written on paper squares
+- Objects or pictures: anar (pomegranate), bakri (goat toy), patang (kite), titli (butterfly) | simple drawings
+prepare:
+- Write five letters in large, clear shapes on cards.
+- Collect objects or draw pictures for each letter.
+steps:
+- Show the letter ا and say its sound clearly with the word "anar".
+- Your child repeats the sound and traces the letter with a finger.
+- Do the same for ب (bakri), پ (patang), ت (titli) and ٹ (tamatar).
+- Mix the pictures and lay the letter cards in a row.
+- Your child picks a picture, says the word and listens for the first sound.
+- Your child places the picture under the matching letter.
+- Play "I spy" in Urdu: "Main ne dekha kuch jo 'b' se shuru hota hai."
+- End by tracing each letter in the air together.
+script:
+- "Anar... what sound do you hear first?"
+- "Which letter makes the 'p' sound?"
+- "Can you find something in the room that starts with 'b'?"
+- "Let's draw the letter in the air!"
+easier: Use only two letters per day and many objects for each.
+harder: Add more letters, or ask your child to think of a new word for each letter.
+safety: Keep small toy objects away from children who put things in their mouth.
+success: Your child says the correct sound and matches most pictures to the right letter.
+talk:
+- Which letter is your favourite?
+- What words start with the first sound of your name?
+- Which letter shall we learn tomorrow?
+
+## URD-02
+title: Urdu Rhyme with Actions | حرکات کے ساتھ اردو نظم
+subject: urdu
+band: 3-5
+minutes: 10
+screen: no
+why: Rhymes build listening, memory and a love for language. Adding actions helps young children remember the words.
+goal: Say a short Urdu rhyme from memory with matching actions. | چھوٹی اردو نظم زبانی سنانا اور ساتھ مناسب حرکات کرنا۔
+materials:
+- A short rhyme your family knows, or the LearnNest rhyme below | any Urdu children's poem from a book
+- Space to move | the middle of a room
+prepare:
+- Choose a rhyme. You may use this original LearnNest rhyme: "Chhoti chidiya ur gayi, / Daal pe ja ke beth gayi, / Dana chuga, pani piya, / Phir se ghar ko laut gayi."
+- Think of one action for each line.
+steps:
+- Say the rhyme slowly once while your child listens.
+- Show the actions: flapping arms, sitting down, pecking, drinking, flying home.
+- Say line one together with the action.
+- Add one line at a time, repeating from the start each time.
+- Say the whole rhyme with actions three times.
+- Let your child say it alone while you only do the actions.
+- Try saying it in a whisper, then in a big voice, for fun.
+- Perform the rhyme for another family member.
+script:
+- "What does the little bird do first?"
+- "Can you show me how the bird drinks water?"
+- "Let's say it in a tiny whisper!"
+- "Who would like to hear your rhyme?"
+easier: Learn only the first two lines with actions.
+harder: Your child makes up a new verse about another animal.
+safety: Clear the space of sharp corners and toys before moving around.
+success: Your child says most of the rhyme from memory with the actions.
+talk:
+- Which line do you like best?
+- What other animal could we make a rhyme about?
+- Do you know any other Urdu rhymes?
+
+## URD-03
+title: Colours in Urdu Hunt | اردو میں رنگوں کی تلاش
+subject: urdu
+band: 3-5
+minutes: 15
+screen: no
+why: Learning colour words in Urdu builds vocabulary and pride in the home language. Hunting for colours makes it active and fun.
+goal: Name five colours in Urdu (laal, peela, neela, hara, safaid) and find objects of each colour. | اردو میں پانچ رنگوں کے نام لینا (لال، پیلا، نیلا، ہرا، سفید) اور ہر رنگ کی چیز ڈھونڈنا۔
+materials:
+- 5 coloured paper squares or crayons | coloured cloth pieces
+- A basket for collected things | a tray
+prepare:
+- Lay out the five colour squares on the floor.
+- Check the room has safe objects in those colours.
+steps:
+- Hold up red and say "laal". Your child repeats.
+- Do the same for peela, neela, hara and safaid.
+- Say, "Laal cheez dhoondo!" (Find something red!)
+- Your child finds an object and puts it on the red square.
+- Continue with each colour.
+- Point to objects and ask, "Yeh kaunsa rang hai?"
+- Let your child give you a colour to find.
+- Count the objects on each colour square together in Urdu.
+script:
+- "Yeh kaunsa rang hai?"
+- "Kya tum hara rang dhoond sakte ho?"
+- "What colour is your kameez today?"
+- "Shabaash! Bohat acha!"
+easier: Start with only laal, peela and neela.
+harder: Add kala, gulabi and narangi, and make two-word phrases like "laal seb".
+safety: Choose safe, unbreakable objects. Watch younger siblings with small items.
+success: Your child names at least five colours in Urdu and finds matching objects.
+talk:
+- What is your favourite rang?
+- What colour is the sky today?
+- Can you tell Abbu the Urdu colours?
+
+## URD-04
+title: Joining Letters Word Builder | حروف جوڑ کر لفظ بنائیں
+subject: urdu
+band: 6-8
+minutes: 20
+screen: no
+why: Urdu letters change shape when they join. Practising joining with cards helps children read and write real words.
+goal: Join two or three Urdu letters to make and read simple words such as "ab", "bat" and "ghar". | دو یا تین اردو حروف جوڑ کر "اب"، "بات" اور "گھر" جیسے آسان الفاظ بنانا اور پڑھنا۔
+materials:
+- Letter cards (ا ب ت گ ھ ر م ک ن) | letters written on paper squares
+- Notebook and pencil | a small whiteboard or slate
+prepare:
+- Write the letters in their full shapes on cards.
+- Choose 5-6 short words to build, such as اب، بات، گھر، کام، نام.
+steps:
+- Review the letter sounds with your child.
+- Show how ب changes its shape at the start of a word.
+- Place ب and ا side by side and read "ba" together.
+- Your child builds the word "اب" with cards and reads it.
+- Write the joined word in the notebook and show the joined shape.
+- Your child writes the joined word below yours.
+- Build and write three more words.
+- Play "read my word": you build a word and your child reads it.
+script:
+- "What sound do these two letters make together?"
+- "How does this letter change when it joins?"
+- "Can you build the word 'ghar'?"
+- "Read the word you built aloud."
+easier: Build two-letter words only, and trace your written words.
+harder: Build words with four letters and use them in a short sentence.
+safety: No special risks. Keep practice short so your child does not get tired.
+success: Your child builds, reads and writes at least four joined words.
+talk:
+- Which letter changes shape the most?
+- What word would you like to learn to write?
+- Can you find the word "ghar" in a book?
+
+## URD-05
+title: Picture Talk in Urdu | تصویر دیکھ کر اردو میں بات چیت
+subject: urdu
+band: 6-8
+minutes: 20
+screen: no
+why: Describing a picture builds spoken Urdu, new words and full sentences. It also trains careful looking.
+goal: Describe a picture in five or more full Urdu sentences. | ایک تصویر کو پانچ یا زیادہ مکمل اردو جملوں میں بیان کرنا۔
+materials:
+- A busy picture from a book, calendar or magazine | your own drawing of a bazaar or park
+- Paper and pencil for new words | notebook
+prepare:
+- Choose a picture with many things happening, like a market, park or wedding.
+- Think of 5-6 useful words: log, bachay, dukaan, phal, khel rahe hain.
+steps:
+- Look at the picture together quietly for one minute.
+- Ask, "Is tasveer mein kya ho raha hai?"
+- Your child names things they see in Urdu.
+- Help your child turn words into sentences: "Bachay khel rahe hain."
+- Use question words: kaun, kya, kahan, kyun.
+- Write new words in the notebook.
+- Your child gives a full description of five sentences without stopping.
+- Your child gives the picture a title in Urdu.
+script:
+- "Is tasveer mein kaun kaun hai?"
+- "Woh kya kar rahe hain?"
+- "Yeh kahan ho raha hai?"
+- "Ek aur jumla bolo!"
+easier: Your child names objects only, and you build sentences together.
+harder: Your child tells a story about what happens next in the picture.
+safety: Choose a picture suitable for children.
+success: Your child speaks five clear, full Urdu sentences about the picture.
+talk:
+- What new Urdu word did you learn today?
+- What would you add to the picture?
+- Which picture should we describe next time?
+
+## URD-06
+title: Urdu Word Bazaar | اردو الفاظ کا بازار
+subject: urdu
+band: 6-8
+minutes: 25
+screen: no
+why: Shop role-play gives children a reason to use Urdu words for fruits, vegetables and numbers. Real-life vocabulary sticks better.
+goal: Name ten fruits and vegetables in Urdu and use polite Urdu phrases to buy and sell. | دس پھلوں اور سبزیوں کے اردو نام بتانا اور خرید و فروخت کے لیے شائستہ اردو جملے استعمال کرنا۔
+materials:
+- Real fruits and vegetables from the kitchen | drawings on cards
+- Paper labels and a pencil | sticky notes
+- Play money | real small coins
+prepare:
+- Set up a "sabzi stall" with 10 items.
+- Write Urdu labels for each item: aam, kela, seb, aloo, tamatar, pyaz, gajar, bhindi, kheera, narangi.
+steps:
+- Name each item in Urdu together and touch it.
+- Your child places a label next to each item.
+- Teach phrases: "Yeh kitne ka hai?", "Ek kilo dein", "Shukriya".
+- You are the customer. Ask for items in Urdu.
+- Your child finds the item and says the price.
+- Swap roles. Your child buys three items using Urdu only.
+- Hide the labels and ask your child to name all items.
+- Use the items to cook or eat together afterwards.
+script:
+- "Bhai, aloo kitne ke hain?"
+- "Mujhe do kele dein."
+- "Is ko Urdu mein kya kehte hain?"
+- "Aap ka shukriya!"
+easier: Learn five items only and point instead of reading labels.
+harder: Your child writes a shopping list in Urdu script and reads it aloud.
+safety: Do not let young children handle knives if you cut fruit afterwards. Wash produce before eating.
+success: Your child names ten items in Urdu and uses polite phrases in the role-play.
+talk:
+- Which fruit name was new to you?
+- What do you say in Urdu to ask the price?
+- Can you use these words at the real bazaar?
+
+## URD-07
+title: Letter to Nani | نانی کے نام خط
+subject: urdu
+band: 9-12
+minutes: 40
+screen: no
+why: Writing a letter teaches the structure of Urdu writing and keeps family bonds strong. A real reader makes children care about good writing.
+goal: Write a short Urdu letter using the correct format: greeting, body and closing. | صحیح طریقے کے مطابق مختصر اردو خط لکھنا: آغاز، اصل بات اور اختتام۔
+materials:
+- Lined paper | a notebook page
+- A pencil and eraser | a pen
+- An envelope | a folded paper envelope you make together
+prepare:
+- Show an example letter layout: date, greeting, body, closing, name.
+- Choose a relative to receive the letter, like Nani or Khala.
+steps:
+- Discuss what to tell Nani: news, a question, a kind wish.
+- Write the date at the top.
+- Begin with a polite greeting such as "Pyari Nani Jaan, Assalam-o-Alaikum!"
+- Write 3-4 sentences of news.
+- Ask Nani one question about her life.
+- Close with "Aap ka pyara nawasa" or "Aap ki pyari nawasi" and the name.
+- Read the letter aloud and fix spelling with your help.
+- Copy it neatly, decorate the edges, and post or deliver it.
+script:
+- "What news would make Nani smile?"
+- "How do we start a letter politely in Urdu?"
+- "Read your sentence again. Does it sound right?"
+- "What question would you like to ask her?"
+easier: Write three sentences with a parent writing the hard words first.
+harder: Write a longer letter with paragraphs and use one Urdu muhavra correctly.
+safety: If sending by post, a parent writes the address. Do not share home details online.
+success: Your child writes a letter with a greeting, news, a question and a closing, mostly spelled correctly.
+talk:
+- How do you think Nani will feel when she reads it?
+- How are letters different from phone messages?
+- Who will you write to next?
+
+## URD-08
+title: Muhavare Charades | محاوروں کی اداکاری
+subject: urdu
+band: 9-12
+minutes: 30
+screen: no
+why: Urdu muhavare (idioms) make language rich and colourful. Acting them out helps children remember the meaning and use them correctly.
+goal: Explain the meaning of five Urdu idioms and use each in a sentence. | پانچ اردو محاوروں کا مطلب بتانا اور ہر ایک کو جملے میں استعمال کرنا۔
+materials:
+- Cards with idioms written on them | a list in a notebook
+- A timer | count to 60
+prepare:
+- Write 6-8 common idioms on cards, such as "aankh ka tara", "naach na jaane aangan terha", "oont ke munh mein zeera", "naak mein dam karna".
+- Know the meaning of each idiom.
+steps:
+- Read one idiom aloud and act it out in a funny way.
+- Ask, "What do you think it really means?"
+- Explain the true meaning simply.
+- Use it in a real-life sentence.
+- Your child picks a card and acts out the idiom silently.
+- Family members guess the idiom within one minute.
+- After guessing, your child explains its meaning and gives a sentence.
+- Write each learned idiom with its meaning in a notebook.
+script:
+- "Does it really mean an eye and a star?"
+- "When would someone say this?"
+- "Can you use it in a sentence about our family?"
+- "Which idiom is the funniest?"
+easier: Learn three simple idioms and act them out together.
+harder: Your child writes a short story using four idioms.
+safety: Clear space before acting. Keep the fun kind; no teasing.
+success: Your child explains and uses at least five idioms correctly.
+talk:
+- Why do people use idioms instead of plain words?
+- Do you know an English idiom with a similar meaning?
+- Which idiom will you use this week?
+
+## URD-09
+title: Read Aloud with Expression | تاثرات کے ساتھ بلند خوانی
+subject: urdu
+band: 9-12
+minutes: 25
+screen: no
+why: Reading aloud with feeling shows understanding and builds fluency. It also makes Urdu stories come alive for the whole family.
+goal: Read an Urdu passage aloud smoothly, with correct pauses and expression that matches the meaning. | اردو عبارت روانی سے، صحیح وقفوں اور معنی کے مطابق تاثرات کے ساتھ بلند آواز سے پڑھنا۔
+materials:
+- A short Urdu story or passage | a page from a children's magazine or school book
+- A pencil | your finger to follow the text
+prepare:
+- Choose a passage of about 150 words with some dialogue.
+- Read it yourself first to check difficult words.
+steps:
+- Read the passage aloud once as a model, with feeling.
+- Talk about the meaning and any new words.
+- Your child reads silently first and marks hard words with a light pencil dot.
+- Practise the hard words together.
+- Your child reads aloud, focusing on pauses at full stops and commas.
+- Read the dialogue in different voices for each character.
+- Your child reads it a final time to the family.
+- Ask two questions about the story to check understanding.
+script:
+- "How would this character sound if they were angry?"
+- "Where should we pause in this sentence?"
+- "What does this word mean?"
+- "That sounded like a real storyteller!"
+easier: Read a shorter passage, taking turns sentence by sentence.
+harder: Your child records a reading on a parent's phone and listens back to improve it.
+safety: If recording, keep recordings private to the family.
+success: Your child reads smoothly with few mistakes, pauses correctly and uses expression.
+talk:
+- What was the story about?
+- Which character did you enjoy reading the most?
+- What story should we read next?
+
+## URD-10
+title: Understanding an Iqbal Couplet | علامہ اقبال کے شعر کی تفہیم
+subject: urdu
+band: 13-15
+minutes: 40
+screen: no
+why: Poetry builds deep thinking and appreciation of Urdu's beauty. Allama Iqbal's poetry is part of Pakistan's heritage and gives teens ideas about purpose and character.
+goal: Read a couplet by Allama Iqbal, explain its meaning in simple prose, and connect it to real life. | علامہ اقبال کا ایک شعر پڑھنا، اس کا مطلب آسان نثر میں بیان کرنا اور اسے حقیقی زندگی سے جوڑنا۔
+materials:
+- A book of Iqbal's poetry or a school Urdu book | a couplet copied by a parent or teacher
+- An Urdu dictionary (optional) | ask an elder for difficult words
+- Notebook and pen | paper
+prepare:
+- Choose one well-known couplet suitable for teens, about effort, self-respect or hope.
+- Check the meaning of difficult words.
+steps:
+- Your teen reads the couplet aloud twice.
+- Underline difficult words and find their meanings together.
+- Your teen writes the couplet in simple everyday Urdu prose.
+- Discuss the main message in one sentence.
+- Your teen thinks of a real-life example of this message.
+- Your teen writes a paragraph of 80-100 words about the couplet.
+- Your teen recites the couplet from memory with good pronunciation.
+- Share the explanation with an elder and listen to their views.
+script:
+- "What feeling does this couplet give you?"
+- "Which word is the key to the meaning?"
+- "How does this message apply to young people today?"
+- "Why do you think people still read Iqbal?"
+easier: Read the couplet with a meaning provided and discuss only the main message.
+harder: Compare two couplets with similar themes and write a short comparison.
+safety: No special risks. Use trusted printed books for accurate text.
+success: Your teen explains the couplet in their own words and gives a fitting real-life example.
+talk:
+- Do you agree with the poet's message? Why?
+- Which other poets would you like to read?
+- How can poetry help people in hard times?
+
+## URD-11
+title: Urdu News Bulletin | اردو خبرنامہ
+subject: urdu
+band: 13-15
+minutes: 45
+screen: no
+why: Writing and presenting news builds formal Urdu, clear structure and confidence. It also teaches teens to separate facts from opinions.
+goal: Write and present a one-minute Urdu news bulletin with three short, factual news items. | تین مختصر حقائق پر مبنی خبروں کے ساتھ ایک منٹ کا اردو خبرنامہ لکھنا اور پیش کرنا۔
+materials:
+- Notebook and pen | paper
+- A table and chair for a "news desk" | any quiet corner
+- A timer | a clock
+prepare:
+- Listen to a short formal Urdu news report on radio or TV together, or read an Urdu newspaper headline.
+- Help your teen choose three family or neighbourhood "news" events, such as a new plant, a guest visit or a cricket match.
+steps:
+- Discuss formal news language: "Aaj ki ahem khabrein", "Tafseelat ke mutabiq".
+- Your teen writes three news items of 2-3 sentences each, using facts only.
+- Add a formal opening and closing.
+- Check that each item answers: kya, kab, kahan, kaun.
+- Practise reading with a clear, steady voice.
+- Time the bulletin to keep it to about one minute.
+- Your teen presents the bulletin at the news desk for the family.
+- The family asks one question as "viewers".
+script:
+- "Is this a fact or an opinion?"
+- "Does your news answer what, when, where and who?"
+- "Try reading more slowly and clearly."
+- "How would a real newsreader say this?"
+easier: Write one news item and read it with notes.
+harder: Add a short "interview" with a family member as part of the bulletin.
+safety: If recording, keep the video private to the family. Do not share personal family details publicly.
+success: Your teen writes three factual items in formal Urdu and presents them clearly in about one minute.
+talk:
+- What makes news trustworthy?
+- How is formal Urdu different from everyday Urdu?
+- What news story would you like to report next?

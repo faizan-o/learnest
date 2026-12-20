@@ -1,0 +1,425 @@
+# LearnNest activity source file: Science (11 activities)
+
+## SCI-01
+title: Sink or Float Tub | ڈوبے گا یا تیرے گا؟
+subject: science
+band: 3-5
+minutes: 20
+screen: no
+why: Guessing and then testing is how scientists think. Water play makes this exciting for small children.
+goal: Predict whether an object will sink or float, test it, and sort objects into two groups. | اندازہ لگانا کہ چیز ڈوبے گی یا تیرے گی، اسے آزمانا اور چیزوں کو دو گروہوں میں بانٹنا۔
+materials:
+- A large tub or bucket of water | a big cooking pot or the bathroom bucket
+- 8-10 safe household objects (spoon, leaf, plastic lid, stone, sponge) | any small waterproof toys
+- A towel | an old cloth
+prepare:
+- Fill the tub half full of water on a floor that can get wet.
+- Collect objects that are safe to get wet.
+- Draw two columns on paper: "Sink" and "Float".
+steps:
+- Show each object and talk about whether it is heavy or light.
+- Hold up the first object and ask, "Will it sink or float?"
+- Your child places it gently in the water and watches.
+- Put the object on the correct side of the paper or towel.
+- Repeat for all objects, asking for a guess each time.
+- Count which guesses were right.
+- Try a surprise: put a plastic lid in flat, then sideways.
+- Dry hands and toys together and tidy up.
+script:
+- "What do you think will happen?"
+- "Were you right? What surprised you?"
+- "Why do you think the stone sank?"
+- "Can we make the lid sink?"
+easier: Use only four objects with very clear results, like a stone and a sponge.
+harder: Shape a ball of foil into a boat and see how many coins it can carry before it sinks.
+safety: Never leave a young child alone with water, even a small amount. Wipe spills to prevent slipping.
+success: Your child makes guesses, tests them and sorts objects into sink and float groups.
+talk:
+- Which object surprised you most?
+- What other things float in the bath?
+- Why do boats float?
+
+## SCI-02
+title: Five Senses Walk | پانچ حواس کی سیر
+subject: science
+band: 3-5
+minutes: 25
+screen: no
+why: Children learn about the world through their senses. Naming what they see, hear, smell and feel builds observation and vocabulary.
+goal: Name the five senses and describe one thing noticed with each sense. | پانچوں حواس کے نام لینا اور ہر حس سے محسوس کی گئی ایک چیز بیان کرنا۔
+materials:
+- A small bag for collecting things | a pocket or a cloth bag
+- A simple 5-picture card (eye, ear, nose, hand, mouth) | draw the pictures on your palm with a pen
+prepare:
+- Draw a card with five boxes: see, hear, smell, touch, taste.
+- Choose a safe place: garden, park, rooftop or even inside the house.
+steps:
+- Point to your eyes, ears, nose, hands and mouth and name each sense.
+- Start walking slowly. Stop and ask, "What can you see?"
+- Close eyes for 10 seconds and ask, "What can you hear?"
+- Smell a flower, leaf or mint carefully.
+- Touch tree bark, a smooth stone and grass and describe each.
+- At home, taste one safe snack together and describe it: sweet, salty or sour.
+- Tick each box on the card as you go.
+- Lay out collected items and talk about them.
+script:
+- "Close your eyes. What sounds can you hear?"
+- "Is this rough or smooth?"
+- "What does this smell like?"
+- "Which sense helped you the most today?"
+easier: Focus on just seeing and hearing on the first walk.
+harder: Make a sense map: draw where you heard, saw and smelled each thing.
+safety: Do not taste anything found outside. Avoid touching unknown plants, insects or sharp objects. Wash hands afterwards.
+success: Your child names all five senses and describes something for each one.
+talk:
+- What was the loudest thing you heard?
+- What was the softest thing you touched?
+- How do animals use their senses?
+
+## SCI-03
+title: Grow a Bean in a Jar | شیشی میں بیج اگائیں
+subject: science
+band: 3-5
+minutes: 15
+screen: no
+why: Watching a seed sprout teaches patience and shows how living things grow. Seeing roots through glass is exciting for children.
+goal: Plant a seed, water it, and describe how it changes over several days. | بیج بونا، اسے پانی دینا اور کچھ دنوں میں ہونے والی تبدیلی کو بیان کرنا۔
+materials:
+- A clear jar or glass | a clear plastic bottle cut in half by an adult
+- Paper towel or cotton wool | old newspaper or tissue
+- 2-3 dried beans or chickpeas | any seeds from the kitchen like moong
+- A little water | water in a cup
+prepare:
+- Soak the beans in water overnight.
+- Clean the jar and check it has no chips.
+steps:
+- Crumple the paper towel and push it into the jar.
+- Place beans between the paper and the glass so you can see them.
+- Your child adds a little water until the paper is damp, not flooded.
+- Put the jar in a bright place, but not in hot direct sun.
+- Each day, your child checks the beans and adds water if dry.
+- Draw a picture of the bean every day on a "growth chart".
+- Look for roots first, then a shoot.
+- After a week, talk about all the changes you saw.
+script:
+- "What do you think the bean needs to grow?"
+- "What has changed since yesterday?"
+- "Which part came out first: root or shoot?"
+- "Why do you think the shoot grows up?"
+easier: Use a fast seed like moong and only check every two days.
+harder: Grow one jar in light and one in a dark cupboard and compare.
+safety: Beans can be a choking risk. Do not eat seeds from the jar. Use a plastic container if glass may break.
+success: Your child waters the jar, notices changes and can explain roots and shoots in simple words.
+talk:
+- What do plants need to grow?
+- How are you like a growing bean?
+- Where should we plant the bean next?
+
+## SCI-04
+title: Shadow Tracker | سائے کا پیچھا
+subject: science
+band: 6-8
+minutes: 30
+screen: no
+why: Shadows show how the sun seems to move across the sky. This simple outdoor science helps children understand day, time and light.
+goal: Mark a shadow at different times of day and explain why its length and direction change. | دن کے مختلف اوقات میں سایہ نشان زد کرنا اور سمجھانا کہ اس کی لمبائی اور سمت کیوں بدلتی ہے۔
+materials:
+- Chalk | small stones to mark the ground
+- A stick or a bottle filled with sand | a standing toy or a broom handle in a bucket
+- A clock | a phone clock
+prepare:
+- Choose a sunny spot in the yard, roof or balcony that gets sun most of the day.
+- Fix the stick upright so it will not move all day.
+steps:
+- In the morning, your child marks the end of the stick's shadow with chalk.
+- Write the time next to the mark.
+- Repeat at noon and in the afternoon.
+- Compare the lengths. Which shadow is shortest?
+- Ask where the sun is in the sky each time. Do not look straight at it.
+- Your child stands in the same spot and traces their own shadow with your help.
+- Talk about why the shadow points away from the sun.
+- Draw a picture of the sun and shadows at three times of day.
+script:
+- "Where do you think the shadow will be after lunch?"
+- "Why is the noon shadow so short?"
+- "Which way does a shadow always point?"
+- "Could we use shadows to tell the time?"
+easier: Just trace your child's shadow in the morning and afternoon and compare.
+harder: Measure each shadow with a ruler and make a simple bar chart.
+safety: Never look directly at the sun. Use a hat and water if it is hot outside.
+success: Your child marks shadows correctly and explains that the shadow changes because the sun appears to move.
+talk:
+- How did people tell time before clocks?
+- Why do we have day and night?
+- Where does your shadow go at night?
+
+## SCI-05
+title: Melting Ice Race | برف پگھلنے کی دوڑ
+subject: science
+band: 6-8
+minutes: 30
+screen: no
+why: Ice melting shows how matter changes from solid to liquid. Testing ways to slow it down teaches fair testing and insulation.
+goal: Explain that heat turns ice into water and test which wrapping keeps ice frozen longest. | سمجھانا کہ گرمی برف کو پانی بنا دیتی ہے اور آزمانا کہ کون سا غلاف برف کو زیادہ دیر جمائے رکھتا ہے۔
+materials:
+- 4 ice cubes of the same size | small bags of frozen water
+- Wrapping materials: cloth, foil, newspaper, wool | any old fabric or paper
+- 4 small plates | bottle lids or bowls
+- A clock | a phone timer
+prepare:
+- Make ice cubes the night before.
+- Cut the wrapping materials into squares big enough to wrap a cube.
+steps:
+- Ask, "What is ice made of? What happens when it gets warm?"
+- Put one cube on a plate with no wrapping. This is the control.
+- Your child wraps the other cubes in different materials.
+- Predict which cube will melt last and write the guess down.
+- Check every 10 minutes and note what you see.
+- After 40 minutes, unwrap all cubes and compare sizes.
+- Talk about which material kept the cold in best.
+- Connect it to real life: why do we use a cooler box or quilt?
+script:
+- "Which do you think will melt first? Why?"
+- "What is making the ice melt?"
+- "Why do we keep one cube unwrapped?"
+- "Which material would you use for a lunch box?"
+easier: Compare just two cubes: one wrapped in cloth and one not wrapped.
+harder: Measure the melted water in each plate with a spoon and record the results in a table.
+safety: Wipe up water to prevent slipping. Do not put ice in the mouths of very young siblings.
+success: Your child explains melting in simple words and names the best insulating material from the test.
+talk:
+- Why did wool or cloth work well?
+- How do people keep things cold without a fridge?
+- What else melts when it gets warm?
+
+## SCI-06
+title: Magnet Treasure Hunt | مقناطیس سے خزانے کی تلاش
+subject: science
+band: 6-8
+minutes: 25
+screen: no
+why: Magnets feel like magic, but they follow simple rules. Testing objects teaches children to observe carefully and sort by properties.
+goal: Test objects with a magnet and explain that magnets attract some metals but not all materials. | مقناطیس سے چیزیں آزمانا اور بتانا کہ مقناطیس کچھ دھاتوں کو کھینچتا ہے مگر ہر چیز کو نہیں۔
+materials:
+- A magnet | a fridge magnet or a magnet from an old speaker (adult removes it)
+- 10 small objects: paper clip, coin, spoon, eraser, key, foil, pencil | anything small at home
+- Two bowls labelled "Yes" and "No" | two pieces of paper
+prepare:
+- Collect a mix of metal and non-metal objects.
+- Keep the magnet away from phones, cards and screens.
+steps:
+- Let your child feel the magnet pull on a paper clip.
+- Show each object and ask your child to predict "yes" or "no".
+- Your child tests the object with the magnet.
+- Sort the object into the Yes or No bowl.
+- Notice that some metals (like steel) stick but others (like aluminium foil) do not.
+- Try to pull a paper clip through paper or a thin book.
+- Hide paper clips in a tray of rice and "fish" for them with the magnet.
+- Count the treasure found and talk about the results.
+script:
+- "Do you think the magnet will pick this up?"
+- "Are all metals magnetic?"
+- "Can the magnet work through paper?"
+- "Where do we use magnets at home?"
+easier: Test only five objects with very clear results.
+harder: Find out how many paper clips the magnet can hold in a chain.
+safety: Small magnets are very dangerous if swallowed. Use a large magnet and keep small ones away from young children. Keep magnets away from phones and bank cards.
+success: Your child makes predictions, sorts objects correctly and says that only some metals are magnetic.
+talk:
+- Which result surprised you?
+- How could a magnet help find a lost needle?
+- What do you think is inside a magnet?
+
+## SCI-07
+title: Make a Water Filter | پانی صاف کرنے کا فلٹر بنائیں
+subject: science
+band: 9-12
+minutes: 45
+screen: no
+why: Clean water is important for health. Building a filter shows how layers trap dirt, and why real drinking water still needs boiling or proper treatment.
+goal: Build a layered filter, compare dirty and filtered water, and explain why filtered water is still not safe to drink. | تہہ دار فلٹر بنانا، گندے اور صاف کیے گئے پانی کا موازنہ کرنا اور بتانا کہ یہ پانی پھر بھی پینے کے قابل کیوں نہیں۔
+materials:
+- A plastic bottle cut in half by an adult | a funnel or a cone of thick paper
+- Cotton wool or a clean cloth | a tissue or coffee filter
+- Sand, small gravel and charcoal pieces (from a coal stove) | only sand and gravel
+- Muddy water in a cup | water mixed with soil and leaves
+prepare:
+- An adult cuts the bottle and makes the edges safe with tape.
+- Wash the sand and gravel to remove dust.
+- Make the muddy water.
+steps:
+- Look at the muddy water and describe it.
+- Turn the top half of the bottle upside down into the bottom half.
+- Put cotton wool in the neck first.
+- Add layers: charcoal, then sand, then gravel on top.
+- Pour the muddy water in slowly.
+- Wait and watch the water drip through.
+- Compare the filtered water with the muddy water in two clear cups.
+- Discuss why germs can still be in the water even if it looks clean.
+script:
+- "What job does each layer do?"
+- "Why do you think the gravel goes on top?"
+- "Does clear water always mean safe water?"
+- "How do families make water safe to drink?"
+easier: Use only cloth and sand, and focus on comparing before and after.
+harder: Change the order of layers and test which order gives the clearest water.
+safety: Never drink the filtered water. An adult cuts the bottle. Wash hands after handling muddy water and charcoal.
+success: Your child builds the filter, observes clearer water and explains that boiling or treatment is still needed.
+talk:
+- Why is clean water important for health?
+- How does our home get safe drinking water?
+- How could this idea help people after a flood?
+
+## SCI-08
+title: Rain Gauge and Weather Diary | بارش ناپنے کا آلہ اور موسم کی ڈائری
+subject: science
+band: 9-12
+minutes: 30
+screen: no
+why: Measuring weather turns everyday observation into data. Children learn to record, compare and spot patterns over time.
+goal: Make a rain gauge, keep a weather diary for a week, and describe patterns in the data. | بارش ناپنے کا آلہ بنانا، ایک ہفتے تک موسم کی ڈائری لکھنا اور معلومات میں نمونے بیان کرنا۔
+materials:
+- A clear plastic bottle | a clear jar with straight sides
+- A ruler and tape | a paper strip marked in centimetres
+- A notebook for the diary | sheets of paper stapled together
+prepare:
+- An adult cuts the top off the bottle and turns it upside down as a funnel.
+- Tape a ruler or marked strip on the side, with zero at the bottom.
+steps:
+- Your child places the gauge in an open place away from walls and trees.
+- Make a diary table: date, rain (mm), temperature feel, clouds, wind.
+- Check at the same time every day and write the rain amount.
+- Empty the gauge after each reading.
+- Describe the sky: clear, some clouds, cloudy.
+- Notice wind using a leaf or cloth: still, light, or strong.
+- At the end of the week, find the wettest and driest days.
+- Draw a simple bar graph of rain for each day.
+script:
+- "Why do we check at the same time every day?"
+- "What do you notice about the clouds before rain?"
+- "Which day had the most rain?"
+- "Can you predict tomorrow's weather?"
+easier: Record only sunny, cloudy or rainy with pictures for one week.
+harder: Compare your data with the weather forecast and see how accurate the forecast was.
+safety: Do not go out to check the gauge during storms or lightning. An adult cuts the bottle.
+success: Your child keeps the diary for a week and describes at least one pattern.
+talk:
+- How does weather affect farmers?
+- Why do we have a monsoon season in Pakistan?
+- What did you learn about our local weather?
+
+## SCI-09
+title: Simple Circuit with a Torch Battery | ٹارچ کی بیٹری سے سادہ سرکٹ
+subject: science
+band: 9-12
+minutes: 40
+screen: no
+why: Electricity powers our homes, but it is invisible. A safe battery circuit shows how current flows in a loop.
+goal: Build a simple circuit to light a bulb and explain why the circuit must be a complete loop. | بلب جلانے کے لیے سادہ سرکٹ بنانا اور سمجھانا کہ سرکٹ مکمل دائرہ کیوں ہونا چاہیے۔
+materials:
+- A 1.5 V torch battery (AA or D) | batteries from a TV remote
+- A small torch bulb or LED from an old toy | a bulb from a broken toy torch
+- 2 pieces of wire or strips of kitchen foil | foil folded into thin strips
+- Tape | rubber bands
+prepare:
+- Check the battery is not leaking or damaged.
+- Prepare foil strips about 15 cm long, folded several times to be strong.
+steps:
+- Talk about where electricity comes from and why we never touch sockets.
+- Look at the battery's plus (+) and minus (-) ends.
+- Tape one foil strip to the plus end.
+- Tape another strip to the minus end.
+- Touch one strip to the bottom of the bulb and the other to its side.
+- Watch the bulb light up. Then break the loop and see it go out.
+- Add a "switch": a paper clip that can connect and disconnect the foil.
+- Draw the circuit with simple symbols.
+script:
+- "Why did the light turn off when we broke the loop?"
+- "What does a switch do?"
+- "What could you use instead of wire?"
+- "Why is it safe with a small battery but not a wall socket?"
+easier: Use a battery-powered toy and show how the switch opens and closes the circuit.
+harder: Test materials (coin, eraser, pencil lead, spoon) to see which conduct electricity.
+safety: Use only small household batteries. NEVER use wall sockets or mains electricity. Do not connect the two battery ends directly together for long as it gets hot. Never cut open batteries.
+success: Your child builds a working circuit and explains that electricity needs a complete path.
+talk:
+- Where are the switches in our home?
+- Why do wires have plastic covers?
+- What would happen in a torch if the loop broke?
+
+## SCI-10
+title: Measure Your Reaction Time | اپنا ردعمل کا وقت ناپیں
+subject: science
+band: 13-15
+minutes: 40
+screen: no
+why: This experiment uses a ruler and gravity to measure how fast the brain responds. Teens practise repeated trials, averages and fair testing.
+goal: Measure reaction time with a falling ruler, repeat trials, calculate an average and test one variable fairly. | گرتے ہوئے رولر سے ردعمل کا وقت ناپنا، کئی بار دہرانا، اوسط نکالنا اور ایک متغیر کو منصفانہ طریقے سے آزمانا۔
+materials:
+- A 30 cm ruler | a straight stick marked every centimetre
+- Notebook and pen | paper
+- A calculator (optional) | work it out by hand
+prepare:
+- Prepare a results table with columns for trial number and distance caught (cm).
+- Explain the conversion: a shorter catch distance means a faster reaction.
+steps:
+- The partner holds the ruler at the top, with zero between your teen's open finger and thumb.
+- Without warning, the partner drops the ruler and your teen catches it.
+- Record the number where the fingers caught it.
+- Repeat 5 times and calculate the average distance.
+- Convert to time with t = square root of (2 x distance in metres / 9.8).
+- Choose one variable to test: writing hand vs other hand, or before vs after exercise.
+- Keep everything else the same and repeat 5 more trials.
+- Compare results and write a conclusion with one limitation.
+script:
+- "Why do we repeat the test 5 times instead of once?"
+- "What must stay the same to make it fair?"
+- "Does a smaller number mean faster or slower?"
+- "What could make your results less accurate?"
+easier: Compare distances only, without converting to time.
+harder: Test the whole family, make a graph, and discuss whether age affects reaction time.
+safety: Hold the ruler away from faces and eyes. Use a plastic or wooden ruler without sharp edges.
+success: Your teen records repeated trials, calculates an average and explains what makes the test fair.
+talk:
+- Why is reaction time important for drivers and cricketers?
+- What surprised you about your results?
+- How could you improve this experiment?
+
+## SCI-11
+title: Pendulum Investigation | پنڈولم کی تحقیق
+subject: science
+band: 13-15
+minutes: 50
+screen: no
+why: Pendulums were used in clocks for centuries. Testing them teaches teens to change one variable at a time and draw conclusions from data.
+goal: Plan a fair test to find out which factor changes a pendulum's swing time, and present results in a table and graph. | منصفانہ تجربہ بنا کر معلوم کرنا کہ کون سی چیز پنڈولم کے جھولنے کا وقت بدلتی ہے اور نتائج جدول اور گراف میں پیش کرنا۔
+materials:
+- String (1 metre) | strong thread or a shoelace
+- A weight: a bunch of keys or a nut | a small bag of rice tied with string
+- Tape and a table edge to hang from | a door frame or chair back
+- A stopwatch | a phone stopwatch
+prepare:
+- Tie the weight to the string and tape the top firmly to the table edge.
+- Prepare a table with columns: string length, weight, release angle, time for 10 swings.
+steps:
+- Ask your teen to predict: does length, weight or starting angle change the swing time?
+- Start with a 60 cm string. Pull back a small angle and release.
+- Time 10 full swings and divide by 10 to get one swing time.
+- Change only the length (40 cm, 20 cm) and repeat.
+- Next, keep the length the same and change only the weight.
+- Then keep length and weight the same and change only the angle.
+- Plot a graph of length against swing time.
+- Write a conclusion: which variable mattered and which did not?
+script:
+- "Which variable are we changing in this test?"
+- "Why do we time 10 swings instead of 1?"
+- "Do your results match your prediction?"
+- "How could clockmakers use this idea?"
+easier: Test length only, with three lengths, and describe the pattern.
+harder: Check if the time is proportional to the square root of length and discuss errors.
+safety: Swing the weight gently and keep faces away from the swing path. Use a soft weight indoors.
+success: Your teen changes one variable at a time, records data correctly and identifies length as the main factor.
+talk:
+- Why is changing only one variable important?
+- Where else might pendulums be used?
+- What would you test next?

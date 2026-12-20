@@ -1,0 +1,419 @@
+# LearnNest activity source file: Mathematics (11 activities)
+
+## MAT-01
+title: Counting Beans into Cups | دانے گن کر کپ میں ڈالیں
+subject: math
+band: 3-5
+minutes: 15
+screen: no
+why: Young children often say numbers without matching them to objects. Moving one bean for each number builds real counting.
+goal: Count up to 10 objects by touching each one once and say how many there are. | ہر چیز کو ایک بار چھو کر دس تک گننا اور بتانا کہ کل کتنی ہیں۔
+materials:
+- 30 large dried beans (rajma or lobia) | buttons, bottle caps or pebbles
+- 5 small cups | yogurt pots or a muffin tray
+- Paper slips with numbers 1-5 | numbers written with a marker on the cups
+prepare:
+- Write numbers 1 to 5 on paper slips and put one in front of each cup.
+- Put the beans in a bowl on a tray so they do not roll away.
+- Sit on the floor or at a low table.
+steps:
+- Count the cups together, pointing to each one.
+- Point to the number 1 and ask, "How many beans go here?"
+- Your child drops one bean in and says "one".
+- Move to number 2. Count each bean out loud as it drops in.
+- Continue up to 5, slowing down if your child rushes.
+- Tip one cup out and count the beans together to check.
+- Mix the slips and let your child fill the cups again.
+- When ready, try numbers up to 10 with bigger cups.
+script:
+- "Let's touch each bean as we count."
+- "How many beans are in this cup?"
+- "Which cup has the most beans?"
+- "Let's check together. One, two, three..."
+easier: Use only cups 1, 2 and 3, and count together with your hand over theirs.
+harder: Ask "How many more beans do we need to make 5?" or go up to 20.
+safety: Beans can be a choking risk. Stay with your child the whole time and do not use beans with children who put things in their mouth.
+success: Your child counts out the right number of beans for each cup without help.
+talk:
+- Which cup was the hardest to fill?
+- What else at home can we count?
+- How many beans do you think fit in your hand?
+
+## MAT-02
+title: Shape Hunt at Home | گھر میں شکلوں کی تلاش
+subject: math
+band: 3-5
+minutes: 20
+screen: no
+why: Shapes are everywhere in daily life. Finding them in real objects helps children notice edges, corners and patterns.
+goal: Name and find circles, squares, triangles and rectangles in everyday objects. | روزمرہ چیزوں میں دائرہ، مربع، تکون اور مستطیل پہچاننا اور ان کے نام بتانا۔
+materials:
+- Paper and a marker | chalk on the floor
+- A bag or basket for found objects | a cushion cover or tray
+prepare:
+- Draw a large circle, square, triangle and rectangle on a sheet of paper.
+- Check the room for objects in each shape, such as a plate, tile, roti, book or clock.
+steps:
+- Show the shape sheet and trace each shape with your finger together.
+- Count the sides and corners of each shape together.
+- Say, "Let's be shape detectives!" and start with circles.
+- Your child finds a circle object and brings it or points to it.
+- Ask your child to trace the edge of the object with a finger.
+- Do the same for squares, triangles and rectangles.
+- Place each object on the matching drawing.
+- Count how many objects you found for each shape.
+script:
+- "How many corners does this have?"
+- "Is this round or does it have straight sides?"
+- "Can you find something shaped like a triangle in the kitchen?"
+- "Which shape did we find the most?"
+easier: Hunt only for circles and squares.
+harder: Look for 3D shapes too, such as a cube (dice), cylinder (tin) and sphere (ball).
+safety: Avoid sharp or breakable objects like glass plates. Stay out of the stove area.
+success: Your child names the four shapes and finds at least one real example of each.
+talk:
+- What shape is your favourite?
+- Why do you think wheels are circles?
+- What shapes can you see outside the window?
+
+## MAT-03
+title: Pattern Train | نمونوں کی ریل گاڑی
+subject: math
+band: 3-5
+minutes: 15
+screen: no
+why: Spotting and continuing patterns is an early building block for maths and reading. It trains children to notice what comes next.
+goal: Copy and continue simple AB and ABC patterns using objects. | چیزوں سے سادہ نمونے (جیسے اے بی، اے بی سی) بنانا اور انہیں آگے بڑھانا۔
+materials:
+- 20 small objects in two or three colours | spoons and forks, or two kinds of pasta
+- A long strip of paper as a "track" | a line of tape on the floor
+prepare:
+- Collect two types of objects, such as red and blue bottle caps.
+- Lay down the paper track on the floor.
+steps:
+- Make a pattern on the track: red, blue, red, blue.
+- Say it out loud together in a sing-song voice.
+- Ask, "What comes next on the train?"
+- Your child adds the next piece and says the pattern again.
+- Make a mistake on purpose and ask your child to find it.
+- Let your child make their own pattern for you to continue.
+- Try a clap-stamp pattern with your body: clap, stamp, clap, stamp.
+- Try an ABC pattern: spoon, fork, cap.
+script:
+- "Red, blue, red, blue... what comes next?"
+- "Oops, did I make a mistake? Where?"
+- "Can you make a pattern for me?"
+- "Can we make the pattern with sounds?"
+easier: Use only AB patterns with two very different objects.
+harder: Try AAB or ABB patterns, or ask your child to explain the rule in words.
+safety: Use large objects for children who still put things in their mouth. Supervise at all times.
+success: Your child continues an AB pattern correctly for at least four more pieces.
+talk:
+- Where do you see patterns in your clothes or at home?
+- Which pattern was the trickiest?
+- Can you make a pattern with your feet?
+
+## MAT-04
+title: Rupee Shop Role-Play | روپے کی دکان
+subject: math
+band: 6-8
+minutes: 30
+screen: no
+why: Money makes adding and subtracting real. Children learn coin values, adding prices and giving change in a fun game.
+goal: Add two prices, pay with coins and notes, and work out the change. | دو چیزوں کی قیمت جمع کرنا، سکوں اور نوٹوں سے ادائیگی کرنا اور بقایا رقم نکالنا۔
+materials:
+- Real coins and small notes (Rs 1, 2, 5, 10, 20, 50) | paper money with numbers written on it
+- 8-10 kitchen items as shop goods | toys or empty packets
+- Small price tags | sticky notes or paper with tape
+prepare:
+- Put price tags on the items, keeping prices under Rs 50 at first.
+- Set up a "shop counter" on a table and give your child a small purse of money.
+- Decide who is the shopkeeper first.
+steps:
+- Look at the coins and notes together and say each value.
+- Ask your child to make Rs 15 in two different ways.
+- You are the shopkeeper. Your child chooses one item and pays.
+- Your child chooses two items and adds the prices on paper or with coins.
+- Your child pays with a bigger note, such as Rs 50.
+- Count up together from the price to the note to find the change.
+- Swap roles. Your child is the shopkeeper and gives change.
+- Write each sale in a small "shop book" and add up the day's total.
+script:
+- "How much do both items cost together?"
+- "If you give me 50, how much change should I give you?"
+- "Can you count up from 35 to 50?"
+- "Is there a cheaper way to buy these?"
+easier: Use only Rs 1, 2, 5 and 10 coins and prices under Rs 20.
+harder: Add a "10% off" sale or a budget limit such as "You have Rs 100 for three items."
+safety: Wash hands after handling real coins. Keep coins away from younger siblings who may swallow them.
+success: Your child adds two prices and gives correct change at least three times.
+talk:
+- Which item would you buy with your own money?
+- Why do shopkeepers need to be good at maths?
+- How can we check our change at a real shop?
+
+## MAT-05
+title: Roti Fractions | روٹی کے حصے (کسر)
+subject: math
+band: 6-8
+minutes: 20
+screen: no
+why: Fractions are easier to understand when children can see and eat them. Sharing a roti fairly shows halves and quarters clearly.
+goal: Divide a whole into halves and quarters, name each part, and show that equal parts must be the same size. | ایک پوری چیز کو آدھے اور چوتھائی حصوں میں بانٹنا، ہر حصے کا نام بتانا اور سمجھنا کہ برابر حصے ایک جیسے ہوتے ہیں۔
+materials:
+- 2 rotis or chapatis | paper circles cut from old cardboard
+- A clean plate | a clean tray
+- A pencil and paper | chalk board
+prepare:
+- Make or warm two rotis, and let them cool before touching.
+- Wash hands with your child.
+- Draw a circle on paper for writing fraction names.
+steps:
+- Show one whole roti and say, "This is one whole."
+- Ask, "How can we share this between two people fairly?"
+- Your child folds or tears it into two parts. Check if the parts are equal.
+- Name each part "one half" and write 1/2 on the paper.
+- Fold the second roti into four equal parts and name them "quarters" (1/4).
+- Put two quarters on top of one half to compare them.
+- Ask, "Would you rather have one half or one quarter?"
+- Share the pieces at snack time using fraction words.
+script:
+- "Are these two parts the same size?"
+- "How many quarters make one whole?"
+- "Is one half bigger or smaller than one quarter?"
+- "If we have 4 people, how should we cut it?"
+easier: Practise only halves with paper circles and simple folding.
+harder: Try eighths, or ask "What is 3/4 of a roti?" and show it.
+safety: Let the roti cool before handling. Wash hands before and after touching food.
+success: Your child makes equal halves and quarters and names them correctly.
+talk:
+- Where do we share things into equal parts at home?
+- What happens if the parts are not equal?
+- How would you share a pizza between 8 people?
+
+## MAT-06
+title: Number Line Hopscotch | نمبر لائن پر چھلانگیں
+subject: math
+band: 6-8
+minutes: 20
+screen: no
+why: Jumping along a number line connects maths with movement. Children feel what adding and subtracting mean.
+goal: Use a number line to add and subtract numbers up to 20 by jumping forwards and backwards. | نمبر لائن پر آگے پیچھے چھلانگ لگا کر بیس تک کے اعداد جمع اور تفریق کرنا۔
+materials:
+- Chalk for the floor or yard | masking tape and paper numbers indoors
+- A dice | small paper cards with numbers 1-6
+prepare:
+- Draw a number line from 0 to 20 with big steps, about one child's jump apart.
+- Clear space so your child can jump safely.
+steps:
+- Walk along the number line together saying each number.
+- Your child stands on 3. Say, "Jump forward 2. Where are you?"
+- Write the sum together: 3 + 2 = 5.
+- Roll the dice and jump forward that many spaces.
+- Try backward jumps for subtraction: "Start at 10, jump back 4."
+- Write the subtraction sentence: 10 - 4 = 6.
+- Let your child make up a question for you to jump.
+- Finish with a "race to 20" game using the dice.
+script:
+- "Where will you land if you jump forward 3?"
+- "Which way do we go when we take away?"
+- "Can you check your answer by jumping back?"
+- "Make a question for me to solve!"
+easier: Use a line from 0 to 10 and only forward jumps.
+harder: Jump in twos, fives or tens, or start at numbers like 47 on a longer line.
+safety: Use a flat, dry surface without furniture corners nearby. Wear shoes outdoors.
+success: Your child solves addition and subtraction questions by jumping and writes them correctly.
+talk:
+- Is jumping forward or backward easier? Why?
+- How could a number line help with bigger numbers?
+- What was your favourite question?
+
+## MAT-07
+title: Double the Recipe | ترکیب کو دُگنا کریں
+subject: math
+band: 9-12
+minutes: 40
+screen: no
+why: Cooking uses multiplication, fractions and measuring in real life. Scaling a recipe shows why maths matters at home.
+goal: Multiply and divide recipe amounts, including fractions, to serve more or fewer people. | زیادہ یا کم لوگوں کے لیے ترکیب کی مقدار کو ضرب اور تقسیم کرنا، کسروں سمیت۔
+materials:
+- A simple recipe card, such as fruit chaat or shakarparay | a family recipe written by hand
+- Measuring cups and spoons | a cup and a tablespoon used the same way every time
+- Paper and pencil | a notebook
+prepare:
+- Write a recipe for 4 people with amounts like 1/2 cup and 2 tablespoons.
+- Make sure the ingredients are available if you plan to cook it.
+steps:
+- Read the recipe together and circle every number.
+- Ask, "If 8 people are coming, how much of each thing do we need?"
+- Your child doubles each amount and writes a new list.
+- Talk about doubling fractions: 1/2 cup doubled is 1 cup.
+- Now ask, "What if only 2 people are eating?" and halve the recipe.
+- Check answers together using measuring cups.
+- Cook the doubled or halved recipe together if possible.
+- Taste and check: did the recipe still work?
+script:
+- "What does 'double' mean in maths?"
+- "What is half of 3/4 of a cup?"
+- "How can you check your answer with the measuring cups?"
+- "Which ingredient was hardest to change?"
+easier: Use a recipe with whole numbers only, like 2 bananas and 4 spoons of yogurt.
+harder: Scale the recipe for 6 people (multiply by 1.5) or convert cups to grams.
+safety: An adult handles the stove, knives and hot pans. Check for food allergies.
+success: Your child correctly doubles and halves all amounts, including fractions.
+talk:
+- When else do we need to multiply in the kitchen?
+- What would happen if we got the salt wrong?
+- How would you scale a recipe for 12 people?
+
+## MAT-08
+title: Bazaar Budget Challenge | بازار کے بجٹ کا چیلنج
+subject: math
+band: 9-12
+minutes: 45
+screen: no
+why: Budgeting teaches adding, subtracting, estimating and percentages. It also teaches children to make careful choices with money.
+goal: Plan a shopping list within a budget, compare prices and calculate simple percentage discounts. | بجٹ کے اندر خریداری کی فہرست بنانا، قیمتوں کا موازنہ کرنا اور آسان فیصد رعایت نکالنا۔
+materials:
+- A real or pretend shopping list | a page from a notebook
+- Price information from a shop visit or a flyer | prices you write from memory
+- A calculator (optional, for checking) | do it on paper
+prepare:
+- Choose a budget, for example Rs 1,000 for a family snack day.
+- Collect prices of 10-15 items from a recent shop visit, receipt or flyer.
+- Write a few "sale" prices such as "20% off juice".
+steps:
+- Explain the goal: buy snacks for the family without going over the budget.
+- Your child estimates the cost of their list first by rounding.
+- Your child adds the exact prices on paper.
+- If the total is too high, your child swaps or removes items.
+- Teach 10% by dividing by 10. Then 20% is double 10%.
+- Your child works out the sale prices and checks if the sale is worth it.
+- Compare two pack sizes: which is cheaper per item?
+- If possible, go to the shop and let your child buy the list and check the receipt.
+script:
+- "Roughly how much do you think this will cost?"
+- "How much money is left after these items?"
+- "Is the big pack really cheaper? How can we check?"
+- "What would you remove to stay within budget?"
+easier: Use a budget of Rs 200 and round prices to the nearest 10.
+harder: Add tax, compare three shops, or plan a full week of school snacks.
+safety: In the bazaar, stay together and keep money in a safe pocket or bag.
+success: Your child makes a list under budget and calculates at least two discounts correctly.
+talk:
+- Was it hard to stay under budget? Why?
+- What is a "want" and what is a "need"?
+- How can maths help families save money?
+
+## MAT-09
+title: Measure the Home: Area and Perimeter | گھر کی پیمائش: رقبہ اور احاطہ
+subject: math
+band: 9-12
+minutes: 40
+screen: no
+why: Area and perimeter can feel abstract on paper. Measuring real rooms shows why builders, painters and carpet sellers need maths.
+goal: Measure lengths, calculate the perimeter and area of rectangles, and choose the right unit. | لمبائی ناپنا، مستطیل کا احاطہ اور رقبہ نکالنا اور مناسب اکائی منتخب کرنا۔
+materials:
+- A measuring tape | a 1-metre string marked with a ruler
+- Paper and pencil | a notebook
+- Floor tiles to count (if your floor has them) | foot steps as a rough unit
+prepare:
+- Clear the edges of one room, a bed or a rug so it can be measured.
+- Draw a quick sketch of the room shape on paper.
+steps:
+- Explain that perimeter is the distance around and area is the space inside.
+- Your child walks around the rug's edge to "feel" the perimeter.
+- Measure the length and width of the rug and write them down.
+- Add all four sides to get the perimeter.
+- Multiply length by width to get the area in square metres or square feet.
+- If you have tiles, count them to check the area another way.
+- Measure a room and work out how much carpet would be needed.
+- Draw a labelled plan of the room with all measurements.
+script:
+- "Which number tells us how far it is around the edge?"
+- "Why do we say 'square metres' for area?"
+- "How many tiles would fit along this wall?"
+- "If carpet costs Rs 500 per square metre, how much would this room cost?"
+easier: Measure small objects like a book or table using a ruler and count squares on squared paper.
+harder: Measure an L-shaped room by splitting it into two rectangles.
+safety: Do not climb on furniture to measure. Move heavy items with an adult.
+success: Your child calculates both perimeter and area correctly and explains the difference.
+talk:
+- When would a person need to know the perimeter?
+- Which room in our house is the biggest?
+- How did counting tiles help you check?
+
+## MAT-10
+title: Family Survey and Graph | خاندانی سروے اور گراف
+subject: math
+band: 13-15
+minutes: 60
+screen: no
+why: Statistics help us understand the world. Teens learn to collect data, find averages and present results honestly.
+goal: Collect data with a simple survey, calculate the mean, median and mode, and draw a clear graph. | سادہ سروے سے معلومات جمع کرنا، اوسط، وسطانیہ اور عادہ نکالنا اور واضح گراف بنانا۔
+materials:
+- Squared or plain paper | a notebook with lines drawn using a ruler
+- Ruler and coloured pencils | pen and pencil
+prepare:
+- Help your teen choose a question, such as "How many hours do family members sleep?" or "Favourite fruit?"
+- List 10-15 people who can answer (family, neighbours, cousins on the phone).
+steps:
+- Your teen writes a clear survey question with fixed answer choices or numbers.
+- Your teen collects answers and records them in a tally table.
+- For number answers, your teen orders the data from smallest to largest.
+- Calculate the mean (add all, divide by how many).
+- Find the median (the middle value) and the mode (the most common value).
+- Choose the right graph: bar chart for categories, line graph for change over time.
+- Draw the graph with a title, labelled axes and a scale.
+- Write three sentences about what the data shows and one limit of the survey.
+script:
+- "Is your question clear and fair?"
+- "Why might the mean and median be different?"
+- "Does your graph's scale start at zero?"
+- "What can and can't we conclude from only 12 people?"
+easier: Use category data only (favourite fruit) and find the mode and draw a bar chart.
+harder: Compare two groups (adults and children) and explain any differences.
+safety: Keep survey answers anonymous. Do not ask personal or sensitive questions.
+success: Your teen calculates mean, median and mode correctly and draws a fully labelled graph.
+talk:
+- What surprised you in the data?
+- How could someone make a graph that misleads people?
+- What would you ask in your next survey?
+
+## MAT-11
+title: Which Mobile Package? Equations in Real Life | کون سا موبائل پیکیج؟ مساوات کا استعمال
+subject: math
+band: 13-15
+minutes: 45
+screen: no
+why: Linear equations help us make smart choices, such as which phone or internet package is better value. This shows teens how algebra is used every day.
+goal: Write linear equations for two price plans, draw their graphs, and find where one becomes cheaper than the other. | دو قیمتوں کے منصوبوں کے لیے لکیری مساوات لکھنا، گراف بنانا اور معلوم کرنا کہ کب ایک سستا ہو جاتا ہے۔
+materials:
+- Graph paper | plain paper with a grid drawn with a ruler
+- Pencil, ruler and eraser | pen and a straight book edge
+- Two real or made-up package prices | examples written by the parent
+prepare:
+- Write two plans, for example: Plan A costs Rs 200 plus Rs 5 per GB, Plan B costs Rs 50 plus Rs 20 per GB.
+- Draw axes on graph paper: GB used (x) and total cost (y).
+steps:
+- Read both plans together and explain fixed cost and cost per unit.
+- Your teen makes a table of total cost for 0, 5, 10 and 15 GB for each plan.
+- Your teen writes equations: A: y = 200 + 5x and B: y = 50 + 20x.
+- Plot both lines on the graph.
+- Find the point where the lines cross.
+- Solve 200 + 5x = 50 + 20x to check the crossing point (x = 10).
+- Explain in words: below 10 GB, Plan B is cheaper; above 10 GB, Plan A is cheaper.
+- Use real family data usage to choose the best plan.
+script:
+- "What does the number in front of x mean?"
+- "Why do the lines cross at one point?"
+- "Which plan would you choose for Abbu? Why?"
+- "How does the graph agree with your algebra?"
+easier: Use tables only and find the cheaper plan for a few chosen amounts.
+harder: Add a third plan or a plan with a cap, and find all crossing points.
+safety: If you look up real prices online, a parent should be present. Never enter personal details on websites.
+success: Your teen writes correct equations, plots accurate lines and explains the crossing point.
+talk:
+- Where else do we see "fixed cost plus cost per unit"?
+- How can companies make deals look cheaper than they are?
+- What other choices could you compare with graphs?

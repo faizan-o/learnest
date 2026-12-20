@@ -1,0 +1,411 @@
+# LearnNest activity source file: Cognitive Skills (11 activities)
+
+## COG-01
+title: What's Missing? Memory Tray | کیا غائب ہے؟ یادداشت کی ٹرے
+subject: cognitive
+band: 3-5
+minutes: 10
+screen: no
+why: This game trains memory and attention, which children need for learning letters, numbers and instructions.
+goal: Look at a set of objects, remember them, and say which one has been removed. | چند چیزوں کو دیکھ کر یاد رکھنا اور بتانا کہ کون سی چیز ہٹا دی گئی ہے۔
+materials:
+- A tray | a plate or a cloth on the floor
+- 5-8 everyday objects (spoon, key, toy car, comb, cup) | any small safe items
+- A cloth to cover the tray | a dupatta or towel
+prepare:
+- Choose four objects to start with.
+- Sit facing each other with the tray between you.
+steps:
+- Name each object together and touch it.
+- Give your child 20 seconds to look carefully.
+- Cover the tray with the cloth.
+- Secretly remove one object.
+- Uncover the tray and ask, "What's missing?"
+- Your child names the missing object.
+- Swap: your child removes an object and you guess.
+- Add one more object each round as your child gets better.
+script:
+- "Look carefully. Can you remember everything?"
+- "What's missing from the tray?"
+- "How did you remember that?"
+- "Shall we try with one more object?"
+easier: Use three very different objects.
+harder: Remove two objects, or change their order and ask what moved.
+safety: Use safe, large objects for young children who may put things in their mouth.
+success: Your child correctly names the missing object with five or more objects on the tray.
+talk:
+- What trick helps you remember?
+- Was it harder with more objects?
+- What else can we play to train memory?
+
+## COG-02
+title: Odd One Out | الگ کون ہے؟
+subject: cognitive
+band: 3-5
+minutes: 10
+screen: no
+why: Finding the odd one out teaches children to compare, sort and explain their thinking. These are building blocks of logic.
+goal: Find the object that does not belong in a group and explain why. | گروہ میں سے وہ چیز ڈھونڈنا جو باقی سے مختلف ہو اور وجہ بتانا۔
+materials:
+- Groups of 4 objects or pictures (3 fruits + 1 spoon, 3 red things + 1 blue thing) | drawings on paper
+- A tray | a mat
+prepare:
+- Make 5 groups, each with one object that is different.
+- Start with very clear differences.
+steps:
+- Lay out the first group of four objects.
+- Name each object together.
+- Ask, "Which one is different?"
+- Your child picks the odd one out.
+- Ask, "Why is it different?" and listen to the reason.
+- Accept any reason that makes sense, even if it is not yours.
+- Try groups based on colour, size and use.
+- Let your child make a group for you.
+script:
+- "Which one doesn't belong?"
+- "Why did you choose that one?"
+- "Could another one be the odd one out?"
+- "Can you make a puzzle for me?"
+easier: Use groups of three objects with a very clear difference.
+harder: Use groups where there is more than one possible answer and discuss each reason.
+safety: Use safe, unbreakable objects. Supervise young children with small items.
+success: Your child finds the odd one out and gives a reason in their own words.
+talk:
+- Was any puzzle tricky?
+- How are the other three the same?
+- What group can you make from your toys?
+
+## COG-03
+title: Cereal Box Picture Puzzle | گتے سے تصویری پہیلی
+subject: cognitive
+band: 3-5
+minutes: 20
+screen: no
+why: Jigsaw puzzles build problem solving, shape awareness and patience. Making your own is cheap and fun.
+goal: Put together a 4-6 piece picture puzzle by looking at shapes, colours and edges. | شکلوں، رنگوں اور کناروں کو دیکھ کر چار سے چھ ٹکڑوں کی تصویری پہیلی جوڑنا۔
+materials:
+- The front of a cereal or biscuit box | an old calendar picture glued to cardboard
+- Scissors (for the adult) | tear carefully along folds
+- An envelope to store pieces | a zip bag
+prepare:
+- Cut the picture into 4 large pieces with straight cuts.
+- Make a second puzzle with 6 pieces for later.
+steps:
+- Show the whole picture first and talk about it.
+- Mix up the 4 pieces.
+- Your child looks for corner pieces first.
+- Turn pieces to see if they fit.
+- Your child completes the picture.
+- Celebrate and mix it again.
+- Try the 6-piece puzzle.
+- Store the puzzle in an envelope to play again.
+script:
+- "What do you see in this piece?"
+- "Where could this corner go?"
+- "Try turning it around."
+- "You did it! What a clever puzzle builder."
+easier: Cut the picture into 2 or 3 pieces.
+harder: Cut into 8-12 pieces with curved lines.
+safety: Only adults use scissors to cut the cardboard.
+success: Your child completes the 4-piece puzzle alone and tries the 6-piece one.
+talk:
+- How did you know where the pieces go?
+- Which piece was the hardest?
+- What picture should we make into a puzzle next?
+
+## COG-04
+title: Pattern Detectives | نمونوں کے جاسوس
+subject: cognitive
+band: 6-8
+minutes: 20
+screen: no
+why: Finding rules in patterns builds logical thinking used in maths, music and coding.
+goal: Find the rule in number and shape patterns and continue them. | اعداد اور شکلوں کے نمونوں میں اصول ڈھونڈنا اور انہیں آگے بڑھانا۔
+materials:
+- Paper and pencil | a slate and chalk
+- Small objects like buttons or bottle caps | drawn circles and squares
+prepare:
+- Write 6 patterns of increasing difficulty: 2, 4, 6, __; circle, square, circle, __; 5, 10, 15, __; 1, 2, 4, 8, __.
+- Put 20 bottle caps or buttons in a bowl for the object patterns.
+steps:
+- Look at the first pattern together and read it aloud.
+- Ask, "What is happening each time?"
+- Your child says the rule, such as "add 2".
+- Your child writes the next two items.
+- Make a shape pattern with objects and continue it.
+- Try a "growing pattern" (1 cap, 2 caps, 3 caps).
+- Your child creates a pattern for you to solve.
+- Check each other's answers.
+script:
+- "What changes each time?"
+- "What is the rule?"
+- "How can you check your answer?"
+- "Can you make a really tricky pattern for me?"
+easier: Use colour and shape patterns only.
+harder: Try patterns with two rules, like "add 1, then double".
+safety: Watch small objects around younger siblings.
+success: Your child explains the rule and continues at least four patterns correctly.
+talk:
+- Which pattern was the hardest?
+- Where do you see patterns in real life?
+- How did you work out the rule?
+
+## COG-05
+title: Treasure Map Directions | خزانے کے نقشے کی ہدایات
+subject: cognitive
+band: 6-8
+minutes: 30
+screen: no
+why: Following and giving directions builds spatial thinking, listening and memory. Maps help children understand the world around them.
+goal: Follow a simple map with directions (left, right, forward, steps) to find a hidden object, then make a map for someone else. | بائیں، دائیں، آگے اور قدموں کی ہدایات والے سادہ نقشے پر چل کر چھپی چیز ڈھونڈنا اور دوسرے کے لیے نقشہ بنانا۔
+materials:
+- Paper and pencil | the back of an envelope
+- A small "treasure" (a sweet or toy) | a coin or a note saying "Well done!"
+prepare:
+- Hide the treasure in a room or yard.
+- Draw a simple map of the space with furniture shapes and an X.
+- Write 3-4 directions: "Take 5 steps forward. Turn left. Take 3 steps."
+steps:
+- Look at the map together and match the drawings to real objects.
+- Practise left and right with your child's hands.
+- Your child reads or listens to the first direction and follows it.
+- Continue with each direction.
+- Your child finds the treasure at the X.
+- Swap: your child hides the treasure and draws a map.
+- Your child writes or says the directions for you.
+- Follow the directions and see if they work.
+script:
+- "Which way is left?"
+- "Where are we on the map now?"
+- "How many steps did it say?"
+- "Are your directions clear enough for me?"
+easier: Use pictures and arrows instead of written directions.
+harder: Use compass directions (north, south, east, west) or a map of the whole house.
+safety: Hide treasure in safe places, not high shelves or near the stove.
+success: Your child follows the map to the treasure and makes a working map for someone else.
+talk:
+- What makes directions easy to follow?
+- How do people find their way in a new city?
+- Where should we hide the treasure next time?
+
+## COG-06
+title: Picture Sudoku 4x4 | تصویری سوڈوکو
+subject: cognitive
+band: 6-8
+minutes: 20
+screen: no
+why: Sudoku teaches careful logic: each choice must follow the rules. Using pictures makes it friendly for young learners.
+goal: Solve a 4x4 picture sudoku where each row, column and box has each symbol once. | چار در چار تصویری سوڈوکو حل کرنا جس میں ہر قطار، کالم اور خانے میں ہر نشان ایک بار ہو۔
+materials:
+- Paper with a 4x4 grid | a grid drawn with chalk on the floor
+- 4 kinds of small objects or drawings (star, heart, sun, moon) | numbers 1-4
+prepare:
+- Draw a 4x4 grid and divide it into four 2x2 boxes with thick lines.
+- Fill in about half the squares with symbols, leaving the rest empty.
+steps:
+- Explain the rule: each row, column and box has each symbol only once.
+- Look at one row together and find which symbol is missing.
+- Your child places the missing symbol.
+- Check the column to make sure it is not repeated.
+- Continue square by square, starting with the easiest.
+- If stuck, look at the 2x2 box for clues.
+- Check the finished puzzle together.
+- Your child makes a puzzle for you.
+script:
+- "Which symbols are already in this row?"
+- "What is missing?"
+- "Does the column agree?"
+- "How did you know it had to be the sun?"
+easier: Leave only four empty squares.
+harder: Leave more empty squares, or try a 6x6 number sudoku.
+safety: No special risks.
+success: Your child completes the puzzle correctly and explains at least one choice.
+talk:
+- What was your strategy?
+- Did you make any mistakes? How did you fix them?
+- Would you like a harder puzzle next time?
+
+## COG-07
+title: Logic Grid Puzzles | منطقی خانوں والی پہیلیاں
+subject: cognitive
+band: 9-12
+minutes: 30
+screen: no
+why: Logic grids teach children to use clues step by step and rule things out. This kind of reasoning helps in maths, science and daily decisions.
+goal: Solve a logic grid puzzle by using clues and marking yes and no in a grid. | سراغوں کی مدد سے اور خانوں میں ہاں اور نہیں لگا کر منطقی پہیلی حل کرنا۔
+materials:
+- Paper and pencil | slate and chalk
+- A puzzle written by the parent | the example below
+prepare:
+- Write a puzzle: Three children (Ali, Sara, Bilal) each have a different pet (cat, parrot, fish). Clues: Sara does not have a fish. Ali's pet can fly. Who has which pet?
+- Draw a grid with names down the side and pets across the top.
+steps:
+- Read the whole puzzle together.
+- Explain the grid: tick for yes, cross for no.
+- Read the first clue and put a cross where Sara and fish meet.
+- Read the second clue: Ali has the parrot. Tick it.
+- Cross out the other pets for Ali and the parrot for others.
+- Work out the remaining boxes using logic.
+- Check the answer against every clue.
+- Your child writes a new puzzle for the family.
+script:
+- "What does this clue tell us for sure?"
+- "If Ali has the parrot, who can't have it?"
+- "Is there only one box left in this row?"
+- "Can you check your answer with each clue?"
+easier: Use a 2x2 puzzle with two people and two items.
+harder: Use a 4x4 puzzle with two categories, such as pet and favourite colour.
+safety: No special risks.
+success: Your child solves the puzzle using the grid and explains each step.
+talk:
+- Which clue was the most useful?
+- How does crossing out help?
+- Where do detectives use this kind of thinking?
+
+## COG-08
+title: Strategy Game: Nim | حکمت عملی کا کھیل: نِم
+subject: cognitive
+band: 9-12
+minutes: 25
+screen: no
+why: Nim is an old strategy game. Children learn to plan ahead, notice patterns and think about what the other player will do.
+goal: Play Nim, find a winning strategy for a small version, and explain it. | نِم کھیلنا، چھوٹے کھیل کے لیے جیتنے کی حکمت عملی ڈھونڈنا اور اسے بیان کرنا۔
+materials:
+- 15 small objects (matchsticks with heads removed, beans, buttons) | lines drawn on paper to cross out
+- Paper and pencil | notebook
+prepare:
+- Learn the simple rules: players take turns to take 1, 2 or 3 objects. Whoever takes the last object wins.
+- Lay out 15 objects in a row.
+steps:
+- Explain the rules and play one game.
+- Play several rounds, taking turns to start.
+- Ask, "Is there a number you always want to leave for your partner?"
+- Try a small game with only 5 objects and see who wins.
+- Try 6, 7 and 8 objects and look for a pattern.
+- Help your child notice that leaving 4 (or 8, 12) objects means you can win.
+- Play again using the strategy.
+- Your child explains the strategy in their own words.
+script:
+- "How many should you leave for me?"
+- "What happens if I leave you 4?"
+- "Can you see a pattern?"
+- "Can you always win now? Why?"
+easier: Use 10 objects and let your child take only 1 or 2.
+harder: Change the rules (take 1-4) and work out the new winning numbers.
+safety: Use safe objects. Remove match heads or use beans instead of real matches.
+success: Your child discovers the "leave multiples of 4" idea and wins using it.
+talk:
+- How did planning ahead help you?
+- What other games need strategy?
+- Can you teach Nim to someone else?
+
+## COG-09
+title: Problem-Solving Journal | مسائل حل کرنے کی ڈائری
+subject: cognitive
+band: 13-15
+minutes: 40
+screen: no
+why: Problem-solving methods help teens with exams, projects and life decisions. A journal makes their thinking visible and easier to improve.
+goal: Use a step-by-step method (understand, plan, try, check) to solve three different problems and reflect on the strategies used. | سمجھو، منصوبہ بناؤ، کوشش کرو، جانچو کے طریقے سے تین مختلف مسئلے حل کرنا اور حکمت عملی پر غور کرنا۔
+materials:
+- A notebook as a journal | stapled paper
+- Three problems prepared by the parent | puzzles from a newspaper
+prepare:
+- Choose three problems: a riddle (river crossing puzzle), a maths puzzle (handshakes in a group of 6), and a real-life problem (how to reduce the electricity bill).
+- Write the four steps on the first page: Understand, Plan, Try, Check.
+steps:
+- Your teen reads the first problem and writes it in their own words.
+- List what is known and what needs to be found.
+- Choose a strategy: draw a picture, make a table, work backwards, or try a smaller case.
+- Try the strategy and write each attempt, even failed ones.
+- Check the answer and explain why it works.
+- Repeat for the second and third problems.
+- Compare which strategies worked best for which problems.
+- Write a short reflection: "Next time I am stuck, I will..."
+script:
+- "Can you explain the problem in your own words?"
+- "What strategy could help here?"
+- "What did you learn from the attempt that didn't work?"
+- "How do you know your answer is right?"
+easier: Solve one problem together, then one alone.
+harder: Your teen invents a puzzle and writes a full solution with two methods.
+safety: No special risks.
+success: Your teen solves the problems, records strategies, and reflects on what helped.
+talk:
+- Which strategy did you find most useful?
+- How do you feel when you are stuck?
+- Where can you use these steps in real life?
+
+## COG-10
+title: Memory Palace Technique | یادداشت کا محل
+subject: cognitive
+band: 13-15
+minutes: 30
+screen: no
+why: The memory palace is a powerful method for remembering lists using familiar places. It helps with studying for tests and memorising facts.
+goal: Use a memory palace to remember a list of 10 items in order and recall it the next day. | یادداشت کے محل کا طریقہ استعمال کر کے دس چیزوں کی فہرست ترتیب سے یاد رکھنا اور اگلے دن دہرانا۔
+materials:
+- Paper and pen | notebook
+- A list of 10 items to remember (planets, a shopping list, key dates) | a list written by the parent
+prepare:
+- Choose a familiar route, like walking from the front door to the bedroom.
+- Write the list of 10 items.
+steps:
+- Your teen chooses 10 places along the route: door, shoe rack, sofa, TV, and so on.
+- Read the list of items once.
+- Imagine each item at one place in a funny, strange or big way.
+- For example: a giant tomato sitting on the shoe rack.
+- Walk the route in the mind and "see" each item.
+- Cover the list and recall the items in order.
+- Check and fix any missing ones.
+- Test again the next day without looking.
+script:
+- "Make the picture as silly as possible. It helps memory."
+- "What do you see at the sofa?"
+- "How many could you remember without the palace?"
+- "Can you use this for your study notes?"
+easier: Use 5 items and 5 places.
+harder: Remember 20 items, or use the method for a real exam topic.
+safety: No special risks.
+success: Your teen recalls at least 8 of 10 items in order, and most of them the next day.
+talk:
+- Why do strange pictures help memory?
+- Which items were hardest to remember?
+- What could you use this method for?
+
+## COG-11
+title: Advertisement Detective | اشتہار کا جاسوس
+subject: cognitive
+band: 13-15
+minutes: 30
+screen: no
+why: Ads try to persuade us, sometimes with tricks. Teens who can spot claims, evidence and tricks make wiser choices.
+goal: Analyse three advertisements, separate claims from evidence, and identify persuasion tricks. | تین اشتہارات کا تجزیہ کرنا، دعوے اور ثبوت میں فرق کرنا اور قائل کرنے کی چالیں پہچاننا۔
+materials:
+- 3 printed advertisements from newspapers, magazines or packaging | product boxes from the kitchen
+- Paper and pen | notebook
+prepare:
+- Collect three different ads (food, phone, cleaning product).
+- Make a table: claim, evidence given, trick used.
+steps:
+- Look at the first ad and list everything it claims.
+- Ask, "What proof does the ad give?"
+- Learn common tricks: famous faces, "limited time", small print, "best ever", happy music or pictures.
+- Fill in the table for each ad.
+- Discuss which claims could be checked and how.
+- Rewrite one ad in an honest way.
+- Compare the honest version with the original.
+- Decide which product, if any, you would buy and why.
+script:
+- "Is this a fact or just a feeling?"
+- "What does the small print say?"
+- "Why do you think they used a famous person?"
+- "How could we check this claim?"
+easier: Analyse one ad together and find two tricks.
+harder: Create your own ad for a healthy product using only honest claims.
+safety: Choose ads suitable for teens.
+success: Your teen identifies claims, evidence and at least three tricks correctly.
+talk:
+- Which trick do you see most often?
+- Have you ever bought something because of an ad?
+- How can families avoid falling for tricks?

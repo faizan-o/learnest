@@ -1,0 +1,415 @@
+# LearnNest activity source file: Motor Skills (11 activities)
+
+## MOT-01
+title: Pegs and Pinches | چٹکیوں سے کھیل
+subject: motor
+band: 3-5
+minutes: 15
+screen: no
+why: Pinching clothes pegs builds the small hand muscles children need to hold a pencil, button clothes and eat neatly.
+goal: Open and clip clothes pegs onto cardboard using a pinch grip and match them to colours or numbers. | چٹکی کی گرفت سے کپڑوں کی چٹکیاں کھول کر گتے پر لگانا اور انہیں رنگوں یا نمبروں سے ملانا۔
+materials:
+- 10 clothes pegs | paper clips (for older children) or hair clips
+- A piece of cardboard | the side of a cereal box
+- Markers or colour pencils | dots of coloured tape
+prepare:
+- Draw coloured dots or numbers around the edge of the cardboard.
+- Check the pegs are not too stiff for small fingers.
+steps:
+- Show how to open a peg using thumb and first finger like a "crocodile mouth".
+- Your child opens and closes a peg five times.
+- Clip one peg onto the cardboard edge together.
+- Your child clips pegs one by one around the edge.
+- Match pegs to the coloured dots or numbers.
+- Take them all off and count them.
+- Try using the other hand.
+- Hang a small cloth on a string with pegs as a final challenge.
+script:
+- "Can you make the crocodile open its mouth?"
+- "Which colour dot will this peg go on?"
+- "Can you do it with your other hand?"
+- "Your fingers are getting so strong!"
+easier: Use softer pegs and clip them onto the edge of a thick cloth.
+harder: Pick up small beads with a peg, or race against a timer.
+safety: Watch fingers do not get pinched. Remove broken pegs with springs that pop out.
+success: Your child clips and removes all pegs using a pinch grip without help.
+talk:
+- Which hand was easier to use?
+- Where else do we use pinching at home?
+- How did your fingers feel afterwards?
+
+## MOT-02
+title: Animal Walks | جانوروں کی چال
+subject: motor
+band: 3-5
+minutes: 15
+screen: no
+why: Moving like animals builds strength, balance and coordination. It is a fun way to burn energy indoors or outside.
+goal: Copy five animal movements, such as a bear crawl, frog jump and crab walk, with control and balance. | ریچھ، مینڈک اور کیکڑے جیسی پانچ جانوروں کی چالیں قابو اور توازن سے کرنا۔
+materials:
+- Open floor space or a yard | a long corridor
+- Animal picture cards (optional) | call out the animal names
+prepare:
+- Clear a safe path about 5 metres long.
+- Practise the moves yourself: bear (hands and feet), frog (squat and jump), crab (sitting, hands behind, walk), duck (squat walk), flamingo (stand on one leg).
+steps:
+- Warm up by marching on the spot and shaking arms.
+- Show the bear walk and let your child copy it along the path.
+- Try the frog jump: squat, then jump forward.
+- Try the crab walk with tummy facing up.
+- Try the duck walk and the flamingo balance for five seconds.
+- Call out animal names and your child changes movement quickly.
+- Let your child invent a new animal move.
+- Cool down by lying like a sleepy cat and breathing slowly.
+script:
+- "How does a bear walk?"
+- "Can you jump like a frog to the door?"
+- "Can you balance like a flamingo while I count to five?"
+- "What animal should we try next?"
+easier: Do two animal walks only, for a short distance.
+harder: Do a relay race with animal moves, or hold the flamingo for 15 seconds on each leg.
+safety: Use a clear, non-slippery floor away from furniture corners. Stop if your child is tired.
+success: Your child does five different animal movements with good control.
+talk:
+- Which animal walk was the hardest?
+- Which part of your body worked hardest?
+- What animal moves the fastest?
+
+## MOT-03
+title: Pouring and Scooping Station | ڈالنے اور بھرنے کا اسٹیشن
+subject: motor
+band: 3-5
+minutes: 20
+screen: no
+why: Pouring and scooping build hand control, focus and independence. Children then can pour their own water at meal times.
+goal: Pour water and scoop rice from one container to another with little spilling. | پانی ڈالنا اور چاول ایک برتن سے دوسرے میں تھوڑا گرائے بغیر منتقل کرنا۔
+materials:
+- 2 small jugs or cups | plastic bottles cut by an adult
+- Dry rice or lentils in a bowl | sand
+- Spoons and a small scoop | a measuring cup
+- A tray and a towel | an old cloth
+prepare:
+- Set up a tray with containers so spills stay in one place.
+- Fill one jug with a small amount of water.
+steps:
+- Show how to hold the jug handle with one hand and support it with the other.
+- Pour slowly into the other cup while your child watches.
+- Your child pours back and forth three times.
+- Wipe spills with the towel together; spills are part of learning.
+- Move to the rice: scoop with a spoon from bowl to cup.
+- Count the scoops it takes to fill the cup.
+- Try pouring rice through a funnel or a paper cone.
+- Your child pours their own drink of water at the next meal.
+script:
+- "Slow and steady, like a little river."
+- "How many scoops to fill the cup?"
+- "Oops, it spilled. What can we do?"
+- "You poured your own water!"
+easier: Use rice only, with a large spoon and a big bowl.
+harder: Pour to a line marked on a cup, or use a smaller jug.
+safety: Use plastic, not glass. Stay with your child near water at all times. Rice is a choking risk for very young children.
+success: Your child pours and scoops with little spilling and wipes up spills on their own.
+talk:
+- Is pouring water or rice easier?
+- When can you help pour at home?
+- How did you stop it from spilling?
+
+## MOT-04
+title: Balloon Volleyball | غبارے کا والی بال
+subject: motor
+band: 6-8
+minutes: 20
+screen: no
+why: A slow balloon gives children time to track it with their eyes and hit it. This builds hand-eye coordination and teamwork.
+goal: Keep a balloon in the air by hitting it with hands, and pass it to a partner ten times in a row. | ہاتھوں سے مار کر غبارے کو ہوا میں رکھنا اور ساتھی کو مسلسل دس بار پاس کرنا۔
+materials:
+- 1-2 balloons | a light plastic bag tied into a ball
+- A string or line of chairs as a "net" | a dupatta tied between two chairs
+prepare:
+- Blow up the balloon and tie it well.
+- Clear the room of breakable items.
+steps:
+- Your child taps the balloon up with one hand and counts the taps.
+- Try with the other hand, then both hands.
+- Stand facing each other and pass the balloon back and forth.
+- Count passes and try to reach ten without it touching the floor.
+- Set up the net and play over it.
+- Add a rule: you can only use your left hand.
+- Try hitting with elbows or knees for fun.
+- Cool down by passing slowly and stretching.
+script:
+- "Watch the balloon with your eyes the whole time."
+- "How many taps can you do?"
+- "Let's beat our record of 7!"
+- "Great teamwork!"
+easier: Let the balloon bounce on the floor once before hitting.
+harder: Use a smaller light ball, or play with two balloons at once.
+safety: Balloon pieces are a choking danger: throw away popped balloons right away. Keep the game away from stairs and breakable things.
+success: Your child keeps the balloon up and makes ten passes in a row.
+talk:
+- Was your right or left hand better?
+- What helped you keep watching the balloon?
+- How could we make the game harder next time?
+
+## MOT-05
+title: Zigzag Cutting Practice | ٹیڑھی میڑھی لکیروں پر قینچی چلانا
+subject: motor
+band: 6-8
+minutes: 20
+screen: no
+why: Cutting with scissors builds hand strength, control and eye-hand coordination. These skills help with writing and crafts.
+goal: Cut along straight, zigzag and curved lines with child-safe scissors, staying close to the line. | بچوں کی محفوظ قینچی سے سیدھی، ٹیڑھی اور گول لکیروں پر لکیر کے قریب رہ کر کاٹنا۔
+materials:
+- Child-safe scissors | round-tip scissors only
+- Paper strips with lines drawn on them | old magazine pages
+- A marker | a pencil
+prepare:
+- Draw straight, zigzag, wavy and circle lines on paper strips with a thick marker.
+- Sit your child at a table with feet on the floor.
+steps:
+- Show how to hold scissors: thumb on top, fingers below.
+- Practise "open and close" in the air like a mouth.
+- Your child cuts a straight line, holding paper with the other hand.
+- Move to zigzag lines, turning the paper at each corner.
+- Try wavy lines, moving the paper slowly.
+- Try cutting out a circle.
+- Make a paper snake from the wavy strips.
+- Tidy the scraps into a bin together.
+script:
+- "Thumb on top, like a thumbs up!"
+- "Move the paper, not just the scissors."
+- "Slow cuts are better than fast cuts."
+- "Look how close you stayed to the line!"
+easier: Snip small fringes along the edge of a paper strip.
+harder: Cut out a shape with sharp corners, like a star.
+safety: Use round-tip child scissors only. Sit while cutting and never walk with scissors. Keep scissors away from younger siblings.
+success: Your child cuts straight and zigzag lines staying within about half a centimetre of the line.
+talk:
+- Which line was hardest to cut?
+- How did turning the paper help?
+- What could we make with cutting next time?
+
+## MOT-06
+title: Chalk Obstacle Course | چاک سے رکاوٹوں کا راستہ
+subject: motor
+band: 6-8
+minutes: 30
+screen: no
+why: Obstacle courses build balance, jumping, hopping and planning. Children love designing and beating their own courses.
+goal: Complete an obstacle course with hopping, jumping, balancing and zigzag running in the right order. | ایک ہی ترتیب میں پھدکنا، کودنا، توازن اور ٹیڑھا میڑھا دوڑنا شامل رکاوٹوں کا راستہ مکمل کرنا۔
+materials:
+- Chalk | masking tape indoors
+- Cushions, bottles or shoes as obstacles | slippers or small boxes
+- A timer | count out loud
+prepare:
+- Draw a course: hopscotch squares, a straight balance line, circles to jump into, and a zigzag line.
+- Remove stones and sharp objects from the area.
+steps:
+- Walk through the course together slowly first.
+- Your child hops on one foot in the hopscotch squares.
+- Walk heel-to-toe along the balance line.
+- Jump with two feet into each circle.
+- Run in a zigzag around the bottles.
+- Do the whole course and time it.
+- Try again to beat the time while staying careful.
+- Let your child design a new section of the course.
+script:
+- "Can you hop on your other foot?"
+- "Keep your arms out to help you balance."
+- "Let's try to beat your time!"
+- "What should we add to the course?"
+easier: Use three stations and walk instead of running.
+harder: Add a backwards walk, or carry a spoon with a ball on it.
+safety: Use a flat surface free of stones, water and traffic. Wear proper shoes. Drink water in hot weather.
+success: Your child completes all stations in order with good balance and control.
+talk:
+- Which station was the trickiest?
+- How did practice change your time?
+- What would make the course harder?
+
+## MOT-07
+title: Learn to Juggle | گیندیں اچھالنا سیکھیں
+subject: motor
+band: 9-12
+minutes: 30
+screen: no
+why: Juggling improves hand-eye coordination, focus and patience. Learning in small steps shows children how practice leads to progress.
+goal: Juggle two objects with one hand pattern and try a three-object cascade for a few throws. | دو چیزوں کو ایک ترتیب سے اچھالنا اور تین چیزوں کو چند بار اچھالنے کی کوشش کرنا۔
+materials:
+- 3 small beanbags | socks filled with rice and tied, or small plastic bags of lentils taped closed
+- Open space | a room with a soft floor
+prepare:
+- Make three soft beanbags so they don't bounce away.
+- Stand over a bed or soft floor to make dropping less annoying.
+steps:
+- Throw one bag from hand to hand in an arc at eye level.
+- Practise until the arc is steady 10 times in a row.
+- Hold one bag in each hand. Throw the first; when it peaks, throw the second.
+- Catch both and pause. Repeat 10 times.
+- Practise starting with the other hand.
+- Hold two bags in one hand and one in the other.
+- Throw, throw, throw: each time a bag peaks, throw the next.
+- Count how many catches you make and keep a record.
+script:
+- "Throw to eye level, like a rainbow shape."
+- "Wait for the top of the arc, then throw."
+- "Dropping is part of learning!"
+- "You beat your record!"
+easier: Use scarves or plastic bags, which fall slowly.
+harder: Try juggling while walking, or learn a new trick like the reverse cascade.
+safety: Use soft beanbags, not hard balls, indoors. Keep away from glass and lights.
+success: Your child completes the two-object exchange smoothly and attempts three-object juggling.
+talk:
+- How did you feel when you kept dropping?
+- What helped you improve?
+- What other skill takes lots of practice?
+
+## MOT-08
+title: Skipping Rope Challenge | رسی کودنے کا چیلنج
+subject: motor
+band: 9-12
+minutes: 20
+screen: no
+why: Skipping builds fitness, rhythm and coordination. Setting personal records motivates children to keep practising.
+goal: Skip with a rope continuously for one minute and learn one new skipping trick. | ایک منٹ تک لگاتار رسی کودنا اور ایک نیا طریقہ سیکھنا۔
+materials:
+- A skipping rope | a long piece of washing line with knots as handles
+- A timer | a clock
+prepare:
+- Check the rope length: when standing on the middle, the handles reach the armpits.
+- Find a flat, open space outdoors or a large room.
+steps:
+- Warm up by jogging on the spot and swinging arms.
+- Practise jumping without the rope, small jumps on the balls of the feet.
+- Swing the rope over and jump once. Repeat slowly.
+- Try continuous skipping and count the jumps.
+- Rest, then try for 30 seconds without stopping.
+- Learn one trick: skipping on one foot or running steps.
+- Try for one minute and write the best score.
+- Cool down with stretches for legs and arms.
+script:
+- "Small jumps, on your toes."
+- "Turn the rope with your wrists, not your whole arms."
+- "How many skips in 30 seconds?"
+- "Let's write down your record!"
+easier: Two people turn a long rope while your child jumps.
+harder: Try crossing arms, double jumps, or a rhyme with skipping.
+safety: Use a flat surface. Skip away from other people and furniture. Rest and drink water if tired or hot.
+success: Your child skips for a full minute with only a few stops and learns one trick.
+talk:
+- How did your heart feel after skipping?
+- What was your best score?
+- What trick will you learn next?
+
+## MOT-09
+title: Useful Knots | کام کی گرہیں
+subject: motor
+band: 9-12
+minutes: 30
+screen: no
+why: Tying knots builds finger skill, patience and following instructions. Knots are also useful for camping, packing and helping at home.
+goal: Tie a square knot, a bow and a figure-eight knot correctly and use them for a real job. | مربع گرہ، فیتے والی گرہ اور آٹھ کی شکل والی گرہ صحیح باندھنا اور حقیقی کام میں استعمال کرنا۔
+materials:
+- 2 pieces of rope or thick string (1 metre each) | old shoelaces or strips of cloth
+- A stick or chair leg | a pencil or bottle
+prepare:
+- Practise the knots yourself.
+- Use two colours of rope if possible, to make the steps clearer.
+steps:
+- Start with the square knot: right over left, then left over right.
+- Your child ties it, pulls it tight and checks it lies flat.
+- Untie it and repeat three times.
+- Next, learn the bow (shoelace knot) with "bunny ears".
+- Then learn the figure-eight knot, which stops a rope sliding through a hole.
+- Tie each knot with eyes closed for a challenge.
+- Use a knot for a real job: tying a bag, a parcel or a plant to a stick.
+- Make a knot board by tying each knot to a piece of cardboard.
+script:
+- "Right over left, then left over right."
+- "Why do you think this knot stays flat?"
+- "Can you tie it without looking?"
+- "Where could this knot be useful?"
+easier: Learn only the bow and practise on real shoes.
+harder: Learn the bowline and clove hitch, and explain when to use each one.
+safety: Never tie ropes around the neck or body. Use ropes only for safe tasks.
+success: Your child ties all three knots correctly without help and uses one for a real task.
+talk:
+- Which knot was the hardest?
+- Who uses knots in their work?
+- What will you tie this week?
+
+## MOT-10
+title: Design a Home Fitness Circuit | گھر میں ورزش کا سرکٹ بنائیں
+subject: motor
+band: 13-15
+minutes: 40
+screen: no
+why: Planning their own workout teaches teens about fitness, safe exercise and healthy routines. It builds a habit they can keep for life.
+goal: Plan and complete a safe six-station fitness circuit with a warm-up and cool-down. | وارم اپ اور کول ڈاؤن کے ساتھ چھ اسٹیشنوں کا محفوظ ورزشی سرکٹ بنانا اور مکمل کرنا۔
+materials:
+- Paper for station signs | write on a notebook page
+- Water bottles as light weights | bags of rice or full water bottles
+- A timer | a phone stopwatch
+prepare:
+- Help your teen choose six exercises: star jumps, squats, wall push-ups, plank, step-ups on a stair, and skipping.
+- Make six station signs with the exercise name and a tip.
+steps:
+- Your teen plans the order, mixing arms, legs and core.
+- Set up the stations around the room or yard.
+- Start with a 5-minute warm-up: marching, arm circles and gentle stretches.
+- Do 30 seconds at each station with 30 seconds rest.
+- Check form: straight back, knees behind toes, steady breathing.
+- Complete two rounds if your teen feels well.
+- Cool down with slow walking and stretches.
+- Record how many of each exercise were completed to track progress.
+script:
+- "Why do we warm up first?"
+- "Which muscles does this exercise work?"
+- "Remember: good form is more important than speed."
+- "How do you feel compared to last week?"
+easier: Do four stations for 20 seconds each, with longer rests.
+harder: Add a third round or design a circuit for the whole family.
+safety: Stop if there is pain, dizziness or difficulty breathing. Drink water. Avoid heavy weights. Check with a doctor if your teen has a health condition.
+success: Your teen plans a balanced circuit, uses good form and completes it safely.
+talk:
+- Which station was the toughest?
+- How often should we exercise to stay healthy?
+- How can you fit exercise into a busy day?
+
+## MOT-11
+title: Throw-and-Catch Fielding Drills | پکڑنے اور پھینکنے کی مشقیں
+subject: motor
+band: 13-15
+minutes: 30
+screen: no
+why: Catching and throwing drills build speed, accuracy and reaction time. Fielding skills are useful for cricket and many other sports.
+goal: Catch a tennis ball with safe "soft hands" and throw accurately at a target from 10 metres. | ٹینس بال کو نرم ہاتھوں سے محفوظ طریقے سے پکڑنا اور دس میٹر سے نشانے پر درست پھینکنا۔
+materials:
+- A tennis ball | a soft rubber ball
+- A target: a bucket, stumps or a chalk circle on a wall | a cardboard box
+- Cones or markers | slippers or bottles
+prepare:
+- Find an open space like a park, roof with high walls or a large yard.
+- Mark distances of 5 and 10 metres.
+steps:
+- Warm up with arm circles and light jogging.
+- Practise catching from a gentle throw at 5 metres, hands together, fingers up.
+- Bring the ball into the body as you catch ("soft hands").
+- Practise low catches with fingers pointing down.
+- Throw at the target from 5 metres, then 10 metres, stepping towards the target.
+- Count hits out of 10 throws.
+- Do a reaction drill: the partner throws without warning to left or right.
+- Record scores and try to improve next session.
+script:
+- "Watch the ball all the way into your hands."
+- "Point your front shoulder at the target."
+- "How many hits out of ten?"
+- "Your catching is getting much safer."
+easier: Use a bigger, softer ball and stand closer.
+harder: Catch with one hand, or field a rolling ball and throw quickly.
+safety: Never use a hard cricket ball without proper gear. Play away from windows, traffic and people. Warm up to prevent injury.
+success: Your teen catches safely most of the time and hits the target at least 5 times out of 10 from 10 metres.
+talk:
+- What helped your aim improve?
+- Which drill was the hardest?
+- How do professional fielders train?
