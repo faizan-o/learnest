@@ -9,7 +9,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-mSSDxNKVuPFWL0UkiV8rCAy3hD9f75L5ZbdNK4VhEsc='; style-src 'sha256-Ob3iDfXtV/HESia8O7+YcGAYyV4ORHLPTTW7LGpGhzs='; img-src data:; font-src 'none'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-mSSDxNKVuPFWL0UkiV8rCAy3hD9f75L5ZbdNK4VhEsc='; style-src 'sha256-4y1cRfmPafE1jDRVOQHE0LDgcP8ZfpGoRGoto2E82+s='; img-src data:; font-src 'none'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="LearnNest: a simple, private homeschooling planner for children aged 3 to 15.">
 <meta name="theme-color" content="#0F766E">
@@ -177,7 +177,7 @@ body.is-welcome .wrap { padding-bottom: 32px; }
   border-inline-start: 8px solid var(--c, var(--brand)); padding: 12px; display: flex; flex-direction: column; gap: 10px;
   animation: rise .35s ease-out both;
 }
-.act-link { display: flex; gap: 12px; align-items: flex-start; text-decoration: none; color: var(--ink); min-height: 44px; }
+.act-link { flex: 1 0 auto; /* fills the card, so buttons line up at the bottom however long the title is */ display: flex; gap: 12px; align-items: flex-start; text-decoration: none; color: var(--ink); min-height: 44px; }
 .act-emoji { flex: none; width: 52px; height: 52px; border-radius: 16px; background: var(--tint); display: grid; place-items: center; font-size: 1.7rem; }
 .act-text { display: flex; flex-direction: column; min-width: 0; }
 .act-subject { font-size: .8rem; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
@@ -265,12 +265,14 @@ textarea.input { min-height: 120px; resize: vertical; }
 .drag-hint { display: none; }
 @media (min-width: 1024px) {
   .phone-only { display: none !important; }
-  .week-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; align-items: start; }
+  .week-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; align-items: stretch; }
   .week-grid .day { padding: 8px 6px; }
+  .week-grid .day.is-sunday { padding: 6px 4px; }   /* 2px less, because of its 2px border */
   .week-grid .plan-item { padding: 6px 4px 6px 6px; gap: 4px; }
   .week-grid .pi-actions { gap: 4px; }
   .week-grid .pi-title { font-size: .95rem; }
   .day { display: flex; padding: 8px; }
+  .day-total { margin-top: auto; }   /* "Add activity" lines up across the week */
   .day-head h2 { font-size: 1rem; }
   .plan-item[draggable="true"] { cursor: grab; }
   .drag-hint { display: block; }
