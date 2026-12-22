@@ -1,0 +1,373 @@
+# LearnNest activity source file: Digital Literacy (10 activities, ages 9+ only)
+
+## DIG-01
+title: Binary Bead Bracelet | بائنری موتیوں کا کڑا
+subject: digital
+band: 9-12
+minutes: 40
+screen: no
+why: Computers store everything as 0s and 1s, called binary. Coding your initials into a bracelet makes this big idea simple and wearable.
+goal: Convert letters into binary code using a simple table and make a bracelet that spells their initial. | آسان جدول کی مدد سے حروف کو بائنری کوڈ میں بدلنا اور اپنے نام کا پہلا حرف بتانے والا کڑا بنانا۔
+materials:
+- Beads in two colours | pasta tubes painted two colours, or knots in thread
+- String or wool | thread or a shoelace
+- A binary letter table written by the parent | the table below copied on paper
+prepare:
+- Write this short table: A=01000001, B=01000010, C=01000011 ... (capital letters start at 01000001 for A and count up in binary).
+- Decide that one colour means 0 and the other means 1.
+steps:
+- Explain that computers use only two signals: on (1) and off (0).
+- Show how counting in binary works: 0, 1, 10, 11, 100.
+- Find your child's initial in the table.
+- Your child writes its 8-digit code.
+- Thread beads in order: one colour for 0, the other for 1.
+- Add a different bead at the start so you know where to begin reading.
+- Tie the bracelet and wear it.
+- Your child decodes a family member's bracelet.
+script:
+- "If dark is 1 and light is 0, what does this say?"
+- "Why do you think computers like just two choices?"
+- "Can you make a bracelet for someone else?"
+- "How many beads does each letter need?"
+easier: Use a 5-bit code for letter positions (A=1=00001) instead of the full table.
+harder: Encode your whole first name, or convert numbers from binary to decimal.
+safety: Keep beads away from very young siblings because they are a choking risk.
+success: Your child encodes and decodes a letter correctly in binary.
+talk:
+- Where do you think binary is used every day?
+- What would your whole name look like in binary?
+- How is binary like a light switch?
+
+## DIG-02
+title: Robot Parent: Unplugged Algorithm | روبوٹ والدین: بغیر کمپیوٹر الگورتھم
+subject: digital
+band: 9-12
+minutes: 30
+screen: no
+why: An algorithm is a set of exact steps. When a parent acts like a robot that follows instructions exactly, children learn why programs must be clear and precise.
+goal: Write step-by-step instructions (an algorithm) for a simple task and fix (debug) mistakes when they do not work. | کسی آسان کام کے لیے قدم بہ قدم ہدایات (الگورتھم) لکھنا اور کام نہ کریں تو غلطیاں (ڈی بگ) ٹھیک کرنا۔
+materials:
+- Bread and a spread, or a glass and water jug | stacking cups or blocks
+- Paper and pencil | notebook
+prepare:
+- Choose a simple task: making a jam sandwich or pouring a glass of water.
+- Agree that you will be a "robot" who follows words exactly.
+steps:
+- Explain that robots and computers only do exactly what they are told.
+- Your child writes instructions for the task.
+- Read each step aloud and do exactly what it says, even if it is silly.
+- For example, if it says "put jam on bread" without opening the jar, put the closed jar on the bread.
+- Laugh together and find the bug.
+- Your child fixes the instructions and tries again.
+- Repeat until the robot finishes the task correctly.
+- Count how many steps the final algorithm has.
+script:
+- "Robot does not understand. Please give exact instructions."
+- "Which step had the bug?"
+- "How can you make that step clearer?"
+- "Programmers fix bugs like this every day!"
+easier: Use a task with only 4-5 steps, like stacking cups.
+harder: Add a loop ("repeat 3 times") or a decision ("if the glass is full, stop").
+safety: Avoid knives and hot water. Use a butter knife for spreading.
+success: Your child writes clear steps and fixes bugs until the task works.
+talk:
+- Why do computers need exact instructions?
+- What was the funniest bug?
+- What other task could you write an algorithm for?
+
+## DIG-03
+title: Strong Password Workshop | مضبوط پاس ورڈ ورکشاپ
+subject: digital
+band: 9-12
+minutes: 25
+screen: no
+why: Weak passwords are easy to guess and put accounts at risk. Learning to make strong, memorable passphrases is a key safety skill.
+goal: Explain what makes a password strong, create an example passphrase, and know never to share passwords except with a parent. | بتانا کہ مضبوط پاس ورڈ کیسا ہوتا ہے، مثال کے طور پر ایک پاس فریز بنانا اور جاننا کہ پاس ورڈ والدین کے سوا کسی سے شیئر نہیں کرنا۔
+materials:
+- Paper and pen | notebook
+- A list of example passwords written by the parent | say them aloud
+prepare:
+- Write example passwords: 123456, ali2014, password, Mango!Kite7Rain$Blue.
+- Prepare the rule: long, mixed, and not about you.
+steps:
+- Ask, "Why do we lock our front door?" and link this to passwords.
+- Look at the example passwords and rank them from weakest to strongest.
+- Discuss why names, birthdays and 123456 are easy to guess.
+- Teach the passphrase method: three or four random words plus numbers and symbols.
+- Your child makes an example passphrase (not one they will use for real).
+- Talk about never sharing passwords with friends, even best friends.
+- Explain that only a parent should know your child's passwords.
+- Make a poster: "My Password Rules".
+script:
+- "Which password would be easiest for a stranger to guess?"
+- "Why is a long password harder to break?"
+- "Who is allowed to know your password?"
+- "What should you do if someone asks for your password?"
+easier: Sort passwords into "weak" and "strong" piles using simple rules.
+harder: Discuss two-step verification and why the same password should not be used everywhere.
+safety: Never write real passwords on posters. Practise with made-up examples only.
+success: Your child explains three rules for strong passwords and creates a strong example passphrase.
+talk:
+- Why shouldn't we use the same password everywhere?
+- What makes a password easy to remember but hard to guess?
+- What would you do if you thought someone knew your password?
+
+## DIG-04
+title: Safe Internet Rules Poster | انٹرنیٹ کے محفوظ استعمال کے اصول
+subject: digital
+band: 9-12
+minutes: 40
+screen: no
+why: Children meet strangers, scams and unkind messages online. Clear family rules, made together, help them stay safe and know when to ask for help.
+goal: Create a family poster with five clear safe internet rules and explain what to do if something online feels wrong. | محفوظ انٹرنیٹ کے پانچ واضح اصولوں کا خاندانی پوسٹر بنانا اور بتانا کہ آن لائن کچھ غلط لگے تو کیا کرنا ہے۔
+materials:
+- A large sheet of paper | two notebook pages taped together
+- Markers and colours | pencils
+prepare:
+- Think about your family's real devices and apps.
+- Prepare a few short "what would you do?" situations.
+steps:
+- Ask what your child already does online and listen without judging.
+- Discuss personal information: full name, address, school, phone, photos.
+- Talk about strangers online: people may not be who they say they are.
+- Discuss what to do with unkind messages: do not reply, save, block and tell a parent.
+- Read the situations and ask, "What would you do?"
+- Together, choose five rules in simple words.
+- Your child designs the poster with the rules and pictures.
+- Hang it near the family computer or charging place.
+script:
+- "What information should stay private?"
+- "What would you do if a stranger sent you a friend request?"
+- "Who can you always talk to if something online upsets you?"
+- "You will never be in trouble for telling me."
+easier: Choose three rules with pictures.
+harder: Add rules about screen time, gaming chats and checking facts before sharing.
+safety: Keep the conversation open and calm so your child feels safe to report problems.
+success: Your child explains five rules and says they would tell a parent if something felt wrong.
+talk:
+- Which rule do you think is most important?
+- Why do people pretend to be someone else online?
+- How can we be kind online?
+
+## DIG-05
+title: Flowchart Your Morning | اپنی صبح کا فلو چارٹ
+subject: digital
+band: 9-12
+minutes: 30
+screen: no
+why: Flowcharts show steps and decisions in a picture. Programmers use them to plan code, and they help children think logically.
+goal: Draw a flowchart with start/end, steps and at least two yes/no decisions for a daily routine. | آغاز، اختتام، قدموں اور کم از کم دو ہاں/نہیں فیصلوں والا روزمرہ معمول کا فلو چارٹ بنانا۔
+materials:
+- Paper and pencil | notebook
+- A ruler | a straight book edge
+prepare:
+- Learn the three main shapes: oval (start/end), rectangle (step), diamond (decision).
+- Draw a tiny example: "Is it raining? Yes: take umbrella. No: go out."
+steps:
+- Show the shapes and what they mean.
+- Walk through the tiny example together.
+- Your child lists their morning steps in order.
+- Add decisions: "Is it a school day?", "Am I hungry?"
+- Draw the flowchart with arrows showing the direction.
+- Make sure each decision has a Yes path and a No path.
+- Follow the flowchart with your finger to test it.
+- Fix any steps that lead nowhere.
+script:
+- "Which shape do we use for a question?"
+- "What happens if the answer is no?"
+- "Does every path reach the end?"
+- "Could a robot follow your flowchart?"
+easier: Make a flowchart with only one decision, like brushing teeth.
+harder: Add a loop, like "Is the glass full? No: pour more."
+safety: No special risks.
+success: Your child draws a correct flowchart with proper shapes, arrows and two decisions.
+talk:
+- Where else could a flowchart help?
+- What was hardest to draw?
+- How do flowcharts help programmers?
+
+## DIG-06
+title: Logic Gates with Paper Switches | کاغذی سوئچوں سے لاجک گیٹس
+subject: digital
+band: 13-15
+minutes: 40
+screen: no
+why: Logic gates (AND, OR, NOT) are the building blocks of every computer chip. Exploring them unplugged makes truth tables easy to understand.
+goal: Explain AND, OR and NOT gates, complete their truth tables and use them in a real-life rule. | اینڈ، اور اور ناٹ گیٹس سمجھانا، ان کی صداقت کی جدولیں مکمل کرنا اور حقیقی زندگی کے اصول میں استعمال کرنا۔
+materials:
+- Paper cards marked 1 (ON) and 0 (OFF) | coins: heads = 1, tails = 0
+- Paper and pen for truth tables | notebook
+prepare:
+- Draw three empty truth tables with inputs A and B and an output column.
+- Think of real examples: "The fan turns on if the switch is on AND there is electricity."
+steps:
+- Explain that computers make decisions with 1 (true) and 0 (false).
+- AND gate: the output is 1 only if both inputs are 1. Test with two cards.
+- Fill in the AND truth table for all four input combinations.
+- OR gate: the output is 1 if at least one input is 1. Fill in its table.
+- NOT gate: it flips the input. 1 becomes 0, 0 becomes 1.
+- Play a game: the parent shows two cards and names a gate; your teen says the output quickly.
+- Write a household rule using gates: "Go out to play if homework is done AND it is NOT raining."
+- Draw the rule as a small logic circuit.
+script:
+- "If A is 1 and B is 0, what does AND give?"
+- "Why is OR more generous than AND?"
+- "Can you write a rule for our home using AND and NOT?"
+- "How might a computer use this to decide things?"
+easier: Practise only AND and OR with real switches like a light and a fan.
+harder: Explore XOR and build a "half adder" truth table that adds two binary digits.
+safety: No special risks. Do not experiment with real electrical wiring.
+success: Your teen completes all three truth tables correctly and writes a real rule with gates.
+talk:
+- Where do you see AND and OR decisions in daily life?
+- How do these tiny decisions become a computer?
+- What gate would you use for a burglar alarm?
+
+## DIG-07
+title: Your First Program | آپ کا پہلا پروگرام
+subject: digital
+band: 13-15
+minutes: 60
+screen: yes
+why: Writing a first program shows that coding is creative problem solving. Teens learn about sequence, variables, loops and decisions.
+goal: Write a small program that asks for input, uses a variable, a loop and an if-statement, and test it. | ایک چھوٹا پروگرام لکھنا جو صارف سے معلومات لے، متغیر، لوپ اور شرط استعمال کرے، اور اسے آزمانا۔
+materials:
+- A computer or laptop | a tablet with a free beginner coding app
+- A free beginner coding tool, such as Scratch or Python | any free block-based coding tool
+- Paper for planning | notebook
+prepare:
+- Install a free beginner tool in advance, or use one already on the computer. A parent checks it is from the official source.
+- Plan a simple idea: a quiz game, a times-table tester or a guess-the-number game.
+steps:
+- Your teen writes the plan in plain words or as a flowchart.
+- Start with a program that shows a greeting message.
+- Add input: ask the user's name and store it in a variable.
+- Add a decision: if the answer is right, say "Correct!" Otherwise say "Try again".
+- Add a loop to ask several questions.
+- Keep a score using a variable.
+- Test the program with different answers and fix bugs.
+- Show the program to the family and let them play.
+script:
+- "What should your program do first?"
+- "What is the variable storing?"
+- "What happens if someone types a wrong answer?"
+- "Bugs are normal. What is the computer telling you?"
+easier: Follow a ready beginner tutorial in the tool and change one thing.
+harder: Add random numbers, a high score, or a menu with several games.
+safety: Use only official sources for coding tools. A parent should supervise downloads and any online accounts. Take screen breaks every 20-30 minutes.
+success: Your teen's program runs, uses input, a variable, a loop and an if-statement, and the bugs are fixed.
+talk:
+- What was the hardest bug to fix?
+- What would you like to build next?
+- How is coding like writing a recipe?
+
+## DIG-08
+title: Spot Fake News and Scams | جعلی خبریں اور فراڈ پہچانیں
+subject: digital
+band: 13-15
+minutes: 45
+screen: yes
+why: False news and scam messages spread fast, including "You have won a prize" SMS messages. Teens who check before trusting or sharing protect themselves and their family.
+goal: Use a checklist to judge whether a message or news story is trustworthy, and recognise common scam signs. | چیک لسٹ کی مدد سے جانچنا کہ کوئی پیغام یا خبر قابلِ اعتماد ہے یا نہیں، اور فراڈ کی عام نشانیاں پہچاننا۔
+materials:
+- A phone or computer with examples chosen by a parent | printed screenshots or messages written on paper
+- Paper for the checklist | notebook
+prepare:
+- Collect 4-5 examples: a real news story, a fake-looking headline, a prize SMS scam, and a "forward this to 10 people" message.
+- Write the checklist: Who sent it? Is the source known? Is it asking for money or details? Is it urgent or shocking? Can I find it on a trusted site?
+steps:
+- Discuss why people make fake news and scams: money, attention or confusion.
+- Read the checklist together.
+- Look at the first example and go through each checklist question.
+- Decide: trust, check more, or ignore and delete.
+- Repeat with every example.
+- Learn scam signs: prizes you did not enter, urgent deadlines, requests for codes, PINs or CNIC numbers.
+- Practise checking one story on two trusted news sites.
+- Agree on a family rule: never share codes or personal details, and ask before forwarding.
+script:
+- "Who sent this, and can we trust them?"
+- "Why does this message want you to act fast?"
+- "Where could we check if this is true?"
+- "What should we do with this message?"
+easier: Look only at scam SMS examples and find two warning signs in each.
+harder: Your teen makes a short guide for grandparents about common scams.
+safety: Never click links in suspicious messages, even to test. Never share OTP codes, PINs or ID numbers. A parent should pick the examples.
+success: Your teen correctly sorts the examples and names at least three scam warning signs.
+talk:
+- Have you seen a message like these before?
+- Why do people forward fake messages?
+- How can we help older relatives stay safe?
+
+## DIG-09
+title: Digital Footprint and Privacy Settings | ڈیجیٹل نقوش اور رازداری کی ترتیبات
+subject: digital
+band: 13-15
+minutes: 45
+screen: yes
+why: Everything shared online leaves a footprint that can last for years. Teens who understand privacy settings make safer choices.
+goal: Explain what a digital footprint is and review privacy settings on a device or app together with a parent. | ڈیجیٹل نقوش کیا ہوتے ہیں بیان کرنا اور والدین کے ساتھ کسی ڈیوائس یا ایپ کی رازداری کی ترتیبات کا جائزہ لینا۔
+materials:
+- A family phone or computer | a tablet
+- Paper and pen | notebook
+prepare:
+- Choose one device or app your teen uses or may use soon.
+- Find its privacy and location settings yourself first.
+steps:
+- Discuss what a digital footprint is: posts, photos, comments, searches and location.
+- Ask, "Would you be happy for a future teacher or employer to see this?"
+- Search together for your family name (with care) to see what is public, if appropriate.
+- Open the privacy settings on the chosen device or app.
+- Check who can see posts, location sharing, and app permissions like camera and microphone.
+- Turn off anything that is not needed.
+- Your teen writes three personal privacy rules.
+- Agree to review settings together every few months.
+script:
+- "What could a stranger learn from this photo?"
+- "Does this app really need your location?"
+- "Once something is posted, can it be completely deleted?"
+- "What will you think about before you post?"
+easier: Look at example posts on paper and decide which share too much.
+harder: Your teen checks the settings on all family devices with a parent and makes a family privacy checklist.
+safety: A parent stays present. Do not create new accounts during this activity. Respect the minimum age rules of apps.
+success: Your teen explains digital footprint and correctly adjusts privacy settings with a parent.
+talk:
+- What surprised you about privacy settings?
+- What should never be posted online?
+- How can a good digital footprint help you in future?
+
+## DIG-10
+title: Spreadsheet Budget Tracker | اسپریڈ شیٹ میں بجٹ کا حساب
+subject: digital
+band: 13-15
+minutes: 60
+screen: yes
+why: Spreadsheets are used in almost every job. Building a simple budget teaches cells, formulas and charts while practising money skills.
+goal: Create a spreadsheet with categories, use SUM and simple formulas, and make a chart of spending. | زمروں کے ساتھ اسپریڈ شیٹ بنانا، سم اور آسان فارمولے استعمال کرنا اور اخراجات کا چارٹ بنانا۔
+materials:
+- A computer with a spreadsheet program | a free online or offline spreadsheet app
+- An example monthly budget | numbers made up by the parent
+prepare:
+- Open a blank spreadsheet.
+- Prepare example data: pocket money income and spending on snacks, stationery, gifts and savings.
+steps:
+- Explain rows, columns and cells (like A1 and B2).
+- Your teen types category names in column A.
+- Type amounts in column B.
+- Use =SUM(B2:B6) to add the total.
+- Add a "Remaining" cell: income minus total spending.
+- Format money cells and make the header bold.
+- Insert a pie chart of spending by category.
+- Change one number and watch the total and chart update automatically.
+script:
+- "What does the SUM formula do?"
+- "Why is a formula better than adding by hand?"
+- "Which category takes the most money?"
+- "What happens if you spend more than your income?"
+easier: Enter data and use only the SUM formula.
+harder: Add percentages of the total, or track three months and make a line chart.
+safety: Use made-up numbers, not real bank details. Save files on the family computer only with permission. Take screen breaks.
+success: Your teen builds a working budget sheet with correct formulas and a chart.
+talk:
+- Where are spreadsheets used in real jobs?
+- How did the chart help you see the spending?
+- What will you track next with a spreadsheet?

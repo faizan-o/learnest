@@ -1,0 +1,424 @@
+# LearnNest activity source file: Creativity (11 activities)
+
+## CRE-01
+title: Homemade Finger Paint | گھر کا بنا ہوا انگلیوں کا رنگ
+subject: creativity
+band: 3-5
+minutes: 30
+screen: no
+why: Finger painting lets young children explore colour and texture freely. Making the paint together is part of the fun and learning.
+goal: Mix homemade paint and use fingers to create shapes, lines and colour mixtures. | گھر میں رنگ تیار کرنا اور انگلیوں سے شکلیں، لکیریں اور رنگوں کے ملاپ بنانا۔
+materials:
+- 1 cup flour, water and a pinch of salt | cornflour instead of flour
+- Food colouring or haldi (turmeric) and beetroot juice | spices like haldi only
+- Old newspaper and large paper | the back of old calendars
+- Old clothes or an apron | an old shirt
+prepare:
+- Mix flour with water and salt until thick like yogurt. Divide into cups.
+- Add a different colour to each cup.
+- Cover the floor or table with newspaper.
+steps:
+- Your child helps stir each colour.
+- Dip one finger in a colour and make dots on the paper.
+- Make lines, circles and swirls.
+- Mix two colours on the paper and see what new colour appears.
+- Make handprints and turn them into animals or trees.
+- Talk about the colours and shapes as your child works.
+- Let the painting dry flat in a safe place.
+- Clean up together: wash hands and fold the newspaper.
+script:
+- "What happens when you mix yellow and blue?"
+- "Can you make a big circle and a tiny dot?"
+- "Tell me about your painting."
+- "What should we call this picture?"
+easier: Use one or two colours and a large tray to paint on.
+harder: Paint a picture with a story, such as "my family in the park".
+safety: The paint is food-based but should not be eaten. Haldi stains clothes and skin. Check for allergies to colours.
+success: Your child explores colours freely, mixes at least one new colour and talks about the painting.
+talk:
+- Which colour did you like most?
+- How did the paint feel on your fingers?
+- What would you paint next time?
+
+## CRE-02
+title: Vegetable and Leaf Printing | سبزیوں اور پتوں سے چھاپے
+subject: creativity
+band: 3-5
+minutes: 25
+screen: no
+why: Printing with vegetables shows children surprising shapes inside everyday foods. It builds creativity and hand control.
+goal: Make prints using cut vegetables and leaves and arrange them into a pattern or picture. | کٹی سبزیوں اور پتوں سے چھاپے بنانا اور انہیں نمونے یا تصویر کی شکل دینا۔
+materials:
+- Bhindi (okra), potato, onion halves | carrot ends or bottle caps
+- Leaves from the garden | any fallen leaves
+- Paint in a flat plate | homemade flour paint
+- Paper | old newspaper or brown bags
+prepare:
+- An adult cuts the vegetables. Okra cut across makes a star shape.
+- Pour a thin layer of paint into flat plates.
+steps:
+- Look at the inside of each cut vegetable and describe the shapes.
+- Dip the okra in paint and press it on paper.
+- Lift it carefully and look at the star print.
+- Try the potato and onion prints.
+- Paint the back of a leaf and press it to see the lines.
+- Make a pattern: star, circle, star, circle.
+- Turn the prints into a picture, like flowers in a garden.
+- Leave the picture to dry.
+script:
+- "What shape do you think is inside the okra?"
+- "Press gently and lift slowly."
+- "Can you make a pattern with the stars?"
+- "What does this print remind you of?"
+easier: Use only one vegetable and one colour.
+harder: Make a greeting card or gift wrap with a repeated pattern.
+safety: Only adults use knives. Do not eat vegetables after they touch paint.
+success: Your child makes clear prints and arranges them into a pattern or picture.
+talk:
+- Which print was your favourite?
+- What other foods could we print with?
+- Who could we give the picture to?
+
+## CRE-03
+title: Cardboard Box Building | گتے کے ڈبوں سے تعمیر
+subject: creativity
+band: 3-5
+minutes: 40
+screen: no
+why: Building with boxes encourages imagination, planning and pretend play. Children turn simple materials into cars, houses or rockets.
+goal: Turn a cardboard box into a vehicle or building and use it in pretend play. | گتے کے ڈبے کو گاڑی یا گھر میں بدلنا اور اسے کھیل میں استعمال کرنا۔
+materials:
+- Large cardboard boxes | shoe boxes for a smaller version
+- Tape and glue | flour paste
+- Crayons, markers or paint | coloured paper scraps
+- Paper plates or bottle caps for wheels | circles cut from cardboard
+prepare:
+- Collect boxes from deliveries or shops.
+- Remove staples and sharp edges.
+steps:
+- Ask your child, "What could this box become?"
+- Decide together: a car, rickshaw, house, shop or rocket.
+- Your child draws windows, doors or wheels on the box.
+- An adult cuts any openings your child asks for.
+- Your child decorates with colours and stickers.
+- Add details like a steering wheel or a sign.
+- Play with the creation: drive the car or open the shop.
+- Talk about what your child would change next time.
+script:
+- "What will your box be?"
+- "Where should the door go?"
+- "What colour should it be?"
+- "Where is your rickshaw going today?"
+easier: Use a small box and focus only on decorating.
+harder: Join several boxes to build a train or a whole village.
+safety: Only adults cut cardboard. Remove staples. Do not let children get stuck inside closed boxes.
+success: Your child plans, decorates and plays with their creation happily.
+talk:
+- What was the best part of building?
+- What could we build next?
+- Who would you like to play with in your creation?
+
+## CRE-04
+title: Paper Plate Masks and Puppet Show | کاغذی پلیٹ کے ماسک اور تماشا
+subject: creativity
+band: 6-8
+minutes: 45
+screen: no
+why: Making masks and acting a story builds creativity, storytelling and confidence. Children learn to express feelings through characters.
+goal: Make a character mask and perform a short story with a beginning, middle and end. | ایک کردار کا ماسک بنانا اور آغاز، درمیان اور اختتام والی مختصر کہانی پیش کرنا۔
+materials:
+- Paper plates | circles cut from cardboard boxes
+- Colours, wool, paper scraps | leaves and fabric pieces
+- String or an ice-cream stick | a rubber band or a ruler taped on
+prepare:
+- An adult cuts eye holes in the plates.
+- Collect decorating materials in a box.
+steps:
+- Choose characters for a story, such as a lion, a rabbit and a bird.
+- Your child decorates a mask for each character.
+- Attach a stick or string to each mask.
+- Plan a simple story: Who is in it? What is the problem? How is it solved?
+- Practise the story using the masks.
+- Set up a "stage" with a bedsheet over two chairs.
+- Perform the show for the family.
+- Bow at the end and invite the audience to ask questions.
+script:
+- "Who is your character? What do they want?"
+- "What problem happens in your story?"
+- "How does your character sound when they are happy?"
+- "What a great show!"
+easier: Make one mask and act out a familiar story.
+harder: Write a script with dialogue and add sound effects.
+safety: Only adults cut eye holes. Make sure your child can see well when wearing the mask.
+success: Your child makes a mask and performs a story with a clear beginning, middle and end.
+talk:
+- Which character was the most fun to play?
+- What would you change in the story?
+- What other masks would you like to make?
+
+## CRE-05
+title: Junk Model Robot | ردی سامان سے روبوٹ
+subject: creativity
+band: 6-8
+minutes: 45
+screen: no
+why: Building with recycled materials teaches creativity, planning and caring for the environment. Children see value in things we usually throw away.
+goal: Design and build a robot model from recycled materials and explain what it does. | ردی سامان سے روبوٹ کا ماڈل بنانا اور بتانا کہ وہ کیا کام کرتا ہے۔
+materials:
+- Clean boxes, bottles, tubes and lids | any clean packaging
+- Tape and glue | flour paste
+- Colours or markers | coloured paper
+prepare:
+- Collect clean recycled materials for a week.
+- Set up a work table covered with newspaper.
+steps:
+- Ask, "What job will your robot do?"
+- Your child draws a quick plan of the robot.
+- Choose a box for the body and smaller items for the head, arms and legs.
+- Join parts with tape or glue.
+- Add details: bottle cap eyes, buttons, antennae.
+- Colour and decorate.
+- Give the robot a name.
+- Your child presents the robot and explains its special job.
+script:
+- "What problem does your robot solve?"
+- "Which box would make a good body?"
+- "How can we make the arm stay on?"
+- "Tell us about your robot's special powers."
+easier: Decorate one box as a robot face.
+harder: Add moving parts, like arms joined with a split pin or string.
+safety: Clean containers well. Avoid sharp tin edges and glass. Adults help with cutting.
+success: Your child plans, builds and explains a robot made from recycled materials.
+talk:
+- Which material was the best for building?
+- What else could we make from junk?
+- Why is recycling good for our planet?
+
+## CRE-06
+title: Truck Art Patterns | ٹرک آرٹ کے نمونے
+subject: creativity
+band: 6-8
+minutes: 40
+screen: no
+why: Pakistani truck art is famous for bright colours, flowers, birds and borders. Designing in this folk-art style builds pride in culture, colour skills and patience.
+goal: Design an original truck-art style pattern with a border, a central picture and bright repeated shapes. | بارڈر، مرکزی تصویر اور روشن دہرائی گئی شکلوں کے ساتھ ٹرک آرٹ کے انداز میں اپنا نمونہ بنانا۔
+materials:
+- Thick paper or a cardboard piece | a paper plate
+- Bright colours, markers or paint | crayons
+- A pencil and ruler | a straight book edge
+prepare:
+- Look at truck art on the road or in a book together and notice the colours, flowers, birds and borders.
+- Draw a large rectangle with a border space around the edge.
+steps:
+- Talk about what you noticed: bright colours, symmetry and repeated patterns.
+- Your child draws a simple border of triangles or flowers.
+- In the middle, your child draws a central picture, such as a parrot, peacock or mountain.
+- Add repeated shapes in the corners.
+- Colour with very bright, contrasting colours.
+- Outline shapes in black or dark colours to make them pop.
+- Add small dots and lines for detail.
+- Display the art and talk about the design choices.
+script:
+- "What colours make truck art so bright?"
+- "Can you repeat the same shape all around the border?"
+- "What picture will go in the middle?"
+- "Your design is full of life!"
+easier: Colour a border pattern drawn by the parent.
+harder: Paint the design on a recycled tin or bottle to make a pen holder.
+safety: Use child-safe paints. Adults should handle tins with sharp edges.
+success: Your child creates an original, colourful design with a clear border and repeated patterns.
+talk:
+- Why do you think truck drivers decorate their trucks?
+- What other Pakistani crafts do you know?
+- What would you decorate in truck art style?
+
+## CRE-07
+title: Comic Strip Story | کامک کہانی
+subject: creativity
+band: 9-12
+minutes: 45
+screen: no
+why: Comics combine drawing and writing. Planning panels teaches sequencing, dialogue and visual storytelling.
+goal: Plan and draw a six-panel comic strip with characters, speech bubbles and a clear ending. | کرداروں، گفتگو کے غباروں اور واضح اختتام کے ساتھ چھ خانوں کی کامک کہانی بنانا۔
+materials:
+- Paper divided into six boxes | a notebook page with lines drawn
+- Pencil, eraser and black pen | pencil only
+- Colours (optional) | none needed
+prepare:
+- Show an example comic from a newspaper or book.
+- Draw six panels with a ruler.
+steps:
+- Your child invents a character and a simple problem.
+- Plan the story in six short sentences, one for each panel.
+- Sketch each panel lightly in pencil.
+- Add speech bubbles and thought bubbles.
+- Write short dialogue, no more than one or two lines per bubble.
+- Go over lines with a pen and add colour.
+- Add a title and the author's name.
+- Your child reads the comic aloud with voices.
+script:
+- "What is your character's problem?"
+- "What happens in the middle?"
+- "Can you show the feeling with the face?"
+- "How does the story end?"
+easier: Make a three-panel comic with simple stick figures.
+harder: Create a comic series with a recurring character over several days.
+safety: No special risks.
+success: Your child finishes a six-panel comic with clear sequence and speech bubbles.
+talk:
+- Which panel are you most proud of?
+- What makes comics fun to read?
+- What will happen in the next episode?
+
+## CRE-08
+title: Design Your Own Board Game | اپنا بورڈ گیم بنائیں
+subject: creativity
+band: 9-12
+minutes: 60
+screen: no
+why: Designing a game needs creativity, rules, maths and testing. Children enjoy playing their own invention with the family.
+goal: Design a board game with a theme, clear rules, a board and pieces, then test and improve it. | موضوع، واضح اصولوں، بورڈ اور گوٹیوں والا کھیل بنانا اور پھر اسے آزما کر بہتر بنانا۔
+materials:
+- Cardboard for the board | the inside of a large box
+- Markers and colours | pencils
+- A dice | paper dice made from a template, or numbered cards
+- Small objects as pieces (bottle caps, buttons) | paper cones
+prepare:
+- Look at a simple game you know (like snakes and ladders) and discuss how it works.
+- Gather materials on a table.
+steps:
+- Choose a theme: a journey through Pakistan, space or a jungle.
+- Draw a path with 30-50 squares on the board.
+- Add special squares: "Go forward 3", "Miss a turn", "Answer a question".
+- Write clear rules: how to start, move and win.
+- Make playing pieces and any question cards.
+- Play a test game with family.
+- Note what was confusing or unfair.
+- Improve the rules and play again.
+script:
+- "What is the goal of your game?"
+- "What happens if someone lands here?"
+- "Is the game fair for everyone?"
+- "What did the test game teach you?"
+easier: Make a simple race game with a straight path.
+harder: Add strategy, such as choosing between two paths or collecting items.
+safety: Keep small game pieces away from toddlers.
+success: Your child designs a playable game with written rules and improves it after testing.
+talk:
+- What was the hardest part of designing?
+- How did testing help?
+- What game will you make next?
+
+## CRE-09
+title: Salt Dough Sculptures | نمک کے آٹے کے مجسمے
+subject: creativity
+band: 9-12
+minutes: 60
+screen: no
+why: Sculpting builds 3D thinking, fine motor skills and creativity. Salt dough is cheap, safe and hardens so children can keep their work.
+goal: Make salt dough, sculpt a planned object with details, and dry and paint it. | نمک کا آٹا تیار کرنا، منصوبے کے مطابق تفصیلات والا مجسمہ بنانا اور اسے سکھا کر رنگ کرنا۔
+materials:
+- 2 cups flour, 1 cup salt, about 3/4 cup water | atta works too
+- A fork, toothpicks and a spoon for details | a pencil and bottle cap
+- Paint and brushes | markers after drying
+prepare:
+- Mix flour, salt and water into a soft dough with your child.
+- Cover the table with newspaper or a plastic sheet.
+steps:
+- Your child sketches what they will make: an animal, a pot or a fruit bowl.
+- Knead the dough until smooth.
+- Shape the main body first, then add smaller parts.
+- Join parts with a little water so they stick.
+- Add texture with a fork or toothpick.
+- Dry for 2-3 days in the sun or bake on low heat with an adult.
+- Paint the dry sculpture.
+- Display the sculptures and talk about them.
+script:
+- "What is the biggest shape in your sculpture?"
+- "How can you make the parts stick together?"
+- "What texture would look like fur or feathers?"
+- "What colours will you paint it?"
+easier: Make flat shapes with cookie cutters or a cup.
+harder: Make a small scene with several figures on a base.
+safety: Salt dough is not for eating. An adult must use the oven. Wash hands after play.
+success: Your child completes a detailed sculpture that holds together after drying.
+talk:
+- What was tricky about working in 3D?
+- What would you change next time?
+- Who would you like to give your sculpture to?
+
+## CRE-10
+title: One-Minute Phone Film | ایک منٹ کی فون فلم
+subject: creativity
+band: 13-15
+minutes: 90
+screen: yes
+why: Filmmaking combines storytelling, planning, teamwork and technology. Teens learn to communicate ideas visually and responsibly.
+goal: Plan a short film with a storyboard, film it on a phone and edit it to about one minute. | اسٹوری بورڈ کے ساتھ مختصر فلم کی منصوبہ بندی کرنا، فون پر بنانا اور تقریباً ایک منٹ کی تدوین کرنا۔
+materials:
+- A smartphone with a camera | a family tablet
+- Paper for a storyboard | a notebook page with six boxes
+- Simple props from home | household objects
+prepare:
+- Agree on rules: film only family members who agree, and do not post online without parent permission.
+- Help your teen choose a simple idea: a "how-to", a short mystery or a nature film.
+steps:
+- Your teen writes the story idea in two sentences.
+- Draw a six-box storyboard showing each shot.
+- Plan shots: wide shot, close-up and one creative angle.
+- Film each shot in a quiet place with good light, holding the phone sideways.
+- Watch the clips and choose the best ones.
+- Edit using the phone's built-in editor: trim, order and add a title.
+- Keep it to about one minute.
+- Hold a family "premiere" and ask for feedback.
+script:
+- "What is the main idea of your film?"
+- "Which shot will grab attention at the start?"
+- "Is the light good enough?"
+- "What would you change in the next film?"
+easier: Film a 30-second single-shot film without editing.
+harder: Add music without copyright, voice-over or a second actor.
+safety: Do not share videos online without parent permission. Never film strangers or personal details like your address. Use only copyright-free music.
+success: Your teen makes a planned, edited film of about one minute with a clear idea.
+talk:
+- What was hardest: planning, filming or editing?
+- How do films make us feel things?
+- How can we use video responsibly?
+
+## CRE-11
+title: Upcycle Design Challenge | پرانی چیز سے نئی چیز کا چیلنج
+subject: creativity
+band: 13-15
+minutes: 90
+screen: no
+why: Upcycling turns waste into something useful. Teens practise the design process: understand a need, sketch ideas, build, test and improve.
+goal: Use the design process to turn an old item into a useful product, then test it and suggest improvements. | ڈیزائن کے عمل سے کسی پرانی چیز کو کارآمد شے میں بدلنا، اسے آزمانا اور بہتری کی تجاویز دینا۔
+materials:
+- An old item: jeans, glass jars, tins or a broken basket | any clean waste item
+- Glue, tape, needle and thread | string and a stapler
+- Paper for sketches | notebook
+prepare:
+- Ask your teen to find a real need at home, such as storing pens or carrying vegetables.
+- Collect a few clean old items to choose from.
+steps:
+- Your teen describes the need and who will use the product.
+- Sketch three different ideas.
+- Choose the best idea and list materials and steps.
+- Build the product carefully.
+- Test it in real use for a few days.
+- Ask a family member for feedback.
+- Improve one thing based on feedback.
+- Present the product with a "before and after" explanation.
+script:
+- "What problem is your product solving?"
+- "Which idea is easiest to make well?"
+- "How will you test it?"
+- "What did the feedback teach you?"
+easier: Decorate a jar to become a pen holder.
+harder: Make a product to sell at a charity stall and calculate the cost.
+safety: Adults handle broken glass and sharp tins. Use needles carefully. Use scissors and craft knives with supervision.
+success: Your teen produces a useful product, tests it and makes at least one improvement.
+talk:
+- What did you learn about design?
+- How can upcycling help the environment?
+- What other waste could become something useful?

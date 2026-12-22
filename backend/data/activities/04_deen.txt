@@ -1,0 +1,414 @@
+# LearnNest activity source file: Deen / Islamic Studies (11 activities)
+# Content is basic and widely agreed. The app shows "Please verify with a trusted teacher" on every Deen activity.
+
+## DEE-01
+title: Bismillah Before We Begin | ہر کام سے پہلے بسم اللہ
+subject: deen
+band: 3-5
+minutes: 10
+screen: no
+why: Saying "Bismillah" before eating or starting a task is a simple daily habit that reminds children of Allah. Small habits learned early last for life.
+goal: Say "Bismillah" before eating and starting tasks, and "Alhamdulillah" after finishing. | کھانے اور کام سے پہلے "بسم اللہ" اور ختم کرنے کے بعد "الحمدللہ" کہنا۔
+materials:
+- A small snack, like a piece of fruit | a glass of milk or water
+- A paper and crayons for a reminder card | draw on the back of a used envelope
+prepare:
+- Draw a simple card with a plate and the word "Bismillah" for the dining area.
+- Choose a calm snack time.
+steps:
+- Sit together with the snack in front of you.
+- Say, "Before we eat, we say Bismillah. It means we begin with the name of Allah."
+- Say "Bismillah" slowly together and then take the first bite.
+- After eating, say "Alhamdulillah" together and explain it means "All praise is for Allah."
+- Let your child colour the reminder card.
+- Stick the card near the place where you eat.
+- Play a "when do we say it?" game: eating, drinking, starting to draw, leaving home.
+- Praise your child each time they remember on their own during the week.
+script:
+- "What do we say before we eat?"
+- "What does Bismillah mean?"
+- "What can we say when we feel full and happy?"
+- "You remembered all by yourself! MashaAllah."
+easier: Practise only "Bismillah" at meal times for a week.
+harder: Learn the meaning of each word and say it before other tasks like reading.
+safety: Check snacks for allergies and cut fruit into small pieces for young children.
+success: Your child says "Bismillah" before eating without a reminder on most days.
+talk:
+- When else can we say Bismillah?
+- How does it feel to thank Allah after eating?
+- Who else in our family can we remind?
+
+## DEE-02
+title: Sharing Plate: Kindness to Others | بانٹنے کی پلیٹ: دوسروں پر مہربانی
+subject: deen
+band: 3-5
+minutes: 15
+screen: no
+why: Islam teaches kindness, sharing and caring for others. Young children learn this best by doing it with their own hands.
+goal: Share food or toys with others and say that sharing and kindness are loved by Allah. | کھانا یا کھلونے دوسروں کے ساتھ بانٹنا اور بتانا کہ اللہ کو بانٹنا اور مہربانی پسند ہے۔
+materials:
+- A plate of snacks, like dates or biscuits | slices of any fruit
+- A bag for a toy to give | a cloth or box
+prepare:
+- Prepare a plate with enough snacks for everyone at home.
+- Think of a neighbour or family member who would enjoy a small gift.
+steps:
+- Tell a short, simple story in your own words about a child who shared food with a hungry friend.
+- Ask how the hungry friend felt after sharing.
+- Explain that Islam teaches us to share and be kind, and kindness is a good deed.
+- Your child carries the plate and offers a snack to each family member first.
+- Your child says, "Would you like one?" and waits for the answer.
+- Choose one old toy or book in good condition to give away.
+- Give the plate or toy to a neighbour or relative together.
+- At bedtime, ask your child how sharing made them feel.
+script:
+- "Who should we give a snack to first?"
+- "How do you think Dadi felt when you shared?"
+- "Sharing is a good deed. Allah loves kindness."
+- "Which toy would make another child happy?"
+easier: Share snacks only within the family at one meal.
+harder: Your child saves a little pocket money to buy fruit for a neighbour or helper.
+safety: Check allergies before sharing food. Stay with your child when visiting neighbours.
+success: Your child offers food to others before taking their own and gives away one item happily.
+talk:
+- How did sharing make you feel inside?
+- Who shared something with you this week?
+- What else can we share?
+
+## DEE-03
+title: Allah's Creations Nature Walk | اللہ کی تخلیق کی سیر
+subject: deen
+band: 3-5
+minutes: 25
+screen: no
+why: Noticing the beauty of nature helps children feel gratitude to Allah, the Creator. It joins faith, science and wonder.
+goal: Name five things Allah created and say "SubhanAllah" or "Alhamdulillah" to show wonder and thanks. | اللہ کی پانچ تخلیقات کے نام لینا اور تعریف اور شکر کے لیے "سبحان اللہ" یا "الحمدللہ" کہنا۔
+materials:
+- A small bag to collect leaves or stones | a pocket
+- Paper and crayons for a "thank you" picture | pencil on any paper
+prepare:
+- Choose a park, garden, rooftop or quiet street with trees and sky.
+- Practise the words "SubhanAllah" (Glory be to Allah) and "Alhamdulillah" (All praise is for Allah).
+steps:
+- Before leaving, say, "Let's look for things Allah made."
+- Walk slowly and point to the sky, clouds, birds, trees and flowers.
+- When you see something beautiful, say "SubhanAllah!" together.
+- Collect one leaf, one stone and one flower that has already fallen.
+- Sit down and look closely at a leaf's lines.
+- Ask, "Who made the leaf? Can people make a real leaf?"
+- At home, draw a "thank you, Allah" picture with five creations.
+- Say "Alhamdulillah" for one thing each family member is thankful for.
+script:
+- "What beautiful thing can you see?"
+- "Look how many colours the flower has. SubhanAllah!"
+- "What are you thankful for today?"
+- "How can we take care of Allah's creations?"
+easier: Look at things from the window or balcony and name three creations.
+harder: Make a nature scrapbook with a short sentence of thanks on each page.
+safety: Do not pick living plants or touch insects and unknown animals. Wash hands after the walk.
+success: Your child names five creations and uses "SubhanAllah" or "Alhamdulillah" at the right moments.
+talk:
+- What was your favourite creation today?
+- How can we look after plants and animals?
+- What are you thankful to Allah for?
+
+## DEE-04
+title: Wudu Steps Practice | وضو کے مراحل کی مشق
+subject: deen
+band: 6-8
+minutes: 20
+screen: no
+why: Wudu (ablution) is needed before salah. Learning the steps in order, with a picture chart, helps children do it calmly and correctly.
+goal: Perform the main steps of wudu in the right order with little help. | وضو کے بنیادی مراحل صحیح ترتیب سے تھوڑی سی مدد کے ساتھ کرنا۔
+materials:
+- Paper and colours for a steps chart | a list written in large letters
+- A tap or a jug of water and a bowl | a lota and bucket
+- A small towel | any clean cloth
+prepare:
+- Draw a simple chart of the basic wudu steps as your family and teacher practise them.
+- Check the order and details with your local teacher or imam, as practice can differ slightly.
+- Prepare a non-slippery place near the tap.
+steps:
+- Look at the chart together and name each step.
+- Explain that we make the intention and begin with Bismillah.
+- Show each step slowly yourself while your child watches.
+- Your child copies each step while you read the chart aloud.
+- Remind your child to use water carefully and not waste it.
+- Let your child do the whole wudu while you only point to the chart.
+- Praise the steps done well and gently correct one thing.
+- Hang the chart near the washing area for daily practice.
+script:
+- "What do we do first?"
+- "Which step comes after washing the face?"
+- "How can we use less water?"
+- "You remembered the order so well!"
+easier: Practise the first four steps only, then add more over the week.
+harder: Your child explains each step and why we keep clean before salah.
+safety: Use warm, not hot, water in winter. Wipe the floor to avoid slipping.
+success: Your child completes wudu in the correct order with only small reminders.
+talk:
+- Why do we make wudu before salah?
+- How do you feel after making wudu?
+- Can you teach a younger sibling the first steps?
+
+## DEE-05
+title: Five Pillars Hand | ارکانِ اسلام کا ہاتھ
+subject: deen
+band: 6-8
+minutes: 20
+screen: no
+why: The five pillars are the foundation of Islam. Linking each pillar to a finger makes them easy to remember.
+goal: Name the five pillars of Islam and give one simple sentence about each. | اسلام کے پانچ ارکان کے نام لینا اور ہر ایک کے بارے میں ایک آسان جملہ کہنا۔
+materials:
+- Paper and pencil | the back of an old calendar
+- Crayons or colour pencils | pen only
+prepare:
+- Learn the five pillars yourself: Shahadah, Salah, Zakah, Sawm and Hajj.
+- Prepare one simple sentence for each.
+steps:
+- Your child traces their hand on the paper.
+- Explain that a building needs pillars to stand, and Islam has five pillars.
+- Write "Shahadah" on the thumb: believing and saying there is no god but Allah and Muhammad ﷺ is His messenger.
+- Write "Salah" on the next finger: praying five times a day.
+- Write "Zakah": giving a part of savings to people in need.
+- Write "Sawm": fasting in Ramadan.
+- Write "Hajj": visiting the Kaaba in Makkah once in life, if able.
+- Your child colours the hand and says all five, counting on their fingers.
+script:
+- "Why does a building need pillars?"
+- "Which pillar do we do every day?"
+- "Which pillar helps poor people?"
+- "Can you say all five using your fingers?"
+easier: Learn the names only, using the fingers, over a few days.
+harder: Make a small booklet with one page and a picture for each pillar.
+safety: No special risks. Keep content simple and check details with a trusted teacher.
+success: Your child names all five pillars in order and explains at least three of them simply.
+talk:
+- Which pillar would you like to learn more about?
+- How does our family practise the pillars?
+- Why do you think helping the poor is a pillar?
+
+## DEE-06
+title: Good Manners Star Chart | اچھے اخلاق کا ستارہ چارٹ
+subject: deen
+band: 6-8
+minutes: 15
+screen: no
+why: Good manners (adab) are a big part of Islamic teaching. A weekly chart helps children practise kind words and actions every day.
+goal: Practise four good manners daily: saying salam, saying JazakAllah, helping at home and speaking kindly. | روزانہ چار اچھی عادتوں کی مشق کرنا: سلام کرنا، جزاک اللہ کہنا، گھر میں مدد کرنا اور نرمی سے بات کرنا۔
+materials:
+- A sheet of paper for the chart | a page in a notebook
+- Stickers or a pen to draw stars | ticks with a pencil
+prepare:
+- Make a chart with four rows (manners) and seven columns (days).
+- Hang it on a wall where your child can reach it.
+steps:
+- Talk about what good manners are and why they matter.
+- Read the four manners together: salam, JazakAllah, helping, kind words.
+- Act out each one: greet with salam, thank with "JazakAllah khair".
+- Show an example of helping: carrying plates or folding clothes.
+- Each evening, your child chooses which manners they practised.
+- Your child adds a star for each one. Talk honestly about each day.
+- At the end of the week, count the stars together.
+- Celebrate with a small reward, like choosing the next family game.
+script:
+- "Who did you greet with salam today?"
+- "How did you help at home?"
+- "What kind words did you use?"
+- "Look at all these stars. MashaAllah!"
+easier: Start with only two manners: salam and saying thank you.
+harder: Add new manners such as listening without interrupting, and keep the chart for a month.
+safety: No special risks. Praise effort, not perfection, so the chart stays positive.
+success: Your child practises the manners most days and remembers them without reminders.
+talk:
+- Which manner is easiest for you? Which is hardest?
+- How do people feel when we are polite?
+- What new manner should we add next week?
+
+## DEE-07
+title: Salah Times and the Sun | نماز کے اوقات اور سورج
+subject: deen
+band: 9-12
+minutes: 30
+screen: no
+why: The five daily prayer times are linked to the sun's position. This connects Deen with science and helps children plan their day around salah.
+goal: Name the five daily prayers, connect each to the sun's position, and make a daily salah chart. | پانچ نمازوں کے نام لینا، ہر ایک کو سورج کی جگہ سے جوڑنا اور روزانہ نماز کا چارٹ بنانا۔
+materials:
+- Paper and colours | pencil and notebook
+- A local prayer timetable from the masjid | a printed calendar with salah times
+prepare:
+- Get a local prayer timetable for this month.
+- Draw a big half-circle (the sky) on paper with the ground at the bottom.
+steps:
+- Ask your child to name the five prayers: Fajr, Dhuhr, Asr, Maghrib, Isha.
+- Draw the sun rising on the left side of the sky picture.
+- Mark Fajr before sunrise, when the sky starts getting light.
+- Mark Dhuhr just after the sun passes its highest point.
+- Mark Asr in the afternoon, when shadows get longer.
+- Mark Maghrib just after sunset and Isha when it is fully dark.
+- Copy today's times from the local timetable onto the chart.
+- Your child ticks each prayer on the chart through the day.
+script:
+- "Which prayer happens when the sky is starting to get light?"
+- "What happens to shadows at Asr time?"
+- "Why do prayer times change during the year?"
+- "How can you plan your play around salah?"
+easier: Learn the names of the five prayers in order with the sun picture only.
+harder: Compare prayer times in summer and winter, or for a city in another country.
+safety: Never look directly at the sun. Check details of prayer times with your local masjid or teacher.
+success: Your child names the five prayers in order and places each correctly on the sun chart.
+talk:
+- Which prayer time is your favourite? Why?
+- Why do Muslims around the world pray at different clock times?
+- How can we remind each other about salah?
+
+## DEE-08
+title: Prophet Nuh's Story Retell | حضرت نوحؑ کا قصہ دوبارہ سنائیں
+subject: deen
+band: 9-12
+minutes: 30
+screen: no
+why: Stories of the prophets teach patience, trust in Allah and doing the right thing even when others laugh. Retelling builds understanding and memory.
+goal: Retell the main events of the story of Prophet Nuh (peace be upon him) in order and explain one lesson from it. | حضرت نوح علیہ السلام کے قصے کے اہم واقعات ترتیب سے سنانا اور اس سے ایک سبق بیان کرنا۔
+materials:
+- A trusted children's book of prophets' stories | the story as told by a teacher or elder
+- Paper folded into six boxes | six small pieces of paper
+- Pencils and colours | pencil only
+prepare:
+- Read the story yourself from a trusted source.
+- Note the main events: calling people to Allah for many years, building the ark, the flood, and the believers being saved.
+steps:
+- Read or tell the story in simple words.
+- Pause to ask questions about how Prophet Nuh felt when people laughed at him.
+- Your child folds paper into six boxes.
+- Your child draws one main event in each box, in order.
+- Your child writes one sentence under each drawing.
+- Your child retells the whole story to the family using the drawings.
+- Talk about the lessons: patience, trust in Allah and staying firm in doing good.
+- Your child writes one way to be patient this week.
+script:
+- "What did Prophet Nuh keep doing for many years?"
+- "How do you think he felt when people did not listen?"
+- "What lesson can we learn for our own lives?"
+- "When do you need to be patient?"
+easier: Use three boxes: building the ark, the flood, and safety.
+harder: Compare the lessons of this story with another prophet's story your family knows.
+safety: Use a trusted, well-known source. Please verify details with a qualified teacher.
+success: Your child retells the story in the right order and explains a lesson in their own words.
+talk:
+- What does it mean to trust Allah?
+- When is it hard to do the right thing?
+- Which other prophet's story would you like to learn?
+
+## DEE-09
+title: Zakat Calculator Project | زکوٰۃ کا حساب کتاب
+subject: deen
+band: 13-15
+minutes: 45
+screen: no
+why: Zakat is a pillar of Islam that helps people in need. Calculating it links Deen with real-life maths and teaches responsibility with money.
+goal: Explain what zakat is, who receives it, and calculate 2.5% of a sample amount of savings above the nisab. | زکوٰۃ کیا ہے اور کسے دی جاتی ہے بتانا، اور نصاب سے زیادہ بچت کی مثال پر ڈھائی فیصد نکالنا۔
+materials:
+- Notebook and pen | paper
+- A calculator | work it out on paper
+- A made-up example of savings | numbers written by the parent
+prepare:
+- Read the basics of zakat from a trusted source or ask a teacher.
+- Prepare an example: savings of Rs 500,000 held for one lunar year, with a sample nisab value.
+- Note that the nisab value changes with gold and silver prices.
+steps:
+- Discuss what zakat is and how it purifies wealth and helps others.
+- Explain the idea of nisab: the minimum amount before zakat is due.
+- Explain that zakat is generally 2.5% (one fortieth) of qualifying savings held for a lunar year.
+- Your teen calculates 2.5% of the example by dividing by 40.
+- Try three different examples, including one below the nisab.
+- List the types of people who can receive zakat, as given by a trusted source.
+- Discuss how families can give in ways that respect people's dignity.
+- Your teen writes a short summary and checks it with a teacher or imam.
+script:
+- "Why do you think zakat is only 2.5%?"
+- "What happens if savings are below nisab?"
+- "How does zakat help a community?"
+- "Who should we ask to check our understanding?"
+easier: Focus on calculating 2.5% of simple amounts like Rs 1,000 and Rs 10,000.
+harder: Create a simple spreadsheet or table that calculates zakat for any amount.
+safety: Zakat rules have important details. This is an introduction only: always verify with a qualified scholar before real calculations.
+success: Your teen explains zakat and nisab correctly and calculates 2.5% accurately.
+talk:
+- How is zakat different from sadaqah?
+- How might zakat reduce poverty?
+- How would you like to help others with your own money one day?
+
+## DEE-10
+title: Surah Al-Asr and My Time Diary | سورۃ العصر اور میرے وقت کی ڈائری
+subject: deen
+band: 13-15
+minutes: 40
+screen: no
+why: Surah Al-Asr is short but deep. It reminds us that time is precious and success comes through faith, good deeds, truth and patience. A time diary turns the lesson into action.
+goal: Explain the main message of Surah Al-Asr in simple words and track how one day's time is used. | سورۃ العصر کا بنیادی پیغام آسان الفاظ میں بیان کرنا اور ایک دن کا وقت کیسے گزرا اس کا ریکارڈ رکھنا۔
+materials:
+- A copy of the Quran with translation | a trusted translation book or a teacher's explanation
+- Notebook and pen | paper
+prepare:
+- Read Surah Al-Asr with a trusted translation and short explanation.
+- Draw a time diary table with hourly rows from waking up to bedtime.
+steps:
+- Recite or listen to Surah Al-Asr together.
+- Read the translation slowly and find the four qualities mentioned: faith, good deeds, encouraging truth and encouraging patience.
+- Discuss why Allah swears by time.
+- Your teen fills the time diary for one full day, honestly.
+- Colour-code activities: worship, study, helping, rest, screens.
+- Review the diary together without judging.
+- Your teen picks one change to use time better and writes it down.
+- Check in after a week to see how it went.
+script:
+- "What does this surah say about time?"
+- "What are the four qualities that save us from loss?"
+- "Where did most of your time go yesterday?"
+- "What small change would make a big difference?"
+easier: Focus on the meaning and track only the afternoon hours.
+harder: Track a whole week and make a pie chart of time use.
+safety: Please verify the translation and explanation with a trusted teacher. Keep the diary private if your teen prefers.
+success: Your teen explains the message of the surah and chooses a realistic change in daily habits.
+talk:
+- Why is time called precious?
+- How can good friends help us with truth and patience?
+- What will you do differently this week?
+
+## DEE-11
+title: Honesty in Daily Life: Case Discussions | روزمرہ زندگی میں ایمانداری
+subject: deen
+band: 13-15
+minutes: 30
+screen: no
+why: Honesty is a core Islamic value in trade, school and family life. Discussing real situations helps teens make good choices when it is hard.
+goal: Discuss everyday honesty situations, explain the right choice using Islamic values, and plan how to act honestly under pressure. | روزمرہ ایمانداری کی صورتحال پر بات کرنا، اسلامی اقدار کی روشنی میں صحیح فیصلہ بیان کرنا اور دباؤ میں بھی ایماندار رہنے کا منصوبہ بنانا۔
+materials:
+- 4-5 situation cards written by the parent | read them aloud from a notebook
+- Paper and pen | notebook
+prepare:
+- Write short situations, such as: a shopkeeper gives too much change; a friend asks to copy homework; you find a wallet; a seller hides a fault in a product.
+- Read about honesty in trade and speech from a trusted source.
+steps:
+- Explain that honesty in words and trade is very important in Islam.
+- Read the first situation card aloud.
+- Your teen explains what the honest choice is and why.
+- Ask, "What makes this choice hard?"
+- Discuss the result of the honest choice and the dishonest choice.
+- Repeat with the other cards.
+- Your teen writes a short personal rule, such as "I will return extra change."
+- Look for a real-life chance during the week to practise.
+script:
+- "What would you do if no one was watching?"
+- "Why is it tempting to be dishonest here?"
+- "How does honesty build trust in a family or a business?"
+- "How can you say no to a friend without being rude?"
+easier: Use only two simple situations with clear answers.
+harder: Your teen writes their own situations from real life and leads the discussion with siblings.
+safety: Keep the discussion respectful. Please verify religious references with a trusted teacher.
+success: Your teen explains honest choices clearly and connects them to faith and real life.
+talk:
+- When have you been tempted to be dishonest?
+- How do you feel after telling the truth?
+- How can we help each other be honest at home?

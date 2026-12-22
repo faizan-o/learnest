@@ -1,0 +1,420 @@
+# LearnNest activity source file: Life Skills (11 activities)
+
+## LIF-01
+title: Sock Matching and Folding | جرابوں کے جوڑے بنانا اور تہہ کرنا
+subject: life
+band: 3-5
+minutes: 15
+screen: no
+why: Helping with laundry builds responsibility, matching skills and a sense of being useful in the family.
+goal: Find matching pairs of socks, fold them, and put them away in the right place. | جرابوں کے ملتے جلتے جوڑے ڈھونڈنا، انہیں تہہ کرنا اور صحیح جگہ رکھنا۔
+materials:
+- A basket of clean socks | small towels or handkerchiefs
+- A drawer or box for each person | separate piles on a bed
+prepare:
+- Take clean socks out of the laundry and put them in a basket.
+- Show where each person's socks go.
+steps:
+- Tip the socks onto a clean floor or bed.
+- Pick one sock and ask, "Can you find its partner?"
+- Your child looks at colour, size and pattern to find the match.
+- Show how to fold or roll the pair together.
+- Your child matches and folds the rest.
+- Sort pairs by owner: Abbu's, Ammi's, mine.
+- Your child puts the pairs away in each drawer.
+- Thank your child for being a helper.
+script:
+- "How do you know these two match?"
+- "Whose socks are these? They're so big!"
+- "Can you roll them like a little ball?"
+- "Thank you for helping our family!"
+easier: Use only 4 pairs with very different colours.
+harder: Fold small towels and shirts too, or count the pairs in twos.
+safety: No special risks. Keep the laundry area clear of cleaning products.
+success: Your child matches most pairs correctly and puts them away.
+talk:
+- What other jobs can you help with at home?
+- How did it feel to help?
+- Why is it good to keep things in their place?
+
+## LIF-02
+title: Handwashing Song | ہاتھ دھونے کا گانا
+subject: life
+band: 3-5
+minutes: 10
+screen: no
+why: Washing hands properly is one of the best ways to stop germs and illness. A song helps children wash for long enough.
+goal: Wash hands with soap for 20 seconds, cleaning palms, backs, fingers and nails, and dry them properly. | صابن سے بیس سیکنڈ تک ہاتھ دھونا، ہتھیلیاں، ہاتھوں کی پشت، انگلیاں اور ناخن صاف کرنا اور اچھی طرح خشک کرنا۔
+materials:
+- Soap and water | a jug of water and a bowl
+- A towel | a clean cloth
+- A short song or counting rhyme | count slowly to 20
+prepare:
+- Make a short handwashing song, for example to a tune your child knows: "Wash the front and wash the back, in between and nails, don't forget the thumbs!"
+- Put a step stool by the sink if needed.
+steps:
+- Talk about germs: tiny things we can't see that can make us ill.
+- Wet hands with water.
+- Rub soap to make bubbles.
+- Sing the song while rubbing palms, backs and between fingers.
+- Rub thumbs and fingertips in the palm for nails.
+- Rinse all the bubbles away.
+- Dry hands with a clean towel.
+- Practise at key times: before eating, after the toilet and after playing outside.
+script:
+- "Where do germs hide on our hands?"
+- "Let's sing until the song finishes!"
+- "Did you remember your thumbs?"
+- "When should we wash our hands?"
+easier: Do the steps together with the parent's hands over the child's.
+harder: Your child makes a picture chart of the steps for the bathroom.
+safety: Check water is not too hot. Use a stable step stool and wipe up wet floors.
+success: Your child washes for about 20 seconds and remembers the key times without reminders.
+talk:
+- Why do we wash hands before eating?
+- How do bubbles help?
+- Can you teach your little cousin the song?
+
+## LIF-03
+title: Set the Dastarkhwan | دسترخوان لگانا
+subject: life
+band: 3-5
+minutes: 15
+screen: no
+why: Setting the table or dastarkhwan builds counting, responsibility and family togetherness. Children feel proud to help prepare meals.
+goal: Count family members and put out the right number of plates, glasses and spoons neatly. | گھر کے افراد گن کر صحیح تعداد میں پلیٹیں، گلاس اور چمچ ترتیب سے رکھنا۔
+materials:
+- Plastic or steel plates, cups and spoons | any unbreakable dishes
+- A dastarkhwan or tablecloth | a clean sheet
+prepare:
+- Choose unbreakable dishes for your child to carry.
+- Place the dishes at a height your child can reach.
+steps:
+- Ask, "How many people are eating today?"
+- Count the family members together on fingers.
+- Your child spreads the dastarkhwan or cloth with help.
+- Your child brings one plate for each person, counting aloud.
+- Add one glass and one spoon next to each plate.
+- Check: does everyone have a plate, glass and spoon?
+- Your child puts the water jug in the middle with help.
+- Invite everyone to eat by saying, "Khana tayyar hai!"
+script:
+- "How many plates do we need?"
+- "Does everyone have a spoon?"
+- "Where does the glass go?"
+- "Thank you for setting the dastarkhwan!"
+easier: Carry only spoons and count them.
+harder: Set the table for guests and add napkins and serving spoons.
+safety: Use unbreakable dishes. Adults carry hot food and heavy dishes.
+success: Your child counts correctly and sets a full place for each person.
+talk:
+- How many people did we count today?
+- What else can you help with at meal time?
+- How does it feel to eat together as a family?
+
+## LIF-04
+title: Make a Fruit Chaat | فروٹ چاٹ بنانا
+subject: life
+band: 6-8
+minutes: 30
+screen: no
+why: Preparing food teaches independence, safe knife skills and healthy eating. Children love eating what they make.
+goal: Wash, peel and cut soft fruit safely with a butter knife and mix a simple fruit chaat. | پھل دھونا، چھیلنا، بٹر نائف سے محفوظ طریقے سے کاٹنا اور سادہ فروٹ چاٹ بنانا۔
+materials:
+- Soft fruits: banana, apple, guava, orange | any seasonal fruit
+- A butter knife and a chopping board | a plastic knife and a plate
+- A bowl and spoon | a clean pot
+- Chaat masala or a squeeze of lemon (optional) | a pinch of salt
+prepare:
+- Wash hands and the work surface.
+- An adult cuts hard fruits like apple into thick slices first.
+steps:
+- Your child washes the fruit under running water.
+- Peel the banana and orange by hand.
+- Show the "claw grip": fingers curled away from the knife.
+- Your child cuts banana and soft slices into small pieces with the butter knife.
+- Put all the fruit pieces in the bowl.
+- Add a little chaat masala or lemon and mix gently.
+- Your child serves small bowls to the family.
+- Clean up: wash the board, knife and bowl together.
+script:
+- "Which fruits should we choose?"
+- "Show me your claw hand."
+- "How many pieces can you cut from the banana?"
+- "Who will you serve first?"
+easier: Use only bananas and let your child mash or tear them.
+harder: Make a fruit chaat for guests and work out how much fruit is needed per person.
+safety: Use a butter knife only and supervise all cutting. Adults cut hard fruits. Check for food allergies.
+success: Your child cuts soft fruit safely using the claw grip and prepares the chaat.
+talk:
+- Which fruit was easiest to cut?
+- Why is fruit good for our bodies?
+- What would you like to cook next?
+
+## LIF-05
+title: My Morning Routine Chart | میری صبح کے کاموں کا چارٹ
+subject: life
+band: 6-8
+minutes: 25
+screen: no
+why: A routine chart helps children get ready on their own. Independence in the morning means a calmer start for the whole family.
+goal: Make a picture chart of morning tasks and follow it independently for a week. | صبح کے کاموں کا تصویری چارٹ بنانا اور ایک ہفتے تک خود اس پر عمل کرنا۔
+materials:
+- A sheet of paper or card | the back of a calendar
+- Colours and a marker | pencil
+- A clothes peg or paper clip to mark progress | stickers or ticks
+prepare:
+- List morning tasks: wake up, wudu or wash face, brush teeth, dress, make bed, breakfast, pack bag.
+- Leave space for small pictures.
+steps:
+- Talk about what your child does every morning.
+- Your child chooses the order of tasks with your help.
+- Your child draws a small picture for each task.
+- Write the task name under each picture.
+- Hang the chart at child height in the bedroom.
+- Each morning, your child moves a peg down the chart as they finish tasks.
+- Praise effort at the end of each morning.
+- At the end of the week, talk about how the routine is going.
+script:
+- "What do you do first when you wake up?"
+- "What comes after brushing teeth?"
+- "Can you check your chart?"
+- "You got ready all by yourself!"
+easier: Use only four tasks with large pictures.
+harder: Add an evening routine chart and a time for each task.
+safety: No special risks. Keep the chart realistic so your child can succeed.
+success: Your child follows the chart with few reminders on most days.
+talk:
+- Which task is hardest in the morning?
+- How does the chart help you?
+- What would you add to an evening chart?
+
+## LIF-06
+title: Address and Emergency Numbers | گھر کا پتہ اور ہنگامی نمبر
+subject: life
+band: 6-8
+minutes: 20
+screen: no
+why: Knowing their address, a parent's phone number and the emergency number can keep children safe if they are lost or need help.
+goal: Say their full name, home address and a parent's phone number, and know when and how to call the emergency number. | اپنا پورا نام، گھر کا پتہ اور والدین کا فون نمبر بتانا اور جاننا کہ ہنگامی نمبر کب اور کیسے ملانا ہے۔
+materials:
+- A card with the address and phone number | paper in a pocket
+- A toy phone for practice | a calculator keypad
+prepare:
+- Write your child's full name, address and your phone number on a card.
+- Find your local emergency numbers. In Pakistan, Rescue 1122 and Police 15 are widely used. In other countries, check your local number.
+steps:
+- Explain why it is important to know this information.
+- Say your child's full name together.
+- Practise the address in a sing-song rhythm, one part at a time.
+- Practise the phone number in small groups of digits.
+- Explain what an emergency is: fire, someone badly hurt, or danger.
+- Role-play calling the emergency number on a toy phone. Say name, address and what happened.
+- Talk about who is safe to ask for help if lost: police, shopkeeper at a counter, or a mother with children.
+- Practise every day for a week until it is easy.
+script:
+- "What is your full name?"
+- "Can you sing our address?"
+- "What number would you call if there is a fire?"
+- "Who could you ask for help if you got lost at the bazaar?"
+easier: Learn name and one phone number first.
+harder: Your child writes the address and number from memory and explains three emergency situations.
+safety: Teach that emergency numbers are only for real emergencies. Never practise on a real phone line. Do not share the address with strangers online.
+success: Your child says their name, address and a parent's number correctly and knows when to call for emergency help.
+talk:
+- What is an emergency and what is not?
+- Who are safe people to ask for help?
+- Where should you wait if you get lost?
+
+## LIF-07
+title: Make a Simple Omelette | آملیٹ بنانا
+subject: life
+band: 9-12
+minutes: 30
+screen: no
+why: Cooking a simple meal builds independence and confidence. Learning stove safety early helps children become responsible in the kitchen.
+goal: Make an omelette with adult supervision, using the stove safely and cleaning up afterwards. | بڑوں کی نگرانی میں آملیٹ بنانا، چولہے کا محفوظ استعمال کرنا اور بعد میں صفائی کرنا۔
+materials:
+- 2 eggs | 1 egg and a little milk
+- Chopped onion, tomato and green chilli (optional) | just salt and pepper
+- A frying pan, spatula, bowl and fork | a tawa and a spoon
+- A little oil or ghee | butter
+prepare:
+- Explain stove rules: handles turned in, sleeves rolled up, an adult always present.
+- An adult chops the onion and chilli if needed.
+steps:
+- Wash hands and gather all ingredients first.
+- Your child cracks eggs into a bowl, checking for shells.
+- Add salt, pepper and vegetables, then beat with a fork.
+- An adult lights the stove on low to medium heat.
+- Your child adds a little oil and swirls it in the pan.
+- Pour in the egg mixture and wait until the edges set.
+- Flip or fold the omelette with the spatula, with an adult guiding.
+- Turn off the stove, serve, and clean up together.
+script:
+- "Why do we turn the handle inwards?"
+- "How do we know the omelette is ready to flip?"
+- "What can you add to make it tastier?"
+- "Let's switch off the stove first, then serve."
+easier: Your child beats the eggs and adds toppings, and an adult does the cooking.
+harder: Make omelettes for the whole family, timing them so all are hot.
+safety: An adult must be present at all times. Keep hair, dupattas and sleeves away from flames. Never leave the stove on. Teach what to do with a small pan fire: turn off the gas and cover with a lid, never use water.
+success: Your child cooks the omelette safely, follows all stove rules and cleans up.
+talk:
+- What was the most important safety rule today?
+- What would you cook next?
+- How is cooking like a science experiment?
+
+## LIF-08
+title: Sew On a Button | بٹن ٹانکنا
+subject: life
+band: 9-12
+minutes: 30
+screen: no
+why: Sewing a button is a basic repair skill that saves money and builds patience and fine finger control.
+goal: Thread a needle, tie a knot and sew a button securely onto fabric. | سوئی میں دھاگہ ڈالنا، گرہ لگانا اور کپڑے پر مضبوطی سے بٹن ٹانکنا۔
+materials:
+- A needle with a large eye | a plastic darning needle for practice
+- Thread | embroidery thread or wool for practice
+- A button with 2 or 4 holes | a large button from an old shirt
+- A piece of fabric | an old shirt or cloth scrap
+prepare:
+- Practise first on a scrap of fabric, not on real clothes.
+- Cut about 50 cm of thread.
+steps:
+- Thread the needle and pull the thread through until both ends meet.
+- Tie a knot at the ends.
+- Mark where the button should go.
+- Push the needle up from the back of the fabric through one button hole.
+- Push it down through the opposite hole and the fabric.
+- Repeat 5-6 times for each pair of holes.
+- Finish at the back with three small stitches and cut the thread.
+- Test the button by pulling it gently.
+script:
+- "Wet the end of the thread to make threading easier."
+- "Up through one hole, down through the other."
+- "Is the button tight?"
+- "Now you can fix your own clothes!"
+easier: Use a big plastic needle, thick wool and a large button on cardboard with holes.
+harder: Sew a button on a real shirt, or learn a running stitch to fix a small tear.
+safety: Needles are sharp. Keep them in a pin cushion, sew sitting down, and keep needles away from younger siblings. An adult uses sharp scissors.
+success: Your child sews a button that stays on firmly when gently pulled.
+talk:
+- What was the trickiest step?
+- What other clothes repairs could we learn?
+- Why is it good to repair things instead of throwing them away?
+
+## LIF-09
+title: Plan and Cook a Budget Family Meal | کم بجٹ میں خاندانی کھانا بنانا
+subject: life
+band: 13-15
+minutes: 120
+screen: no
+why: Planning and cooking a full meal teaches budgeting, time management, nutrition and teamwork. It is a big step towards independence.
+goal: Plan a balanced meal within a budget, write a shopping list, and cook it with supervision. | بجٹ کے اندر متوازن کھانے کی منصوبہ بندی کرنا، خریداری کی فہرست بنانا اور نگرانی میں پکانا۔
+materials:
+- Recipe book or a family recipe | a recipe told by an elder
+- Paper and pen for planning | notebook
+- Budget money for ingredients | a pretend budget if using pantry food
+- Kitchen tools and ingredients | what is already at home
+prepare:
+- Agree on a budget, for example Rs 1,500 for a family of five.
+- Choose a simple balanced meal, like daal, rice, salad and raita.
+- Plan a time when an adult can supervise in the kitchen.
+steps:
+- Your teen chooses dishes with protein, vegetables and carbohydrates.
+- Check what is already at home and write a shopping list with estimated prices.
+- Adjust the list to stay within budget.
+- Shop together and compare prices.
+- Write a cooking timeline: what to start first so everything is ready together.
+- Cook with supervision, following the recipe.
+- Serve the meal and ask the family for feedback.
+- Calculate the actual cost per person.
+script:
+- "Is your meal balanced?"
+- "What can you swap to save money?"
+- "Which dish takes the longest? Start that first."
+- "What would you change next time?"
+easier: Cook one dish (like daal) with the parent and plan only that.
+harder: Plan meals for a whole week on a budget.
+safety: Adults supervise stove, pressure cooker and knives. Keep the cooking area clear. Wash hands and handle raw meat safely if used.
+success: Your teen plans within budget, cooks the meal mostly independently and calculates the cost per person.
+talk:
+- What was hardest: planning, shopping or cooking?
+- How much did the meal cost per person?
+- What did you learn about running a home?
+
+## LIF-10
+title: Basic First Aid: Cuts, Burns and Nosebleeds | ابتدائی طبی امداد: کٹ، جلنا اور نکسیر
+subject: life
+band: 13-15
+minutes: 45
+screen: no
+why: Knowing basic first aid means teens can help family members calmly in small emergencies, and know when to get professional help.
+goal: Explain and practise basic first aid for small cuts, minor burns and nosebleeds, and know when to call for help. | چھوٹے زخم، معمولی جلنے اور نکسیر کی ابتدائی طبی امداد بیان کرنا اور مشق کرنا، اور جاننا کہ کب مدد بلانی ہے۔
+materials:
+- A first aid kit: plasters, clean gauze, gloves | a clean cloth and plasters from the pharmacy
+- Clean water | boiled and cooled water
+- A notebook | paper for a first aid card
+prepare:
+- Check the family first aid kit and replace old items.
+- Read basic guidance from a trusted health source, or ask a doctor, nurse or first aid trainer.
+steps:
+- Discuss when to call emergency services, such as Rescue 1122 in Pakistan.
+- Small cut: wash hands, press with clean cloth to stop bleeding, rinse with clean water, cover with a plaster.
+- Practise pressing and covering on a pretend cut.
+- Minor burn: cool under cool (not icy) running water for 20 minutes. Do not use toothpaste, ice or butter.
+- Discuss when burns need a doctor: large, deep, on face or hands, or on a child.
+- Nosebleed: sit up, lean forward, pinch the soft part of the nose for 10-15 minutes.
+- Role-play each situation with a family member.
+- Make a first aid card and keep it with the kit.
+script:
+- "What is the first thing you do before helping?"
+- "Why shouldn't we put toothpaste on a burn?"
+- "When should we call for help instead?"
+- "Stay calm. A calm helper is the best helper."
+easier: Learn about small cuts only and know where the first aid kit is.
+harder: Learn the recovery position and how to help someone who is choking, through a proper first aid course.
+safety: This is basic information only. Please check guidance with a qualified health professional. For serious injuries, always call emergency services.
+success: Your teen correctly explains and demonstrates first aid for all three situations and knows when to get help.
+talk:
+- Which situation do you feel most confident about?
+- Where is our first aid kit?
+- Why is staying calm important?
+
+## LIF-11
+title: Read the Electricity Bill and Budget | بجلی کا بل پڑھنا اور بجٹ بنانا
+subject: life
+band: 13-15
+minutes: 45
+screen: no
+why: Understanding bills and budgets helps teens see how a home is run and how to save. It is practical maths for adult life.
+goal: Read the main parts of an electricity bill, calculate usage, and make a simple monthly household budget. | بجلی کے بل کے اہم حصے پڑھنا، استعمال کا حساب لگانا اور گھر کا سادہ ماہانہ بجٹ بنانا۔
+materials:
+- A recent electricity bill | a sample bill made by the parent
+- Paper, pen and a calculator | a notebook and mental maths
+prepare:
+- Get a recent bill and cover any account numbers if you prefer.
+- Write a list of typical monthly costs: food, rent, transport, school supplies, bills, savings.
+steps:
+- Find the units used, the billing period and the total amount on the bill.
+- Calculate the average units used per day.
+- Discuss which appliances use the most electricity: AC, iron, heater, fridge.
+- Your teen suggests three ways to reduce usage.
+- Make a simple monthly budget table with income and expenses (use example numbers).
+- Add up expenses and compare with income.
+- Discuss needs vs wants and the importance of saving.
+- Track the next bill to see if the savings ideas worked.
+script:
+- "How many units did we use this month?"
+- "Which appliance uses the most power?"
+- "What happens if expenses are more than income?"
+- "Where could a family save money?"
+easier: Find just the total amount and due date, and list five monthly expenses.
+harder: Compare bills from summer and winter and explain the difference.
+safety: Keep bills and account numbers private. Do not share family financial details outside the home.
+success: Your teen reads the bill correctly, calculates daily usage, and makes a balanced sample budget.
+talk:
+- What surprised you about running a home?
+- How can our family save electricity?
+- Why is saving money important?

@@ -1,0 +1,42 @@
+# PLACEHOLDER SAMPLE DATA: made up by analyze_survey.py --make-sample. Not real responses.
+timestamp,parent_name,email,consent,child_age,biggest_challenge,social_worry,help_subjects,planning_time
+2026-11-11,Sample Parent 1,sample1@example.invalid,yes,5,Finding age-right activities,Yes,Maths;Science;Urdu,Under 30 min
+2026-11-17,Sample Parent 2,sample2@example.invalid,yes,6,Planning a balanced week,Yes,English,Under 30 min
+2026-11-14,Sample Parent 3,sample3@example.invalid,yes,3,Social skills and friends,Yes,Social,1-2 hours
+2026-11-13,Sample Parent 4,sample4@example.invalid,yes,3,Too much screen time,Yes,Science,30-60 min
+2026-11-18,Sample Parent 5,sample5@example.invalid,yes,4,Finding age-right activities,Sometimes,Science;Social;Urdu,1-2 hours
+2026-11-07,Sample Parent 6,sample6@example.invalid,yes,8,Planning a balanced week,Sometimes,Maths;Science;Social,1-2 hours
+2026-11-18,Sample Parent 7,sample7@example.invalid,yes,9,Keeping my child motivated,Sometimes,Deen;Urdu,30-60 min
+2026-11-06,Sample Parent 8,sample8@example.invalid,yes,14,Keeping my child motivated,Yes,Motor;Urdu,1-2 hours
+2026-11-10,Sample Parent 9,sample9@example.invalid,yes,12,Too much screen time,Yes,Life skills;Urdu,30-60 min
+2026-11-16,Sample Parent 10,sample10@example.invalid,yes,9,Planning a balanced week,Sometimes,Deen;Motor;Urdu,30-60 min
+2026-11-16,Sample Parent 11,sample11@example.invalid,yes,12,Keeping my child motivated,Yes,Science,30-60 min
+2026-11-22,Sample Parent 12,sample12@example.invalid,yes,4,Planning a balanced week,Sometimes,Deen;Motor;Urdu,30-60 min
+2026-11-22,Sample Parent 13,sample13@example.invalid,yes,8,Planning a balanced week,Sometimes,Maths,1-2 hours
+2026-11-07,Sample Parent 14,sample14@example.invalid,yes,15,Planning a balanced week,Sometimes,Life skills;Motor,1-2 hours
+2026-11-06,Sample Parent 15,sample15@example.invalid,yes,10,Finding age-right activities,Yes,Life skills,Over 2 hours
+2026-11-09,Sample Parent 16,sample16@example.invalid,yes,14,Finding age-right activities,Yes,English;Maths,Under 30 min
+2026-11-05,Sample Parent 17,sample17@example.invalid,yes,6,Keeping my child motivated,Yes,Life skills;Motor;Urdu,Under 30 min
+2026-11-14,Sample Parent 18,sample18@example.invalid,yes,11,Finding age-right activities,Sometimes,Social,30-60 min
+2026-11-28,Sample Parent 19,sample19@example.invalid,yes,15,Too much screen time,Sometimes,English;Life skills;Motor,30-60 min
+2026-11-16,Sample Parent 20,sample20@example.invalid,yes,13,Finding age-right activities,Yes,Motor,30-60 min
+2026-11-11,Sample Parent 21,sample21@example.invalid,yes,12,Planning a balanced week,Yes,Maths,Over 2 hours
+2026-11-20,Sample Parent 22,sample22@example.invalid,yes,3,Planning a balanced week,Yes,Deen;Urdu,30-60 min
+2026-11-12,Sample Parent 23,sample23@example.invalid,yes,12,Finding age-right activities,Yes,English;Motor,1-2 hours
+2026-11-03,Sample Parent 24,sample24@example.invalid,yes,5,Planning a balanced week,Yes,Life skills;Motor,1-2 hours
+2026-11-17,Sample Parent 25,sample25@example.invalid,yes,3,Planning a balanced week,No,Deen;Urdu,1-2 hours
+2026-11-01,Sample Parent 26,sample26@example.invalid,yes,15,Finding age-right activities,No,Science,1-2 hours
+2026-11-06,Sample Parent 27,sample27@example.invalid,yes,8,Keeping my child motivated,Sometimes,Deen;Maths;Motor,1-2 hours
+2026-11-26,Sample Parent 28,sample28@example.invalid,yes,15,Social skills and friends,Sometimes,English;Maths,1-2 hours
+2026-11-12,Sample Parent 29,sample29@example.invalid,yes,14,Planning a balanced week,Yes,Motor;Urdu,30-60 min
+2026-11-20,Sample Parent 30,sample30@example.invalid,yes,8,Finding age-right activities,No,Deen;Social,30-60 min
+2026-11-08,Sample Parent 31,sample31@example.invalid,yes,10,Planning a balanced week,Yes,Deen;English;Social,30-60 min
+2026-11-21,Sample Parent 32,sample32@example.invalid,yes,4,Social skills and friends,Yes,English;Motor,Over 2 hours
+2026-11-14,Sample Parent 33,sample33@example.invalid,yes,15,Keeping my child motivated,Yes,English;Life skills;Motor,1-2 hours
+2026-11-03,Sample Parent 34,sample34@example.invalid,yes,14,Planning a balanced week,No,Urdu,1-2 hours
+2026-11-15,Sample Parent 35,sample35@example.invalid,yes,15,Keeping my child motivated,Sometimes,Deen;Motor;Urdu,30-60 min
+2026-11-18,Sample Parent 36,sample36@example.invalid,yes,5,Planning a balanced week,Sometimes,Deen;Maths;Science,Over 2 hours
+2026-11-14,Sample Parent 37,sample37@example.invalid,yes,6,Social skills and friends,Yes,English;Urdu,1-2 hours
+2026-11-25,Sample Parent 38,sample38@example.invalid,yes,12,Planning a balanced week,Sometimes,Social,Over 2 hours
+2026-11-12,Sample Parent 39,sample39@example.invalid,no,10,Keeping my child motivated,Sometimes,Life skills;Motor;Science,Under 30 min
+2026-11-05,Sample Parent 40,sample40@example.invalid,no,11,Finding age-right activities,No,Social,1-2 hours
