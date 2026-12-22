@@ -229,6 +229,12 @@ def build_html(acts: list[dict]) -> str:
     parts = sorted((SRC / "js").glob("*.js"))
     if not parts:
         raise SystemExit("no JavaScript files found in src/js/")
+    # Two files with the same number (e.g. an old 07-ui.js next to 07-events.js) would put
+    # the same code in twice, and the browser would then refuse to run any of it.
+    numbers = Counter(f.name.split("-")[0] for f in parts)
+    clashes = [f.name for f in parts if numbers[f.name.split("-")[0]] > 1]
+    if clashes:
+        raise SystemExit("two files share a section number in src/js/, delete the old one: " + ", ".join(clashes))
     js = "\n\n".join(f.read_text(encoding="utf-8").strip() for f in parts)
     # The inline <style> and <script> text must match byte-for-byte what we hash.
     css_block = "\n" + css.strip() + "\n"
