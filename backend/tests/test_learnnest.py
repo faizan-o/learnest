@@ -15,8 +15,8 @@ import sys
 
 import pytest
 
-from conftest import (ACTIVITIES, BY_ID, CHART_URL, CHILD_ID, LAST_WEEK, NEXT_WEEK, ROOT, STORAGE_KEY, THIS_WEEK,
-                      URL, VENDOR_CHART, child, item, make_state, read_block, week)
+from conftest import (ACTIVITIES, BY_ID, CHILD_ID, LAST_WEEK, NEXT_WEEK, ROOT, STORAGE_KEY, THIS_WEEK,
+                      URL, child, item, make_state, read_block, week)
 
 ROUTES = ["home", "week", "activities", "activity/SOC-01", "progress", "settings", "help", "about", "how", "report"]
 SUBJECTS = ["social", "math", "science", "deen", "urdu", "english", "motor", "cognitive", "creativity", "life", "digital"]
@@ -77,19 +77,6 @@ def test_build_check_passes():
     assert "All activity checks passed" in r.stdout
 
 
-def test_analyze_survey_removes_identities(tmp_path):
-    r = subprocess.run([sys.executable, str(ROOT / "analyze_survey.py"), str(ROOT / "data" / "sample_survey_responses.csv"),
-                        "--feedback", str(ROOT / "data" / "sample_feedback.csv"), "--out", str(tmp_path)],
-                       capture_output=True, text=True)
-    assert r.returncode == 0, r.stderr
-    data = json.loads((tmp_path / "survey_for_app.json").read_text(encoding="utf-8"))
-    assert data["placeholder"] is True and data["respondents"] == 38
-    assert {c["id"] for c in data["charts"]} >= {"challenge", "social", "subjects", "planning_time", "fb_rating"}
-    for f in ("survey_for_app.json", "survey_summary.md"):
-        text = (tmp_path / f).read_text(encoding="utf-8")
-        assert "Sample Parent" not in text and "example.invalid" not in text and "sample comment" not in text
-
-
 # ---------------------------------------------------------------- 2. security basics
 def test_csp_blocks_outgoing_data(app):
     app.open()
@@ -97,6 +84,7 @@ def test_csp_blocks_outgoing_data(app):
     for part in ("default-src 'none'", "connect-src 'none'", "form-action 'none'", "base-uri 'none'", "img-src data:", "object-src 'none'"):
         assert part in csp
     assert "unsafe-inline" not in csp and "unsafe-eval" not in csp
+    assert "http" not in csp                      # no outside host is allowed, not even for scripts
     app.allowed_errors.append("Content Security Policy")
     blocked = app.page.evaluate("""async () => {
         const v = [];
@@ -120,9 +108,9 @@ def test_sha256_matches_python(app):
     assert app.page.evaluate("sha256Hex('abc')") == "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
 
 
-def test_no_external_requests_on_main_screens(app):
+def test_no_external_requests_on_any_screen(app):
     app.onboard()
-    for r in ROUTES[:-1]:                # everything except the Project Report
+    for r in ROUTES:
         app.go(r)
     app.page.wait_for_timeout(200)
     assert app.external == []
@@ -510,8 +498,7 @@ def test_no_statistics_in_main_tabs(app):
     for r in ["home", "week", "activities", "progress"]:
         app.go(r)
         text = p.text_content("main").lower()
-        assert "survey" not in text and "feedback" not in text and "respondent" not in text and "rating" not in text, r
-        assert p.locator("main .chart-card").count() == 0
+        assert "feedback" not in text and "rating" not in text, r
 
 
 # ---------------------------------------------------------------- 8. progress and suggestions
@@ -574,7 +561,7 @@ def test_urdu_and_rtl_on_every_page(make_app):
         assert URDU.search(app.h1()), (r, app.h1())
         assert p.evaluate("document.documentElement.scrollWidth") <= 375, r
         english = p.evaluate("""() => [...document.querySelectorAll('main button, main a, main h1, main h2, main label, main summary, .tabs a, header button')]
-            .filter(e => e.offsetParent && !e.closest('[lang=en], #chartGrid, .code, table, [dir=ltr]'))
+            .filter(e => e.offsetParent && !e.closest('[lang=en], .code, table, [dir=ltr]'))
             .map(e => e.textContent.trim()).filter(t => /[A-Za-z]{3,}/.test(t) && !/[\\u0600-\\u06FF]/.test(t))""")
         english = [e for e in english if e not in ("English",) and "Ali" not in e]   # the nickname is data, not a label
         assert english == [], (r, english)
@@ -670,7 +657,7 @@ def test_tampered_storage_is_repaired(app):
         "hidden": ["SOC-01", "<x>", 5],
         "feedback": [{"rating": 9}, {"rating": 3, "ease": "meh", "comment": "<b>hi</b>"}],
         "pin": {"salt": "zz", "hash": "yy"},
-        "report": {"placeholder": False, "charts": [{"type": "evil", "title": INJECTIONS[1], "labels": ["<i>a</i>"], "values": [-3]}]},
+        "unknownField": {"title": INJECTIONS[1], "values": [-3]},
         "custom": [{"title": "<b>My</b>", "steps": ["one", "<two>"], "duration": 1e9}, {"title": ""}, "x"],
         "__proto__": {"polluted": True},
     }
@@ -686,7 +673,7 @@ def test_tampered_storage_is_repaired(app):
     plan = s["plans"][c["id"]]
     assert list(plan) == [THIS_WEEK] and plan[THIS_WEEK]["mon"][0]["a"] == "MAT-04" and plan[THIS_WEEK]["mon"][0]["d"] is False
     assert len(plan[THIS_WEEK]["mon"]) == 1 and plan[THIS_WEEK]["tue"] == []
-    assert s["report"]["charts"][0]["type"] == "bar" and s["report"]["charts"][0]["values"] == [0]
+    assert "unknownField" not in s                # fields the app does not know are dropped
     assert len(s["custom"]) == 1 and s["custom"][0]["title"] == "bMy/b" and s["custom"][0]["duration"] == 240
     assert p.evaluate("({}).polluted") is None
     for r in ROUTES:
@@ -881,74 +868,20 @@ def test_print_weekly_plan_landscape_one_page(app):
     assert p.evaluate("window.__printed") == 2
 
 
-# ---------------------------------------------------------------- 15. project report and charts
-def test_report_offline_fallback_charts_and_import(app, tmp_path):
+# ---------------------------------------------------------------- 15. project report
+def test_report_page(app):
     p = app.seed(make_state(), "report").page
-    survey = read_block("survey-data")
-    assert p.is_visible("#placeholderBanner")
-    assert p.locator("#chartGrid .chart-card").count() == len(survey["charts"])
-    assert p.locator("#chartGrid svg.chart-svg").count() == len(survey["charts"])
-    p.wait_for_timeout(300)
-    assert "built-in" in p.text_content("#chartEngine").lower()
+    text = p.text_content("main").lower()
     for t in ["Course concepts", "flowchart", "JSON", "Binary"]:
-        assert t.lower() in p.text_content("main").lower(), t
+        assert t.lower() in text, t
+    assert p.locator("main h2").all_text_contents()[:2] == ["Course concepts used", "How it works (technical)"]
     # binary / logic demo
     p.click('[data-action="bit"][data-bit="1"]')
     assert p.text_content("#binNum") == "64"
     p.click('[data-action="gate"][data-gate="B"]')
     assert "A AND B = 1" in p.text_content("#binaryDemo")
-    # import survey_for_app.json made by analyze_survey.py
-    with p.expect_file_chooser() as fc:
-        p.click('[data-action="import-survey"]')
-    fc.value.set_files(str(ROOT / "survey_for_app.json"))
-    app.wait_until("() => !!state.report")
-    data = json.loads((ROOT / "survey_for_app.json").read_text(encoding="utf-8"))
-    assert p.locator("#chartGrid .chart-card").count() == len(data["charts"])
-    assert p.is_visible("#placeholderBanner")                     # still placeholder data
-    real = dict(data, placeholder=False, title="Real results " + INJECTIONS[0])
-    f = tmp_path / "real.json"
-    f.write_text(json.dumps(real), encoding="utf-8")
-    with p.expect_file_chooser() as fc:
-        p.click('[data-action="import-survey"]')
-    fc.value.set_files(str(f))
-    app.wait_until("() => !!state.report && state.report.placeholder === false")
-    assert p.locator("#placeholderBanner").count() == 0
-    no_injection(p)
-    bad = tmp_path / "bad.json"
-    bad.write_text("{nope", encoding="utf-8")
-    with p.expect_file_chooser() as fc:
-        p.click('[data-action="import-survey"]')
-    p.evaluate("document.querySelector('#toast-root').innerHTML = ''")
-    fc.value.set_files(str(bad))
-    app.wait_until("() => !!document.querySelector('#toast-root .toast')")
-    assert "not a valid" in app.toast_text().lower()
-    p.click('[data-action="reset-survey"]')
-    assert p.locator("#chartGrid .chart-card").count() == len(survey["charts"]) and p.is_visible("#placeholderBanner")
-
-
-def test_report_uses_chartjs_when_available(make_app):
-    app = make_app(block_cdn=False)
-    app.context.route(CHART_URL, lambda r: r.fulfill(path=str(VENDOR_CHART), status=200,
-                      headers={"access-control-allow-origin": "*", "content-type": "application/javascript"}))
-    p = app.seed(make_state()).page
-    app.go("activities")
-    assert app.external == []                                     # Chart.js is never loaded outside the report
-    app.go("report")
-    app.wait_until("() => document.querySelectorAll('#chartGrid canvas').length === 4")
-    assert "Chart.js" in p.text_content("#chartEngine")
-    assert app.external == [CHART_URL]
-
-
-def test_report_rejects_a_changed_chartjs_file(make_app):
-    app = make_app(block_cdn=False)
-    app.allowed_errors.append("integrity")
-    app.context.route(CHART_URL, lambda r: r.fulfill(body="window.Chart = function () { window.__pwned = 1; };", status=200,
-                      headers={"access-control-allow-origin": "*", "content-type": "application/javascript"}))
-    p = app.seed(make_state(), "report").page
-    p.wait_for_timeout(800)
-    assert p.locator("#chartGrid canvas").count() == 0 and p.locator("#chartGrid svg").count() == 4
-    assert p.evaluate("window.Chart") is None
-    no_injection(p)
+    p.wait_for_timeout(300)
+    assert app.external == []                                     # nothing is loaded from the internet
 
 
 def test_more_menu_pages(app):

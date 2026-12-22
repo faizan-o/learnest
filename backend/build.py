@@ -12,12 +12,12 @@ What it does (in order):
      even spread across the four age bands).
   3. Writes activities.csv (UTF-8 with BOM so Excel shows Urdu correctly).
   4. Assembles ONE self-contained index.html from src/template.html, src/styles.css,
-     src/js/*.js (joined in order), the activity data and the survey data, and writes a strict
+     src/js/*.js (joined in order) and the activity data, and writes a strict
      Content-Security-Policy that uses SHA-256 hashes of the inline script and style.
+     The policy allows no outside hosts at all, so the app never loads or sends anything.
 
 Usage:
-  python build.py                      # build with data/survey_placeholder.json
-  python build.py --survey survey_for_app.json   # embed real survey results
+  python build.py                      # build index.html and activities.csv
   python build.py --check              # validate only, write nothing
 
 Only the Python standard library is used.
@@ -53,8 +53,6 @@ LIST_FIELDS = {"materials": (1, 8), "prepare": (2, 4), "steps": (6, 10),
                "script": (3, 5), "talk": (2, 3)}
 TEXT_FIELDS = ["title", "subject", "band", "minutes", "screen", "why", "goal",
                "easier", "harder", "safety", "success"]
-
-CHART_JS_HOST = "https://cdn.jsdelivr.net"
 
 
 # --------------------------------------------------------------------------- parsing
@@ -223,22 +221,10 @@ def sha256_b64(text: str) -> str:
     return base64.b64encode(hashlib.sha256(text.encode("utf-8")).digest()).decode()
 
 
-def validate_survey(data: dict) -> list[str]:
-    errs = []
-    if not isinstance(data, dict) or not isinstance(data.get("charts"), list):
-        return ["survey JSON must be an object with a 'charts' list"]
-    for i, ch in enumerate(data["charts"]):
-        if ch.get("type") not in ("bar", "hbar", "pie", "doughnut"):
-            errs.append(f"chart {i}: type must be bar, hbar, pie or doughnut")
-        if len(ch.get("labels", [])) != len(ch.get("values", [])):
-            errs.append(f"chart {i}: labels and values must have the same length")
-    return errs
-
-
-def build_html(acts: list[dict], survey: dict) -> str:
+def build_html(acts: list[dict]) -> str:
     template = (SRC / "template.html").read_text(encoding="utf-8")
     css = (SRC / "styles.css").read_text(encoding="utf-8")
-    # The app code lives in numbered section files (01-data.js ... 09-startup.js)
+    # The app code lives in numbered section files (01-data.js ... 08-startup.js)
     # and is joined in order, so the start-up code always runs last.
     parts = sorted((SRC / "js").glob("*.js"))
     if not parts:
@@ -249,7 +235,7 @@ def build_html(acts: list[dict], survey: dict) -> str:
     js_block = "\n" + js.strip() + "\n"
     csp = "; ".join([
         "default-src 'none'",
-        f"script-src 'sha256-{sha256_b64(js_block)}' {CHART_JS_HOST}",
+        f"script-src 'sha256-{sha256_b64(js_block)}'",
         f"style-src 'sha256-{sha256_b64(css_block)}'",
         "img-src data:",
         "font-src 'none'",
@@ -267,7 +253,6 @@ def build_html(acts: list[dict], survey: dict) -> str:
         "{{CSP}}": csp,
         "{{STYLE}}": css_block,
         "{{ACTIVITY_DATA}}": json_for_html(acts),
-        "{{SURVEY_DATA}}": json.dumps(survey, ensure_ascii=False, indent=1).replace("</", "<\\/"),
         "{{BUILD_INFO}}": f"{len(acts)} activities",
     }.items():
         if placeholder not in html:
@@ -282,8 +267,6 @@ def build_html(acts: list[dict], survey: dict) -> str:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--survey", type=Path, default=ROOT / "data" / "survey_placeholder.json",
-                    help="survey JSON to embed as SURVEY_DATA (default: placeholder data)")
     ap.add_argument("--check", action="store_true", help="validate only, do not write files")
     ap.add_argument("--out", type=Path, default=ROOT, help="output folder (default: project root)")
     args = ap.parse_args()
@@ -291,8 +274,6 @@ def main() -> int:
     files = sorted(ACTIVITY_DIR.glob("*.txt"))
     raw = [a for f in files for a in parse_file(f)]
     acts, errors = validate(raw)
-    survey = json.loads(args.survey.read_text(encoding="utf-8"))
-    errors += [f"survey: {e}" for e in validate_survey(survey)]
 
     print(f"Read {len(raw)} activities from {len(files)} files.\n")
     print(summary_table(acts))
@@ -307,7 +288,7 @@ def main() -> int:
 
     args.out.mkdir(parents=True, exist_ok=True)
     write_csv(acts, args.out / "activities.csv")
-    html = build_html(acts, survey)
+    html = build_html(acts)
     (args.out / "index.html").write_text(html, encoding="utf-8")
     print(f"Wrote {args.out / 'index.html'} ({len(html.encode()) // 1024} KB)")
     print(f"Wrote {args.out / 'activities.csv'}")

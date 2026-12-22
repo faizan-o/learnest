@@ -1,9 +1,9 @@
 /* =====================================================================
-   LearnNest app code. The build joins src/js/01..09 into one <script>.
+   LearnNest app code. The build joins src/js/01..08 into one <script>.
    Sections: 1 DATA · 2 TRANSLATIONS · 3 SECURITY · 4 STORAGE · 5 LOGIC
-             6 CHARTS · 7 UI · 8 EVENTS · 9 START-UP
+             6 UI · 7 EVENTS · 8 START-UP
    Rule: this file only DEFINES things. Nothing reads saved data until
-   section 9 (start-up) runs, after every helper function exists.
+   section 8 (start-up) runs, after every helper function exists.
    ===================================================================== */
 'use strict';
 
@@ -61,17 +61,10 @@ const MONTHS = {
   en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
   ur: ['جنوری', 'فروری', 'مارچ', 'اپریل', 'مئی', 'جون', 'جولائی', 'اگست', 'ستمبر', 'اکتوبر', 'نومبر', 'دسمبر'],
 };
-/* Optional chart library, loaded ONLY when the Project Report is opened.
-   Subresource Integrity (SRI) makes the browser refuse a changed file. */
-const CHART_URL = 'https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.js';
-const CHART_SRI = 'sha384-zYPBGXwO4633CABX/5Spf6emCKUJCfoOkhOMYyxMsatqQZPnDblmmOewfjsIVWCM';
-const CHART_TIMEOUT_MS = 4000;
-const PALETTE = ['#0F766E', '#E5484D', '#3B6FE0', '#D99A00', '#9B4DDB', '#2F9E44', '#D9408F', '#3F5872', '#B85C2E', '#0E9F8E'];
 
-/* Values filled in at start-up (section 9). Declared here so every function can see them. */
+/* Values filled in at start-up (section 8). Declared here so every function can see them. */
 let LIBRARY = [];              // built-in activities (from the activity-data JSON block)
 let LIB_BY_ID = new Map();
-let BUILTIN_SURVEY = null;     // SURVEY_DATA JSON block
 let state = null;              // saved data (see defaultState in section 4)
 let canStore = true;           // false if the browser blocks localStorage
 
@@ -83,5 +76,5 @@ const ui = {
   unlocked: false, pinFails: 0, pinLockUntil: 0,
   welcome: null, undo: null, toastTimer: null, lastFocus: null, lastRoute: '',
   modalOnClose: null, modalNoDismiss: false, confirmYes: null,
-  picker: null, fb: null, dataNotice: '', chartEngine: 'fallback', bitValue: 65, gateA: 1, gateB: 0,
+  picker: null, fb: null, dataNotice: '', bitValue: 65, gateA: 1, gateB: 0,
 };

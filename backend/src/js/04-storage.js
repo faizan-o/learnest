@@ -16,7 +16,6 @@ function defaultState() {
     feedback: [],     // anonymous feedback answers
     feedbackAsked: false,
     pin: null,        // { salt, hash }
-    report: null,     // imported survey data for the Project Report
   };
 }
 
@@ -79,27 +78,6 @@ function validateFeedback(f) {
     clarity: pick(f.clarity, ['yes', 'mostly', 'no']),
     again: pick(f.again, ['yes', 'maybe', 'no']),
     comment: cleanText(f.comment, 500),
-  };
-}
-
-/* Survey JSON (built-in SURVEY_DATA or imported survey_for_app.json) */
-function validateSurvey(raw) {
-  if (!isPlainObject(raw) || !Array.isArray(raw.charts)) return null;
-  const charts = [];
-  for (const ch of raw.charts.slice(0, 12)) {
-    if (!isPlainObject(ch) || !Array.isArray(ch.labels) || !Array.isArray(ch.values)) continue;
-    const type = ['bar', 'hbar', 'pie', 'doughnut'].includes(ch.type) ? ch.type : 'bar';
-    const n = Math.min(ch.labels.length, ch.values.length, 20);
-    if (!n) continue;
-    const labels = ch.labels.slice(0, n).map(l => cleanText(l, 60) || '?');
-    const values = ch.values.slice(0, n).map(v => (Number.isFinite(Number(v)) && Number(v) >= 0 ? Math.round(Number(v) * 100) / 100 : 0));
-    charts.push({ id: cleanText(ch.id, 30), type, title: cleanText(ch.title, 120) || 'Chart', unit: cleanText(ch.unit, 20), labels, values });
-  }
-  if (!charts.length) return null;
-  return {
-    placeholder: raw.placeholder !== false,
-    title: cleanText(raw.title, 120), source: cleanText(raw.source, 300), collected: cleanText(raw.collected, 40),
-    respondents: clampInt(raw.respondents, 0, 1000000, 0), notes: cleanText(raw.notes, 500), charts,
   };
 }
 
@@ -181,7 +159,6 @@ function validateState(raw) {
   s.pin = isPlainObject(raw.pin) && /^[0-9a-f]{32}$/.test(raw.pin.salt) && /^[0-9a-f]{64}$/.test(raw.pin.hash)
     ? { salt: raw.pin.salt, hash: raw.pin.hash } : null;
   if (raw.pin && !s.pin) repaired = true;
-  s.report = raw.report ? validateSurvey(raw.report) : null;
   s.activeChild = s.children.some(c => c.id === raw.activeChild) ? raw.activeChild : (s.children[0] ? s.children[0].id : null);
   return { state: s, repaired };
 }

@@ -2,7 +2,7 @@
 
 Every test gets a fresh browser context (empty localStorage) with:
   * a fixed clock: Monday 7 December 2026, 10:00 in Pakistan (Asia/Karachi),
-  * the Chart.js CDN blocked (as if offline) unless a test routes it itself,
+  * every http(s) request blocked (the app should never make one),
   * reduced motion (so screenshots and clicks are not affected by animations),
   * a record of console errors, page errors, dialogs and external requests.
 When a test ends, the fixture fails it if any unexpected error or outgoing
@@ -29,8 +29,6 @@ THIS_WEEK = "2026-12-07"
 LAST_WEEK = "2026-11-30"
 NEXT_WEEK = "2026-12-14"
 STORAGE_KEY = "learnnest.v2"
-CHART_URL = "https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.js"
-VENDOR_CHART = ROOT / "tests" / "vendor" / "chart.umd.js"
 CHILD_ID = "c0123456789ab"
 
 
@@ -94,9 +92,6 @@ class App:
     def _console(self, msg):
         if msg.type not in ("error", "warning"):
             return
-        where = (msg.location or {}).get("url", "")
-        if where.startswith("https://cdn.jsdelivr.net/") and "Failed to load resource" in msg.text:
-            return                                   # the blocked/offline Chart.js CDN
         self.errors.append(f"{msg.type}: {msg.text}")
 
     def _dialog(self, d):
@@ -185,15 +180,14 @@ def browser():
 
 @pytest.fixture
 def make_app(browser):
-    """Factory: make_app(width=1280, height=900, reduced_motion='reduce', touch=False, block_cdn=True)."""
+    """Factory: make_app(width=1280, height=900, reduced_motion='reduce', touch=False)."""
     made = []
 
-    def factory(width=1280, height=900, reduced_motion="reduce", touch=False, block_cdn=True):
+    def factory(width=1280, height=900, reduced_motion="reduce", touch=False):
         ctx = browser.new_context(viewport={"width": width, "height": height}, timezone_id="Asia/Karachi",
                                   locale="en-GB", reduced_motion=reduced_motion, has_touch=touch, accept_downloads=True)
         ctx.clock.set_fixed_time(NOW)
-        if block_cdn:
-            ctx.route("https://cdn.jsdelivr.net/**", lambda r: r.abort())
+        ctx.route(re.compile(r"^https?://"), lambda r: r.abort())
         page = ctx.new_page()
         app = App(page, ctx)
         made.append(app)
@@ -203,7 +197,7 @@ def make_app(browser):
     problems = []
     for app in made:
         errors = [e for e in app.errors if not any(a in e for a in app.allowed_errors)]
-        external = [u for u in app.external if u != CHART_URL]
+        external = app.external
         if errors:
             problems.append(f"console/page errors: {errors}")
         if external:

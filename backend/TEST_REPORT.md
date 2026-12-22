@@ -1,6 +1,6 @@
 # LearnNest test report
 
-**Result: 51 of 51 automated tests pass** (`python3 -m pytest tests -q`, about 53 seconds).
+**Result: 48 of 48 automated tests pass** (`python3 -m pytest tests -q`, about 1 minute).
 
 ## Test environment
 
@@ -9,7 +9,7 @@
 | Browser | Chromium (Playwright 1.65 build, headless) on Linux |
 | How the app was opened | `index.html` from disk (`file://`), as a parent would |
 | Clock | Fixed at Monday 7 Dec 2026, 10:00, Asia/Karachi |
-| Chart.js CDN | Blocked by default (as if offline). Tests that need it serve the identical file. |
+| Internet | Every http(s) request is blocked; the app should never make one. |
 | Urdu font | Noto Nastaliq Urdu (installed for the test run, so Urdu was tested with real Nastaliq letter heights) |
 
 ## What the tests cover
@@ -17,7 +17,7 @@
 | Area | Tests | What is checked |
 |---|---|---|
 | Activity library | `test_activity_library_meets_the_spec`, `test_build_check_passes`, `test_activities_csv_opens_in_excel` | See [library checks](#library-checks) |
-| Security | `test_csp_blocks_outgoing_data`, `test_sha256_matches_python`, `test_no_external_requests_on_main_screens` | See [security checks](#security-checks) |
+| Security | `test_csp_blocks_outgoing_data`, `test_sha256_matches_python`, `test_no_external_requests_on_any_screen` | See [security checks](#security-checks) |
 | Welcome | `test_welcome_flow_and_validation`, `test_add_second_child_and_switch` | See [welcome checks](#welcome-checks) |
 | Quick plan | `test_quick_plan_is_balanced` (ages 4, 7, 10, 14; 25 plans each), `test_make_my_week_button_and_replace_confirm` | See [quick-plan checks](#quick-plan-checks) |
 | Planning | `test_add_remove_undo_move`, `test_drag_and_drop_on_laptop`, `test_hide_and_restore`, `test_custom_activity_create_edit_delete`, `test_copy_and_clear_week` | See [planning checks](#planning-checks) |
@@ -30,14 +30,14 @@
 | Injection | `test_script_injection_strings` | See [injection checks](#injection-checks) |
 | Phone and accessibility | `test_phone_375_no_sideways_scroll_and_44px_targets`, `test_phone_week_one_day_at_a_time_and_swipe`, `test_laptop_week_is_seven_columns`, `test_dialogs_are_centred[375/1280]`, `test_keyboard_focus_stays_in_dialog`, `test_reduced_motion` | See [layout and accessibility checks](#layout-and-accessibility-checks) |
 | Printing | `test_every_activity_prints_on_one_page`, `test_print_weekly_plan_landscape_one_page` | See [printing checks](#printing-checks) |
-| Project Report | `test_report_offline_fallback_charts_and_import`, `test_report_uses_chartjs_when_available`, `test_report_rejects_a_changed_chartjs_file`, `test_more_menu_pages` | See [report checks](#report-checks) |
+| Project Report | `test_report_page`, `test_more_menu_pages` | See [report checks](#report-checks) |
 | Backup | `test_backup_delete_all_and_restore` | See [backup checks](#backup-checks) |
 
 Every test also fails automatically if any of these happen:
 - a console error or warning
 - a JavaScript error
 - a browser dialog
-- a request that actually leaves the page (the Chart.js URL on the Report page is the only exception)
+- a request that tries to leave the page (there are no exceptions)
 
 ### Library checks
 
@@ -122,7 +122,7 @@ Replacing an existing plan asks for confirmation, and choosing "No" keeps the ol
   - formula injection is blocked (`'=` prefix)
   - Urdu text and quotes survive
   - it contains no names
-- The main tabs never show survey or feedback statistics.
+- The main tabs never show feedback statistics.
 
 ### Progress checks
 
@@ -167,7 +167,7 @@ The progress ring shows the right percentage and the subject-balance bars show t
   - an age of 99, which becomes 15
   - unknown activity ids
   - a damaged PIN
-  - a bad chart
+  - unknown fields, which are dropped
   - a feedback rating of 9, which is rejected
   - an attempt at `__proto__` pollution
 
@@ -184,7 +184,6 @@ The progress ring shows the right percentage and the subject-balance bars show t
   - the URL hash
   - editing a child
   - own activities and feedback (in their own tests)
-  - survey import (in the report test)
 - **Result:** no script ran and no `onerror`/`onload` element exists on any screen.
 
 ### Layout and accessibility checks
@@ -207,22 +206,9 @@ The progress ring shows the right percentage and the subject-balance bars show t
 
 ### Report checks
 
-- **Offline:**
-  - the built-in SVG charts appear
-  - the red placeholder banner is shown
-  - the engine note says "built-in"
-  - the concepts table, flowchart, JSON-versus-relational section and binary/logic demo are present
-  - the bit and gate buttons work
-- **Survey import:**
-  - importing the `survey_for_app.json` from `analyze_survey.py` works, and the placeholder banner stays because the data is placeholder
-  - importing a non-placeholder file removes the banner
-  - an injection string in a title is cleaned
-  - an invalid file is refused with a message
-  - Reset brings back the built-in data
-- **Chart.js:**
-  - Chart.js is never requested outside the Report page
-  - with Chart.js available (the identical 4.4.7 file served at the CDN URL), canvas charts replace the SVG ones
-  - a changed Chart.js file is **rejected by Subresource Integrity**, and the SVG charts stay
+- The concepts table, flowchart, JSON-versus-relational section and binary/logic demo are present.
+- The bit and gate buttons work.
+- Nothing is requested from the internet.
 - **More menu:** every page opens from it, and About & Ethics mentions consent, anonymity, copyright, accuracy, supervision and "does not replace" certified education.
 
 ### Backup checks
@@ -231,13 +217,10 @@ The progress ring shows the right percentage and the subject-balance bars show t
 - Delete all needs confirmation, then clears storage and returns to the welcome screen.
 - Restoring from the welcome screen brings back the child and the plans.
 
-### Data scripts
+### Build script
 
-These checks sit with the library checks in the test list:
+This check sits with the library checks in the test list:
 - `build.py --check` passes.
-- `analyze_survey.py` uses only the 38 responses that gave consent.
-- No names, emails or comments appear in its outputs.
-- Its output is marked as placeholder.
 
 ## Extra checks (outside the test suite)
 
@@ -250,28 +233,21 @@ These checks sit with the library checks in the test list:
 2. **The Project Report scrolled sideways at 375px.** The JSON code sample widened the grid. Fixed with `minmax(0, 1fr)` and `min-width: 0`.
 3. **"Reduce motion" only shortened animations** instead of turning them off. Now it sets `animation: none`.
 4. **Some Urdu activity printouts ran to 2 pages** (for example SOC-10). The English steps inherited the tall Urdu line height. Fixed: all 125 activities now print on one page in both languages.
-5. **Some touch targets were under 44px:** the logo link (36px), "Show the numbers" (26px), the binary-demo bits on phones (35px) and the reduce-motion tick box. All are fixed.
+5. **Some touch targets were under 44px:** the logo link (36px), the binary-demo bits on phones (35px) and the reduce-motion tick box. All are fixed.
 6. **A tampered feedback rating of 9 was changed to 5.** It is now rejected.
 7. **An English nickname inside an Urdu sentence put the "!" in the wrong place.** Names, titles and days inside sentences are now isolated for bidirectional text.
 8. **With the real Nastaliq font, Urdu headings collided** (the day name ran into its date). Urdu headings, buttons and chips now have more line height.
-9. **Report charts were squeezed** by the default `<figure>` margins, and long bar labels were cut off. Both are fixed.
-10. **On the laptop week grid, titles broke in the middle of words.** The layout is tightened and uses hyphenation.
-11. **A focus ring appeared around the page heading** after every screen change. The heading is focused for screen readers; the ring is now hidden for that case only.
-12. **A backup could not be restored without first creating a child.** Found while testing Delete all and Restore. The welcome screen now has **Restore from backup**.
+9. **On the laptop week grid, titles broke in the middle of words.** The layout is tightened and uses hyphenation.
+10. **A focus ring appeared around the page heading** after every screen change. The heading is focused for screen readers; the ring is now hidden for that case only.
+11. **A backup could not be restored without first creating a child.** Found while testing Delete all and Restore. The welcome screen now has **Restore from backup**.
 
 ### Corrections to the tests, not the app
 
 - Playwright's `wait_for_function` needs `eval()`, which the app's CSP blocks, as intended. It was replaced with a polling helper.
-- One selector accidentally matched the placeholder banner's own wording.
 - A few expected wordings were updated.
 
 ## What could NOT be tested (honest list)
 
-- **Loading Chart.js from the real CDN.**
-  - `cdn.jsdelivr.net` is blocked in the test sandbox.
-  - The SRI hash was computed from the official npm package `chart.js@4.4.7`, and that same file was served at the CDN URL. The browser accepted it, and a changed file was rejected.
-  - jsDelivr serves npm files unchanged, so the hash should match, but this was not confirmed online.
-  - The 4-second timeout path for a *slow* network was not tested; only "blocked" and "available" were.
 - **Browsers other than Chromium.**
   - Firefox, Safari (macOS and iOS) and Samsung Internet were not tested.
   - Browsers treat `localStorage` for `file://` pages differently. For example, iOS may not keep data for a local file opened from the Files app, and Firefox stores data per file. Parents on those browsers should test saving first, and use backups.
@@ -286,7 +262,6 @@ These checks sit with the library checks in the test list:
   - The Urdu translations should be reviewed by a native speaker.
   - The Deen activities should be reviewed by a qualified teacher (the app already asks parents to verify them).
   - Activity safety and age suitability should be reviewed by educators.
-- **The survey is not real.** All survey numbers are placeholders, and `analyze_survey.py` was tested only on generated sample CSVs. Real form exports (for example Google Forms) may need their column headings renamed to the expected names.
 - **Time passing in real life.** Streaks, the 30-second PIN lock ending, and the week changing over were tested with a fixed clock and prepared dates, not by waiting for real days.
 - **Storage full.** The "could not save" message for a full storage was not exercised.
-- **Performance on low-end devices** was not measured. The file is about 456 KB and the app has no heavy work.
+- **Performance on low-end devices** was not measured. The file is about 442 KB and the app has no heavy work.
