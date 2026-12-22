@@ -1,6 +1,6 @@
 # LearnNest test report
 
-**Result: 48 of 48 automated tests pass** (`python3 -m pytest tests -q`, about 1 minute).
+**Result: 49 of 49 automated tests pass** (`python3 -m pytest tests -q`, about 1 minute).
 
 ## Test environment
 

@@ -131,7 +131,7 @@ python3 -m playwright install chromium
 python3 -m pytest tests -q
 ```
 
-The middle command is not needed if a Playwright Chromium is already installed. The last command runs the 48 tests, which take about 1 minute. They open `index.html` from disk exactly as a parent would, with a fixed clock (Monday 7 Dec 2026, Pakistan time). See `TEST_REPORT.md`.
+The middle command is not needed if a Playwright Chromium is already installed. The last command runs the 49 tests, which take about 1 minute. They open `index.html` from disk exactly as a parent would, with a fixed clock (Monday 7 Dec 2026, Pakistan time). See `TEST_REPORT.md`.
 
 ---
 

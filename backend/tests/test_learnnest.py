@@ -915,3 +915,29 @@ def test_backup_delete_all_and_restore(app, tmp_path):
     app.confirm()
     assert "Ali" in app.h1() and "restored" in app.toast_text()
     assert app.state()["plans"][CHILD_ID][THIS_WEEK]["mon"][0]["a"] == "MAT-04"
+
+
+def test_buttons_line_up_when_titles_are_long(make_app):
+    """Cards in the same row keep their buttons level, whatever the title length."""
+    long_title = "A very long activity title that needs several lines to fit on one card"
+    app = make_app()
+    app.seed(make_state(plans={CHILD_ID: {THIS_WEEK: week(mon=["MAT-04", "SOC-05", "LIF-01"], tue=["MAT-04"])}}), "activities")
+
+    def uneven(card, button):
+        """Bottom edges of the buttons, grouped by the row their card is in: rows with more than one value."""
+        return app.page.evaluate("""([card, button]) => {
+            const rows = {};
+            document.querySelectorAll(card).forEach(c => {
+              const top = Math.round(c.offsetTop), b = c.querySelector(button);
+              (rows[top] = rows[top] || []).push(Math.round(b.offsetTop + b.offsetHeight + (b.offsetParent === c ? c.offsetTop : 0)));
+            });
+            return Object.values(rows).filter(r => Math.max(...r) - Math.min(...r) > 1);
+        }""", [card, button])
+
+    # Make one title long, as a parent's own activity can be.
+    app.page.evaluate("t => { document.querySelector('.grid-cards .act-title').textContent = t; }", long_title)
+    assert app.page.locator(".grid-cards .act-card").count() > 4
+    assert uneven(".grid-cards .act-card", '[data-action="quick-add"]') == []
+    app.go("week")
+    assert app.page.locator(".week-grid .day").count() == 7
+    assert uneven(".week-grid .day", '[data-action="open-add"]') == []
